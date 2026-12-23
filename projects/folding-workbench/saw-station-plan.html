@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Folding saw station plan</title>
+<meta name="claude:search" content="A woodworking plan for a folding shelf that becomes an 8-foot saw station, with a dropped-in table saw worked from the end and a flip-top miter saw worked from the side. Includes a plan view, side elevations in table and shelf mode, a cross-section of the flip-top, clearance rules for folding, and a cut list. Sized for a 41-inch table on 4-inch casters.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#111,#ececea);--mute:light-dark(#5b5b57,#a8a8a3);--con:light-dark(#d8d8d4,#2c2c2a);--wood:light-dark(#f1efe9,#262624);--y:#ffe600}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+.scroll{overflow-x:auto}html{scroll-padding-top:72px}
+main{max-width:1240px;margin:0 auto;padding:0 20px}
+header{padding:40px 0 4px}
+h1{font-weight:500;font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 10px}
+h2{font-weight:500;font-size:26px;line-height:1.15;margin:0 0 10px}
+h3{font-weight:700;font-size:16px;margin:18px 0 6px}
+p{max-width:70ch;margin:0 0 12px}
+.lede{font-size:18px;color:var(--mute)}
+section{padding:36px 0;border-top:2px solid var(--ink)}
+.band{background:var(--con);margin:0 -20px;padding:36px 20px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:28px;align-items:start}
+figure{margin:0}
+figcaption{font-size:14px;color:var(--mute);margin-top:6px;max-width:72ch}
+svg{display:block;width:100%;height:auto}
+.wide svg{min-width:720px}
+.key{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:2px;background:var(--ink);border:2px solid var(--ink);margin:18px 0 8px}
+.key div{background:var(--bg);padding:12px 14px}
+.key b{display:block;font-size:32px;font-weight:500;line-height:1.1}
+.key span{font-size:14px;color:var(--mute)}
+.key .hi{background:var(--y);color:#111}.key .hi span{color:#333}
+.seg{display:inline-flex;border:2px solid var(--ink);margin:8px 0}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label{padding:10px 16px;min-height:44px;cursor:pointer;font-weight:500;display:flex;align-items:center}
+.seg input:checked+label{background:var(--ink);color:var(--bg)}
+.seg input:focus-visible+label{outline:3px solid var(--y);outline-offset:2px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--con);vertical-align:top}
+th{font-weight:700;border-bottom:2px solid var(--ink)}
+.band th,.band td{border-color:var(--bg)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.note{font-size:14px;color:var(--mute)}
+ol,ul{padding-left:22px;max-width:78ch}
+li{margin:4px 0}
+a{color:inherit}
+.check li::marker{content:"☐  "}
+#steps h3{margin:22px 0 6px}#steps figure.s3d{margin:6px 0 10px;max-width:480px}@media(min-width:760px){#steps figure.s3d{float:right;width:40%;margin:0 0 12px 24px}#steps h3,#steps::after{clear:both}#steps::after{content:"";display:block}}#steps figure.s3d img{width:100%;height:auto;display:block;background:#f4efe4;border-radius:4px}#steps figure.s3d img:not([src]){aspect-ratio:4/3}#steps .cu{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin:12px 0;clear:both}#steps .cu img{width:100%;height:auto;display:block;background:#f4efe4;border-radius:4px}#steps .cu figure{margin:0}#steps .cu .note{font-size:12px}#stepgl{position:absolute;left:-9999px;width:640px}#steps .steps{margin:0;padding-left:1.4em}#steps .steps li{margin:5px 0}
+svg .ply{fill:#c9b48a;stroke:currentColor;stroke-width:.2}svg .box{fill:#dec496;stroke:currentColor;stroke-width:.2}
+svg .arm{fill:var(--wood);stroke:currentColor;stroke-width:.2}
+svg .sup{fill:var(--con);fill-opacity:.85;stroke:currentColor;stroke-width:.2}
+svg .ghost{fill:none;stroke:currentColor;stroke-width:.2;stroke-dasharray:.8 .5}
+svg .saw{fill:#ffe600;stroke:#111;stroke-width:.25}
+svg .sawg{fill:none;stroke:currentColor;stroke-width:.25;stroke-dasharray:.7 .5}
+svg .piv{fill:var(--bg);stroke:currentColor;stroke-width:.25}
+svg .dim{stroke:currentColor;stroke-width:.15;stroke-dasharray:.6 .4;fill:none}
+svg .arr{stroke:currentColor;stroke-width:.4;fill:none;marker-end:url(#ah)}
+svg text{fill:currentColor;font-family:"Hanken Grotesk",sans-serif}
+svg .lbl{font-size:2.6px}svg .sm{font-size:2.1px}svg .b{font-weight:700}
+.ctl{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center;margin:10px 0}
+.rng{display:flex;flex-direction:column;gap:4px;font-size:14px;color:var(--mute);min-width:240px;flex:1 1 260px}
+.rng b{color:var(--ink);font-size:18px}
+input[type=range]{width:100%;min-height:44px;accent-color:#111}
+button{font:inherit;font-weight:500;min-height:44px;padding:8px 16px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer;border-radius:0}
+button:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.chk{display:flex;align-items:center;gap:8px;min-height:44px;font-weight:500}.chk input{width:22px;height:22px;min-height:0;accent-color:#111}
+.stat{font-size:15px;color:var(--mute)}.stat .bad{color:#e4002b}
+#anim3d,#legs3d{border:2px solid var(--ink);background:var(--con);touch-action:none;min-height:200px}#anim3d canvas,#legs3d canvas{display:block;cursor:grab}#anim3d canvas:focus-visible,#legs3d canvas:focus-visible{outline:3px solid var(--y);outline-offset:-3px}
+.gaps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2px;background:var(--ink);border:2px solid var(--ink);margin-top:10px}
+.gaps div{background:var(--bg);padding:10px 12px;font-size:14px;color:var(--mute)}
+.gaps b{display:block;font-size:24px;font-weight:500;color:var(--ink)}
+.gaps .bad b{color:#e4002b}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+#blockers ol{margin:0;padding-left:22px}#blockers li{margin:0 0 14px;padding-left:4px}#blockers ul{margin:6px 0 0}#blockers ul li{margin:0 0 4px}#blockers li::marker{font-weight:700}#blockers .blk{border-left:6px solid var(--y);padding:2px 0 2px 16px}#blockers .need{font-size:14px;color:var(--mute);margin:4px 0 0}#cpv .sheet{margin:18px 0 6px}#cpv .sheet h3{font-size:16px;font-weight:600;margin:0 0 6px}#cpv svg{width:100%;height:auto;display:block}#cpv .legend{font-size:13px;color:var(--mute);margin:4px 0 0}#cpv .board{margin:0 0 4px}</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<main>
+<header>
+<h1>Folding saw station: table saw at the end, flip-top miter saw at the side</h1>
+<p class="lede">A redesign of the transforming shelf. Shelf 1 carries a dropped-in table saw that you work from the end of the bench. Shelf 2, the fixed one, carries a miter saw on a sideways flip-top that you work from the long side. Shelves 3 and 4 give about <span data-chk="outfeed">70″</span> of outfeed and each carries a drawer underneath at the front.</p>
+</header>
+<div class="key" id="keyfigs"></div>
+<section id="blockers">
+<h2>Blockers</h2>
+<p class="note">Settle these before you cut or buy the parts each one names. The plan is checked against the model, but the model doesn’t know these two things.</p>
+<div class="blk"><ol>
+<li><b>Your table saw.</b> The plan uses an envelope of <span data-chk="ts-h">13½</span> × <span data-chk="ts-w">28</span> × <span data-chk="ts-d">23″</span> and doesn’t know the model. Check, against your saw:
+<ul>
+<li>the switch, blade-height wheel and bevel lock all sit above the <span data-chk="lip-h">2″</span> lip at the tray’s open operator end;</li>
+<li>how far its fence rails telescope sideways: the tray’s front corners are notched <span data-chk="notch-in">2½″</span> in and <span data-chk="notch-down">3¼″</span> down for them, and with hook-on wings the wing legs stand <span data-chk="wing-leg-y">37¾″</span> from the centre line;</li>
+<li>its body fits the tray’s inside, <span data-chk="tray-in-w">29</span> × <span data-chk="tray-in-l">24″</span>, which leaves only about <span data-chk="saw-side-gap">½″</span> each side;</li>
+<li>where its dust port is, for the hole in the tray floor;</li>
+<li>its weight, which goes into the balance below.</li>
+</ul>
+<p class="need">Blocks: tray sides, front lip, filler panels, dust port hole. To clear it: tell me the saw’s make and model, or measure these yourself.</p></li>
+<li><b>The weight figures.</b> About 60 lb to lift shelf 4’s end, two 500 N struts, and about 60% more push before it tips folded are all estimates. They come from the model’s part volumes, a 45–75 lb table saw, a 55 lb miter saw and empty drawers. What the drawers hold moves them a lot.
+<p class="need">Blocks: buying the gas struts, and trusting the tipping margin. To clear it: build without struts, load the drawers as you’ll use them, and take the luggage-scale reading at the end of shelf 4 (see “Choosing the strut force” under the cut list). Rate each strut at about 8 N per pound on the scale. Until you’ve seen how it behaves folded, keep it strapped to the wall when it’s parked.</p></li>
+</ol></div>
+</section>
+<p class="note">Heights are from the floor, with four 4″ casters under the base only. The legs stand on the floor. The casters come out of the base's height, so the base frame starts about <span data-chk="base-z">5″</span> off the floor (check your casters' mounting height). Folded, shelf 1's arms and the lower rails clear the floor by <span data-chk="floor-clear">¾″</span>, so the unit rolls freely. The width is about <span data-chk="width-base">53½″</span> at the base because the flip-top needs <span data-chk="arms-apart">40½″</span> clear between the arms, and about <span data-chk="width-struts">55″</span> over the gas struts.</p>
+
+<section id="fold-it">
+<h2>Fold it, in 3D</h2>
+<p>Drag to turn it, scroll or pinch to zoom, right-drag or two-finger drag to pan, or use the view buttons. Use the slider or play buttons to fold. Every part is drawn to the plan's dimensions, in inches. The viewer checks every pair of parts that move relative to each other, at the current angle, and any that touch turn red. X-ray makes everything see-through so you can watch shelf 1 pass between the base frames. To flip the miter saw, drag the saw or its panel up or down. It turns on its pins and snaps to fully upright or fully upside down when you let go near either end. Try flipping it while folded to see why the flip only works in table mode.</p>
+<div class="ctl">
+<label for="fold" class="rng">Rail angle <b id="angv">0°</b><input id="fold" type="range" min="0" max="90" step="0.5" value="0"></label>
+<button id="bfold" type="button">Fold ▶</button>
+<button id="bunfold" type="button">◀ Unfold</button>
+</div>
+<div class="ctl">
+<span class="stat">Miter saw: <b id="flipv">upright</b> · Flip locks: <b id="flkv">locked</b></span>
+<button id="bup" type="button">Flip upright</button>
+<button id="bdn" type="button">Flip upside down</button>
+<span class="note">or drag the saw or its panel up and down in the model</span>
+</div>
+<p class="note"><b>Flipping the saw:</b> beside the saw on each side of the panel there’s an L-shaped finger slot. Slide the handle in it toward the saw to draw that side’s bolt out of the arm, then across into the short leg of the L, where it stays. Do both sides, then turn the panel with both hands. A steel dog on the panel’s front end lands on a rubber pad on the front post, so it stops softly and lines the bolts up with their holes. Slide both handles back out of the short leg and the springs drive the bolts home. The bolts are square-nosed, so nothing but the handles can push them back: a bump or the top-heavy saw can’t unlock the panel. A handle left in the short leg is easy to see, and the slots go right through the panel, so you work them from the top whichever way up the saw is. In the model the bolts show held out while the panel is off its stops.</p>
+<div class="ctl">
+<button id="v34" type="button">3/4 view</button><button id="vside" type="button">Side</button><button id="vend" type="button">End</button><button id="vtop" type="button">Top</button><button id="vunder" type="button">From below</button>
+<label class="chk"><input id="xray" type="checkbox"> X-ray</label>
+<label class="chk"><input id="hwv" type="checkbox"> Highlight bolts and hardware</label>
+<label class="chk"><input id="odr" type="checkbox"> Drawers out <span data-chk="drawer-out-ui">7″</span></label>
+<label class="chk"><input id="olid" type="checkbox"> Shelf 3 lid open (option)</label>
+<div class="seg" role="radiogroup" aria-label="Table saw wings"><input type="radio" name="wing" id="w0" value="0" checked><label for="w0">No wings</label><input type="radio" name="wing" id="w1" value="1"><label for="w1">Hook-on wings</label><input type="radio" name="wing" id="w2" value="2"><label for="w2">Slide-out wings</label></div>
+<span class="stat"><b id="modev">Table mode</b> · <b id="hitv">No collisions</b></span>
+</div>
+<div id="anim3d"></div>
+<div class="gaps" id="gaps"></div>
+<p class="note"><b>Hardware.</b> Bolts, pins, latches, barrel bolts, braces, leveling feet and the two gas struts are all drawn. Tick “Highlight bolts and hardware” to show them in orange; X-ray leaves them solid, so you can see the pivot bolts through the rails. In table mode the locking pins are in, the barrel bolts are shot and the leg braces are pinned. In shelf mode the locking pins are in their second holes, low in the middle uprights. Anywhere in between, everything is drawn released, the way you'd fold.</p>
+<p class="note"><b>Table saw wings (two options).</b> Shelf 1 folds down between the base side frames, so nothing can stick out past its sides once folding starts. Both wing options come off before you fold, and the model removes them as soon as the slider leaves table mode.
+<b>Hook-on:</b> a <span data-chk="hook-wing-w">20″</span> wing each side, located and locked in every direction. Two cleats underneath straddle the upper rail, which sits <span data-chk="rail-below-top">¾″</span> below the top in table mode, so it can't move sideways. Lengthwise, the inner cleat butts against shelf 1's arm post and a stop block drops over the end of the rail, so it can't slide either way. Two draw latches per wing pull it tight to shelf 1's filler and stop it lifting. Two nylon adjusters where it sits on the rail set it dead flush with the saw. The leg frame has a diagonal brace so it can't rack, and each leg has a folding lock brace so it can't fold under load. Leveling feet set the outer edge. Only the latch catches stay on the bench, under shelf 1's fillers, and they clear the whole fold.
+<b>Slide-out:</b> a <span data-chk="slide-wing-w">16″</span> wing each side, on two steel bars per side that slide out of sleeves under shelf 1's tray floor. Short posts at the bar ends carry the wing's outer edge, and its inner edge rests on the upper rail like the hook-on wing. No legs, so it's quicker, but it's cantilevered and less stiff. The bars run in the only gap that's free through the whole fold: just under the tray floor and above the lower rail, <span data-chk="bars-rail-gap">⅛″</span> clear of it. The leg frame folds flat just below them.</p>
+<p class="note"><b>Drawers and lids.</b> “Drawers out” pulls both drawers <span data-chk="drawer-out-ui">7″</span>. In table mode that's about as far as shelf 3's drawer goes before it meets shelf 4's drawer case; shelf 4's opens fully past the end of the bench. In shelf mode both open fully. “Shelf 3 lid open” shows the option: the front <span data-chk="lid-front">14½″</span> of shelf 3 hinges up so you can reach into its drawer from above. Shelf 4 has no lid. In table mode the lid opens past upright. In shelf mode it stops at about <span data-chk="lid-shelf-angle">25°</span>, under shelf 4's drawer case, so use that drawer from the front there. Fold with a drawer or the lid open and the parts turn red.</p>
+<p class="note">The base side frames are drawn the way I'd now build them: on each side, a back upright and a middle upright hold the fixed shelf's two pivot bolts, which pass through the rails. The main-support joint from the original isn't needed. The rear legs are shown hanging free on their pivots. The leg frame under shelf 1 is shown folded flat whenever the unit isn't fully open. Collisions are checked between parts that move relative to each other; parts bolted together aren't checked against each other.</p>
+</section>
+
+<section id="legs-it">
+<h2>The legs, close up</h2>
+<p>Before you fold the bench, its legs fold first. This view keeps the bench in table mode, fades everything else and plays just that step. At the table saw end, shelf 1's leg frame turns on its rod and its two lock braces fold in toward the rod, so the frame lies flat under the tray. At the other end, each rear leg brace comes off its rail pin and swings up against the leg. The collision check here includes the legs against their own shelf.</p>
+<div class="ctl">
+<button id="lfold" type="button">Fold ▶</button>
+<button id="lunfold" type="button">◀ Unfold</button>
+<button id="lvsaw" type="button">Table saw end</button>
+<button id="lvrear" type="button">Rear legs</button>
+<span class="stat"><b id="lstat">Standing, locked</b> · <b id="lhit">No collisions</b></span>
+</div>
+<div id="legs3d"></div>
+</section>
+
+<section>
+<h2>Plan view, table mode</h2>
+<div class="scroll wide"><svg id="plan" viewBox="-36 -36 112 72" role="img" aria-label="Top view: table saw at the left end with feed along the bench, flip-top miter saw on shelf 2 worked from the near long side, shelves 3 and 4 as outfeed"></svg></div>
+<figcaption>Top view. Feed the table saw from the left end toward the right, so the saw's own table plus shelves 2–4 give about <span data-chk="outfeed">70″</span> of outfeed with the miter saw flipped under. Work the miter saw from the near long side; its fence runs along the bench, and shelf 1 (left) and shelves 3–4 (right) support long stock.</figcaption>
+</section>
+
+<section>
+<h2>Side elevation, table mode</h2>
+<div class="scroll wide"><svg id="tside" viewBox="-34 -6 112 62" role="img" aria-label="Side view in table mode with the table saw in a tray at the left end, the miter saw upright on the flip panel and two plain shelves"></svg></div>
+<figcaption>Both saws are flush with the bench. Each arm is a C shape: an <span data-chk="arm-post-len">18″</span> post with a <span data-chk="arm-bar-len">9″</span> bar under the shelf and a <span data-chk="arm-foot-len">9″</span> foot at the bottom. The upper rail pivots at the top of each post and the lower rail at the tip of each foot, <span data-chk="jig-dx">9″</span> further forward, so the two rails never line up. The table saw sits in a tray about <span data-chk="tray-depth">14¼″</span> deep that hangs between shelf 1's arms. A leg frame under the tray, <span data-chk="legframe-in">5″</span> in from the end, carries the cantilevered end. The flip panel turns on pins at a back bearing and a front post. A square-nosed spring bolt in each panel edge locks it into the arms at both ends of its turn, and stop dogs on its front end land on rubber pads on the front post. The rear leg is the same as the original's.</figcaption>
+</section>
+
+<section>
+<div class="grid2">
+<figure>
+<svg id="sside" viewBox="-14 -4 56 100" role="img" aria-label="Side view in shelf mode: the table saw at the bottom, the miter saw on the fixed shelf, two plain shelves above"></svg>
+<figcaption>Shelf mode. The table saw ends up lowest, with its tray about <span data-chk="shelfmode-tray-z">5¼″</span> off the floor. The heavy parts stay low and the top two shelves remain storage, each with a drawer case under its front <span data-chk="case-depth">14½″</span>.</figcaption>
+</figure>
+<figure>
+<svg id="xsec" viewBox="-32 -4 64 60" role="img" aria-label="Cross-section through shelf 2: the miter saw flips sideways inside a 41-inch circle between the arms"></svg>
+<figcaption>Section through shelf 2, looking along the bench. The saw flips sideways, away from you. Its sweep is a circle about <span data-chk="sweep-dia">39½″</span> across, so the arms must be <span data-chk="arms-apart">40½″</span> apart. Flipped under, the saw hangs about <span data-chk="inv-hang">19¼″</span> below the top, so the middle of the base stays open. A square-nosed bolt in each panel edge shoots into a hole in the arm at pin height. A hole on the pin axis lands in the same place after a half turn, so the same two bolts hold the saw up or down.</figcaption>
+</figure>
+</div>
+</section>
+
+<section id="folded-inverted">
+<div class="grid2">
+<figure>
+<svg id="sinv" viewBox="-14 -4 56 100" role="img" aria-label="Side view in shelf mode with the miter saw stored upside down under the fixed shelf; the red outline shows shelf 1 at the tightest point of the fold, passing just under the saw head"></svg>
+<figcaption>Shelf mode with the miter saw stored upside down. Shelf 2's top is now the flat face of the panel, usable as a shelf. The red outline is shelf 1 at the tightest moment of the fold, when its leading corner passes under the back corner of the saw head.</figcaption>
+</figure>
+<div>
+<h2>Folded with the saw upside down</h2>
+<p>Everything above shelf 2 is the same as the upright drawing. Below it, the saw hangs to <b><span data-chk="inv-hang">19¼″</span></b> under the bench top, which is <b><span data-chk="inv-hang-floor">21¾″</span></b> off the floor. That leaves <b><span data-chk="inv-ts-gap">2¼″</span></b> above the table saw once fully folded.</p>
+<p>The risk is during the fold, not after it. Shelf 1 swings up and back under the saw, and its leading edge passes closest to the saw head about two-thirds of the way through. The drawing assumes the head is an <span data-chk="head-width">8″</span>-wide block that starts <span data-chk="head-start">5¼″</span> from the saw's end nearest the table saw, the full <span data-chk="saw-height">15″</span> tall.</p>
+<p>If your saw's head starts further from that end, or is lower near it, the gap grows. If it starts closer or is taller there, it hits. Check against the three limits in the folding notes before trusting it.</p>
+</div>
+</div>
+</section>
+
+<section class="band" id="before-fold">
+<div class="grid2">
+<div>
+<h2>Before every fold</h2>
+<ol class="check">
+<li>Flip the miter saw upright and check that both flip locks have snapped in, unless it passes the upside-down check below.</li>
+<li>Unplug both saws and hang the cords clear, take off the miter saw’s dust bag and pull the dust hose off the table saw. None of them are in the model, and the tightest gaps in the fold are under ½″.</li>
+<li>Lock the miter saw head down. The <span data-chk="saw-height">15″</span> height is head-down, and the shelf 3 clearance is worked out for that.</li>
+<li>On the table saw, wind the blade fully down, drop or remove the riving knife and take off the fence. Shelf 1 passes under shelf 2 with only about <b id="s1gap"></b> to spare at its leading edge.</li>
+<li>Take off the table saw wings, if fitted, and push the slide-out bars all the way in. Left on, a wing hits the upper rail the moment the fold starts.</li>
+<li>Open the three shelf latches and pull back the two barrel bolts under shelf 1. Unpin the rear leg braces from the rails and fold them up against the legs. Release the leg frame’s lock and fold it flat under shelf 1.</li>
+<li>Close and latch both drawers and shut shelf 3's lid. Even <span data-chk="drawer-fold-hit">3″</span> open, a drawer hits the shelf below partway through the fold, and an open lid hits the shelf above.</li>
+<li>Pull both locking pins from the back uprights, then fold. Once it's fully folded, push them into the shelf-mode holes low in the middle uprights, so it can't swing open by itself. Shelves 3 and 4 outweigh the table saw end, so without struts you’d be lifting about 60 lb at the end of shelf 4 to start the fold. The gas struts take most of that. Keep a hand on it all the way: with the pins out, the bench wants to unfold by itself.</li>
+</ol>
+<h3>Folding with the saw upside down: borderline</h3>
+<p>Upside down, the saw hangs <span data-chk="inv-hang">19¼″</span> below the top, and shelf 1 swings up underneath it while folding. It clears, with about ½″ to spare, only if the saw's profile stays under this line, measured from the saw's end nearest the table saw:</p>
+<ul><li>no more than <span data-chk="inv-prof-end">11½″</span> tall at that end</li><li>no more than <span data-chk="inv-prof-mid">13½″</span> tall at <span data-chk="inv-prof-mid-at">3″</span> in</li><li>its full <span data-chk="saw-height">15″</span> no sooner than <span data-chk="inv-prof-full-at">5½″</span> in</li></ul>
+<p>With the head in the middle of an <span data-chk="miter-w">18½″</span> saw, the head starts about <span data-chk="head-start">5¼″</span> in, so it's a ¼″ call. Measure your saw's profile and test the first fold slowly with a helper watching the gap. If it fails, fold with the saw upright.</p>
+<h3>Before using it as a bench</h3>
+<p>Set up in this order. First move both locking pins from the shelf-mode holes (low in the middle uprights) to the table-mode holes (in the back uprights). Each pin goes through the upright into the lower rail. Without them, the table saw's weight can rotate the unit toward shelf mode and lift the rear leg off the floor. Then close the three shelf latches, shoot the two barrel bolts, pin the rear leg braces to the rails, and swing down shelf 1’s leg frame until its lock snaps over. If you use the hook-on wings, drop them on, close their latches, lock their leg braces and set their feet last. Last, lock the casters and screw the four leveling feet down until each one just takes weight. Push down on each corner of the bench: nothing should rock. Re-check the feet whenever you move the bench.</p>
+<h3>Why it stops the wobble</h3>
+<p>In table mode the shelves still sit on a working linkage. The latches tie each shelf to the next, so the top acts as one plate and the linkage can't shift. The braces turn each leg into a triangle with the rail. The feet make every leg bear, so no end can bounce. Sleeved pivots take the play out of the bolts themselves.</p>
+</div>
+<div>
+<h2>Clearances</h2>
+<div class="scroll"><table id="clr"><thead><tr><th>Shelf</th><th class="n">Top, shelf mode</th><th>Load</th><th>Limit while folding</th></tr></thead><tbody></tbody></table></div>
+<p class="note">Folding moves each shelf forward and down past the one below it (see the first blueprint). These limits come from that motion with about ½–1″ of margin, except for shelf 1, which has none to spare. The hanging boxes sit at the front because that's the part of each gap the shelf above only reaches late in the fold, when it's already high. At the back, anything hanging more than about 4″ would hit the shelf below.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Changes from the original</h2>
+<div class="scroll"><table class="stack" id="chg"><thead><tr><th>Part</th><th>Original</th><th>This plan</th><th>Why</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section>
+<h2>Cut list: new and changed parts</h2>
+<p class="note">Where the original's joinery still applies, follow the original plan.</p>
+<p class="note"><b>Choosing the strut force.</b> Build it without struts first, with the drawers holding what they’ll usually hold. Pull the locking pins in table mode and hook a luggage scale under the outer end of shelf 4. Lift until the bench just starts to fold and read the scale. The model estimates about 60 lb with empty drawers, more with full ones. Each strut needs a rating of about 8 × that reading in newtons: a 60 lb reading means two 500 N struts, which take about ¾ of the lift. The strut’s short lever on this mount is why the number is high. They’re mounted so they push hardest in table mode, where the weight pulls hardest, and least when folded, where it barely pulls at all. That leaves the bench a little heavier than the struts, so it still settles open by itself and stays shut on its locking pins. Struts lose a few percent of their force a year and are weaker in the cold, so err on the strong side. Fit them with the bench folded, where they’re at full length.</p>
+<p class="note">Buy links go to item pages where a matching item is listed. Labels in brackets say when you’ll need to cut it down or use a near size. Links marked “search” have no matching item listed: Home Depot Canada lists no 2x2 or 2x4 poplar, no ⅜″ steel tube, and its 1x2 poplar isn’t sold in BC. Check size and stock before you go. Set your store on homedepot.ca to see local stock. Lumber and plywood rows also link a matching RONA product page; set your store on rona.ca to check stock. 2x2 hardwood rows have no RONA link: the only 2x2 poplar it lists is 30″ long, too short for the wing legs. Its fir plywood is the nearest match to sanded ¾″ plywood, and its ¼″ lauan comes in 4 × 4′ sheets. Specialty hardware links go to Amazon.ca.</p>
+<table class="stack" id="cuts"><thead><tr><th>Part</th><th class="n">Qty</th><th>Size</th><th>Material</th><th>Note</th><th>Buy</th></tr></thead><tbody></tbody></table>
+</section>
+
+<section id="cutplan">
+<h2>Cutting plan</h2>
+<p>Computed from the cut list. The plywood is packed sheet by sheet with a 2D packer that tries several part orders and keeps the layout with the fewest sheets and the biggest leftover. Lumber is packed board by board. Every layout allows a ⅛″ saw kerf between parts. Hatched areas are offcuts.</p>
+<div class="ctl" role="radiogroup" aria-label="Parts to include">
+<label><input type="radio" name="cpo" value="0" checked> Base build</label>
+<label><input type="radio" name="cpo" value="1"> + hook-on wings</label>
+<label><input type="radio" name="cpo" value="2"> + slide-out wings</label>
+</div>
+<div id="cpsum" class="key"></div>
+<div id="cpv"></div>
+<p class="note">How to use it:
+<ul class="note">
+<li>Break the sheets down into the long strips first, with a track saw or a circular saw on a straightedge, then crosscut the strips on the table saw.</li>
+<li>Full sheets are drawn 96 × 48″, as from the store. Where the leftover parts fit, the last piece is a 4 × 4′ or 2 × 4′ panel, which Home Depot and RONA also sell; buy a full sheet instead if yours doesn’t stock it. If yours aren’t square or the factory edges are damaged, trim ¼″ off one long and one short edge first. The layouts leave room for that.</li>
+<li>Cut the 2x4 rails first, from your four straightest boards, and lay out every other board around its knots.</li>
+<li>The flip panel frame parts are ripped from 2x4s to <span data-chk="frame-depth">2¾″</span>. Crosscut those boards to length, then rip.</li>
+<li>The shelf 3 lid, if you add it, is cut out of shelf 3 itself, so it needs no extra material.</li>
+<li>Hardwood is laid out on 8′ sticks of each cross-section. Buy rough or dressed stock and rip it to size if your dealer doesn’t carry these sections.</li>
+</ul></p>
+</section>
+
+<section id="steps">
+<h2>Build steps</h2>
+<div id="stepgl" aria-hidden="true"></div>
+<p>In build order. Sizes are in the cut list; this says how the parts go together and what to check before moving on. “Back” means the table saw end and “front” the shelf 4 end; “outside” means away from the bench’s centre line. Fold tests need two people until the struts are in.</p>
+
+<h3>1. Before you cut</h3>
+<figure class="s3d"><img id="stepimg1" alt="The cardboard mock-up: one side’s two rails and four arms, as they sit in table mode." width="640" height="480"><figcaption class="note">The cardboard mock-up: one side’s two rails and four arms, as they sit in table mode.</figcaption></figure>
+<ol class="steps">
+<li>Settle both <a href="#blockers">blockers</a>: measure your table saw, and weigh what will ride on shelves 3 and 4.</li>
+<li>Make the cardboard mock-up of one side (two rails, four arms) pinned to a wall, and fold it by hand.</li>
+<li>Buy the materials in the <a href="#cutplan">cutting plan</a>. Pick the 4 straightest 2x4s for the rails and the next 8 for the arm posts.</li>
+</ol>
+
+<h3>2. Cut and label</h3>
+<figure class="s3d"><img id="stepimg2" alt="The two glue-ups, shown where they go: the back bearing block (small) and the tray hanger blocks." width="640" height="480"><figcaption class="note">The two glue-ups, shown where they go: the back bearing block (small) and the tray hanger blocks.</figcaption></figure>
+<ol class="steps">
+<li>Break the plywood into strips first, then cut the parts, following the sheet diagrams. Label every part as you cut it.</li>
+<li>Crosscut the flip frame boards before ripping them to <span data-chk="frame-depth">2¾″</span>.</li>
+<li>Glue up the bearing block from three <span data-chk="bb-w">6″</span> layers and plane it to <span data-chk="bb-h">4</span> × <span data-chk="bb-d">2¼″</span>. Glue the tray hanger blocks from three <span data-chk="hanger-h">12¾″</span> 2x4 layers plus the ½″ plywood shim, so each is <span data-chk="hanger-t">5″</span> thick.</li>
+</ol>
+
+<h3>3. Rails and arms</h3>
+<figure class="s3d"><img id="stepimg3" alt="The eight C arms and four rails (orange), shown where step 5 bolts them." width="640" height="480"><figcaption class="note">The eight C arms and four rails (orange), shown where step 5 bolts them.</figcaption></figure>
+<ol class="steps">
+<li>Clamp each side’s two rails together, ends flush, and drill the four ½″ holes through both at <span data-chk="rail-holes">1¾, 23¼, 49¼ and 71½″</span>. Mark which rail is upper and which end is the back.</li>
+<li>Make a drilling jig so every arm’s two holes land the same: the lower hole <span data-chk="jig-dx">9″</span> forward of the upper and <span data-chk="jig-dz">14½″</span> below it.</li>
+<li>Build the eight C arms: an <span data-chk="arm-post-len">18″</span> post with a <span data-chk="arm-foot-len">9″</span> foot butted to its front face at the bottom, glued and screwed. Six of them also get a <span data-chk="arm-bar-len">9″</span> top bar at the top. Shelf 1’s two arms don’t: the tray carries their top.</li>
+<li>Drill each arm in the jig: the upper hole <span data-chk="hole-from-top">1¾″</span> from the post’s top, the lower one <span data-chk="hole-from-tip">1¾″</span> from the foot’s tip, both centred.</li>
+<li>Press a bronze sleeve into every pivot hole in the arms, rails and rear legs.</li>
+</ol>
+
+<h3>4. Base</h3>
+<figure class="s3d"><img id="stepimg4" alt="The base: two side frames, the floor tie, the front post and its braces, the strut anchors and the casters." width="640" height="480"><figcaption class="note">The base: two side frames, the floor tie, the front post and its braces, the strut anchors and the casters.</figcaption></figure>
+<ol class="steps">
+<li>For each side frame, stand the back and middle uprights on the base foot, their back faces <span data-chk="upright-back">6¼″</span> and <span data-chk="upright-mid">15¼″</span> from the foot’s back end.</li>
+<li>Glue and screw the gusset to the outer faces of both uprights, sitting on the foot, flush with the back upright’s back edge. Check the uprights are square to the foot before the glue sets.</li>
+<li>Screw a strut anchor block onto each foot, against the middle upright just past the gusset.</li>
+<li>Mount the casters under each foot’s ends, <span data-chk="caster-spacing">36½″</span> apart on centre.</li>
+<li>Stand both frames up, <span data-chk="width-base">53½″</span> apart outside to outside, so the tie spans both. Lay the floor tie flat across both feet with its back edge <span data-chk="tie-from-end">31″</span> from their back ends, and screw it down.</li>
+<li>Stand the front post on the tie at the centre and drive two 5″ structural screws up through the tie into it. Fit the two braces from the tie, <span data-chk="brace-out">14″</span> out each side, to the post’s sides. Check the post is plumb both ways.</li>
+<li>Press a ¾″ bronze bushing into the front post at pin height.</li>
+</ol>
+
+<h3>5. Fixed shelf 2 and the linkage</h3>
+<figure class="s3d"><img id="stepimg5" alt="Shelf 2’s fixed arms, the rails and the moving arms bolted on, with shelf 2’s strips and the bearing block." width="640" height="480"><figcaption class="note">Shelf 2’s fixed arms, the rails and the moving arms bolted on, with shelf 2’s strips and the bearing block.</figcaption></figure>
+<ol class="steps">
+<li>Bolt each side’s fixed arm and both rails to the base uprights. Use the 5½″ bolt at the top pivot (back upright) and the 6″ bolt at the lower pivot (middle upright, through the gusset). Put a nylon washer between every pair of parts.</li>
+<li>Fit the back rail between the fixed arms, tight under where shelf 2’s top will be, and bolt the bearing block to it. Press the second ¾″ bushing into the block, in line with the post’s bushing. Sight along a string or a straight rod to check they line up.</li>
+<li>Screw down shelf 2’s back strip and side strips. Keep the side strips’ inner edges <span data-chk="side-strip-y">20½″</span> from the centre line.</li>
+<li>Bolt shelf 1’s, 3’s and 4’s arms to the rails with the ½ × 3½″ bolts. Counterbore the heads and nuts flush, because the rails slide past the uprights. At shelf 4’s lower pivot, use the 5″ bolt and add the rear leg outside the rail.</li>
+<li>With no shelves on, swing the linkage through its full travel by hand. It should move freely without binding at any point. If it binds, a rail pair’s holes don’t match: fix that now.</li>
+</ol>
+
+<h3>6. Shelves 3 and 4</h3>
+<figure class="s3d"><img id="stepimg6" alt="Shelves 3 and 4 with their cleats, drawer cases and drawers." width="640" height="480"><figcaption class="note">Shelves 3 and 4 with their cleats, drawer cases and drawers.</figcaption></figure>
+<ol class="steps">
+<li>Screw the cleats to the inner faces of shelf 3’s and 4’s arms, flush with the top bars.</li>
+<li>Drop the shelves in on the cleats and screw them down. For the lid option, cut shelf 3 into its <span data-chk="lid-strip">7¼″</span> fixed strip and the lid first, then mortise the piano hinge.</li>
+<li>Build each drawer case under its shelf: the sides screwed through the cleats and up into the shelf, then the back <span data-chk="case-back-from-edge">7¼″</span> from the shelf’s back edge, then the bottom screwed up into the sides. Glue every joint: the case is what keeps the shelf from sagging.</li>
+<li>Fit the slides, set back ¾″, then build and hang the drawers. Fit the drawer fronts with a ⅛″ margin all round, and fit the drawer latches.</li>
+</ol>
+
+<h3>7. Shelf 1: the table saw tray</h3>
+<figure class="s3d"><img id="stepimg7" alt="Shelf 1’s tray hung between its arms, with the fillers and the folding leg frame under it." width="640" height="480"><figcaption class="note">Shelf 1’s tray hung between its arms, with the fillers and the folding leg frame under it.</figcaption></figure>
+<ol class="steps">
+<li>Notch the front <span data-chk="notch-in">2½″</span> of each tray side down <span data-chk="notch-down">3¼″</span>. Stand the sides, the end and the front lip on the tray floor; glue and screw them, and fit the steel angles outside the two open front corners, below the notch.</li>
+<li>Cut the dust port hole to suit your saw.</li>
+<li>Set the tray between shelf 1’s arms with a hanger block between each side and its arm post. Check that the tray floor’s top is <span data-chk="tray-floor-below">13½″</span> below the bench top. Drill through the side, the block and the post, and fit three ⅜″ carriage bolts on each side.</li>
+<li>Screw the filler cleats to the tray sides’ outer faces, flush with the top. Glue and screw the fillers onto the cleats and the hanger blocks.</li>
+<li>Fit the two barrel bolts under the fillers at the leading edge, so they shoot into the fixed back rail.</li>
+<li>Build the leg frame: the hinge blocks under the tray floor, the rod through the blocks and leg tops, the stretcher <span data-chk="stretcher-up">8″</span> up, the diagonal on the operator-side face, the two lock braces inside the legs, and the leveling feet.</li>
+</ol>
+
+<h3>8. Rear legs</h3>
+<figure class="s3d"><img id="stepimg8" alt="The rear legs’ braces and leveling feet (orange). The legs themselves go on in step 5." width="640" height="480"><figcaption class="note">The rear legs’ braces and leveling feet (orange). The legs themselves go on in step 5.</figcaption></figure>
+<ol class="steps">
+<li>Fit the leveling feet into the rear legs’ bottoms.</li>
+<li>Bolt each rear leg brace to its leg, <span data-chk="rear-brace-down">12″</span> below the pivot, on the face nearest the bench. Drill the rail hole for its pin, <span data-chk="rear-brace-along">12″</span> along from the leg, with the bench in table mode and the leg plumb.</li>
+</ol>
+
+<h3>9. The flip panel</h3>
+<figure class="s3d"><img id="stepimg9" alt="The flip panel on its pins, with the miter saw mounted." width="640" height="480"><figcaption class="note">The flip panel on its pins, with the miter saw mounted.</figcaption></figure>
+<ol class="steps">
+<li>Build the frame from the ripped 2x4: the perimeter and two cross members. Glue on one skin.</li>
+<li>Cut the two L-shaped finger slots through the frame and the first skin. Bore each lock bolt’s channel into a long edge at pin height, <span data-chk="lock-bolt-x">4″</span> from the panel’s back edge. Pin height is ¾″ below the saw face, on the joint between the saw-side skin and the frame. Fit the bolts, springs and cross-pin handles, then glue on the second skin and cut the slots through it.</li>
+<li>Screw a pin flange to each end, centred on the pivot axis. Lock only the back pin in its flange.</li>
+<li>Set the panel in place with the back pin in the bearing block’s bushing. Slide the front pin in from the front, through the post’s bushing, into its flange, and lock it with the set screw. Check it turns freely through a full half turn and sits flush with the bench top both ways up.</li>
+<li>Fit the strike plates and their sleeves to shelf 2’s arms: hold the panel flush, push each bolt out against the arm to mark the hole, then drill. Through-bolt the stop dogs to the front frame member, then bolt the bump stops to the post under them. Shim each bump stop until the panel stops flush.</li>
+<li>Mount the miter saw <span data-chk="saw-mount-in">3″</span> in from the back of the panel, with its far end <span data-chk="saw-mount-front">¼″</span> from the front. Check the shelf 3 sweep with the head up, as in <a href="#still-open">Still open</a>.</li>
+</ol>
+
+<h3>10. Locks</h3>
+<figure class="s3d"><img id="stepimg10" alt="The shelf latches, the front post latch and the locking pins (the small orange parts)." width="640" height="480"><figcaption class="note">The shelf latches, the front post latch and the locking pins (the small orange parts).</figcaption></figure>
+<ol class="steps">
+<li>Fit the three shelf latches: two at the shelf 3–4 joint and one on the front post, below the flip pin’s hole, catching under shelf 3’s back edge.</li>
+<li>Drill the locking pin holes in place, through the upright, the gusset and the rail together. Drill the table mode hole with the bench in table mode and level. Fold it to shelf mode and drill the second hole.</li>
+</ol>
+<div class="cu"><figure><img id="stepimg10b" alt="Close-up: A locking pin in table mode: through the back upright, the gusset and the lower rail." width="640" height="480"><figcaption class="note">A locking pin in table mode: through the back upright, the gusset and the lower rail.</figcaption></figure><figure><img id="stepimg10c" alt="Close-up: A shelf 3–4 latch, under the joint between the two shelves, inside the arms. Other parts drawn see-through." width="640" height="480"><figcaption class="note">A shelf 3–4 latch, under the joint between the two shelves, inside the arms. Other parts drawn see-through.</figcaption></figure><figure><img id="stepimg10d" alt="Close-up: The front post latch, below the flip pin’s hole, catching under shelf 3’s back edge. The flip panel and drawers are left out; other parts are see-through." width="640" height="480"><figcaption class="note">The front post latch, below the flip pin’s hole, catching under shelf 3’s back edge. The flip panel and drawers are left out; other parts are see-through.</figcaption></figure></div>
+
+<h3>11. First folds and struts</h3>
+<figure class="s3d"><img id="stepimg11" alt="Halfway through a fold, with the gas struts fitted and the table saw in." width="640" height="480"><figcaption class="note">Halfway through a fold, with the gas struts fitted and the table saw in.</figcaption></figure>
+<ol class="steps">
+<li>Fold it slowly with both saws off, latches shut and the drawers empty. Watch every arm and the leg frame, then unfold it.</li>
+<li>Add the table saw (it must match the blocker 1 check), then the miter saw upright, and fold again.</li>
+<li>Pull the locking pins in table mode, lift shelf 4’s end with a luggage scale, and size the struts from the reading, as in the note under the cut list.</li>
+<li>Fit the strut studs, the base end on the anchor block and the rail end <span data-chk="stud-along">8″</span> from the fixed lower pivot on a 3″ spacer, then fit the struts rod end down. Check that the fold is now balanced near the middle.</li>
+<li>Try the upside-down fold only if the saw passes the check in <a href="#folded-inverted">Folded with the saw upside down</a>.</li>
+</ol>
+<div class="cu"><figure><img id="stepimg11b" alt="Close-up: A gas strut, in table mode: the base end on the anchor block, the rod end on the lower rail." width="640" height="480"><figcaption class="note">A gas strut, in table mode: the base end on the anchor block, the rod end on the lower rail.</figcaption></figure></div>
+
+<h3>12. Wings (optional)</h3>
+<figure class="s3d"><img id="stepimg12" alt="Hook-on wings, the first wing option." width="640" height="480"><figcaption class="note">Hook-on wings, the first wing option.</figcaption></figure>
+<ol class="steps">
+<li>Hook-on wings: fit the saddle cleats, stop blocks, height adjusters, latches and legs, then set the adjusters until each wing is flush with the saw table.</li>
+<li>Slide-out wings: fit the sleeves under the tray floor <span data-chk="bars-rail-gap">⅛″</span> above the lower rail, slide in the bars, then fit the posts and wings.</li>
+</ol>
+
+<h3>13. Finish and use</h3>
+<figure class="s3d"><img id="stepimg13" alt="Finished and folded to shelf mode." width="640" height="480"><figcaption class="note">Finished and folded to shelf mode.</figcaption></figure>
+<ol class="steps">
+<li>Take off the hardware, sand, finish the plywood and lumber, then refit everything.</li>
+<li>Level the bench on its feet in table mode: set each leveling foot about <span data-chk="foot-out">1¼″</span> out first.</li>
+<li>Strap the bench to the wall when parked. Use <a href="#before-fold">Before every fold</a> each time you fold.</li>
+</ol>
+</section>
+
+<section id="cost">
+<h2>Rough cost</h2>
+<p>About <b>$1,170 CAD</b> before tax for the base build, in a range of $950–1,400. With BC tax (5% GST + 7% PST) that’s about <b>$1,050–1,570</b>. The plywood and lumber follow the cutting plan above.</p>
+<table class="stack"><thead><tr><th>Group</th><th>What it covers</th><th class="n">Approx.</th></tr></thead><tbody><tr><td>Plywood</td><td>Per the cutting plan: two 4 × 8′ sheets of ¾″ sanded birch (about $100 each) plus a ¾″ 4 × 4′ panel (about $60), a ½″ 4 × 4′ panel (about $45) and a ¼″ 2 × 4′ panel (about $20)</td><td class="n">$325</td></tr><tr><td>Lumber</td><td>12 premium 8′ 2x4s (about $80) and 5 hardwood sticks, 8′, for the cleats, back rail, bearing block, leg frame, braces, post braces and anchor blocks (about $80)</td><td class="n">$160</td></tr><tr><td>Pivots</td><td>16 bolts with nylon-insert lock nuts, 34 bronze sleeves, 2 ¾″ bronze bushings for the flip pins</td><td class="n">$140</td></tr><tr><td>Steel</td><td>Rods, flat bar, angle, bolt springs, rubber bumpers, 2 pin flanges, 6 carriage bolts for the tray</td><td class="n">$135</td></tr><tr><td>Casters</td><td>4 × 4″ total-locking</td><td class="n">$90</td></tr><tr><td>Gas struts</td><td>2 × about 500 N, with ball studs</td><td class="n">$75</td></tr><tr><td>Other hardware</td><td>Drawer slides, toggle latches, leveling feet, detent pins, barrel bolts, lock braces</td><td class="n">$145</td></tr><tr><td>Consumables</td><td>Screws, glue, finish, edge banding</td><td class="n">$100</td></tr><tr><td><b>Total</b></td><td>Before tax</td><td class="n"><b>$1,170</b></td></tr></tbody></table>
+<p style="margin-top:16px"><b>Options:</b> shelf 3 lid about $40, mostly the piano hinge; it’s cut out of shelf 3, so it needs no extra plywood. Hook-on wings about $190: the ¾″ 4 × 4′ panel becomes a third 4 × 8′ sheet (about $40 more), plus 2 more hardwood sticks and the wing hardware. Slide-out wings about $240–290, mostly the steel tubes, plus the same third sheet.</p>
+<p class="note">Not included: the saws, tools (Forstner bits, a hole saw, a router bit), delivery, and the $50–100 more a specialty dealer may charge for hardwood. These are typical late-2026 big-box and Amazon.ca prices, not checked quotes. Plywood is still the biggest single item, so its grade moves the number most. Small panels cost more per square foot, and not every store carries them in birch: buying full 4 × 8′ sheets for all three adds about $90–110, but leaves big offcuts.</p>
+</section>
+
+<section id="still-open">
+<h2>Still open</h2>
+<ul>
+<li><b>Base-to-fixed-shelf joint.</b> This plan now has each base side frame hold the fixed shelf's two pivot bolts directly: a back upright to the top pivot and a middle upright to the lower one, with the rails turning on the same bolts. Use ½″ bolts long enough to pass through arm, rail and upright (and the gusset, for the lower one), with a washer between each. The gusset on each side frame is what keeps the two uprights and the foot from racking. Still worth confirming: the free write-up doesn't show how the original's base grips the fixed shelf. In this plan the middle of the base has to stay open: from the floor up to <b id="flipfloor"></b> under shelf 2 for the flip, and above <span data-chk="shelfmode-tray-z">5¼″</span> wherever shelf 1's tray folds in. The only cross member in the middle can be the front tie under the front post. A back tie won't fit, because shelf 1's arms sweep that area within 2″ of the floor. Take the main-support detail from the paid plan and move it out of the swing zones. The rails sweep the area behind and below the fixed arm, so a fixed member can only cross a rail's path below the lower rail.</li>
+<li><b>Exact shelf-3 sweep over the miter saw.</b> Folding upright, keep the saw's tallest point within <span data-chk="head-limit-saw">13½″</span> of the saw’s back end, which is <span data-chk="head-limit-edge">20½″</span> from shelf 2’s back edge (the table-saw end) with the saw mounted as below. The model’s fold check clears up to about <span data-chk="head-limit-clear">21″</span> and hits from <span data-chk="head-limit-hit">21¼″</span>, so this leaves ½″. Mount the saw <span data-chk="saw-mount-in">3″</span> in from the back of the flip panel, with its far end <span data-chk="saw-mount-front">¼″</span> from the front; that leaves the most room for the upside-down fold. Check with the head up before you lock in the panel position.</li>
+<li><b>Sag.</b> <span data-chk="shelf-width">40½″</span> shelves of ¾″ plywood would sag under heavy bins on their own. Here each drawer case is glued and screwed under its shelf, and the case back (<span data-chk="case-back-3">8¼″</span> and <span data-chk="case-back-4">14¼″</span> deep) works as a beam, so the shelves stay flat. Don’t add a strip under shelf 4’s back edge: shelf 3’s drawer slides under there in table mode.</li>
+<li><b>Three shelves instead of four?</b> Leaving off shelf 4 brings the folded height down to about <b id="h3"></b>. The cost is outfeed (about <span data-chk="outfeed-3">48″</span>) and only <span data-chk="support-3">22″</span> of right-hand support for the miter saw.</li>
+<li>Verify before cutting with a full-size cardboard mock-up of one side (two rails, four arms) pinned to a wall. Source: <a href="https://owl-gazelle-jkyj.squarespace.com/blog/diy-transforming-storage-shelf">DIY Transforming Storage Shelf</a>. The original plans are <a href="https://owl-gazelle-jkyj.squarespace.com/store-X2iBm/p/transforming-shelf-workbench-plans-convertible-tableshelf-build-plans-transforming-shelf-plans-diy-tableshelf-plans-table-plans-diy">sold here</a>.</li>
+</ul>
+</section>
+<p class="note" style="padding:16px 0 40px">Saw sizes as given: table saw <span data-chk="ts-h">13½″</span> H × <span data-chk="ts-w">28″</span> W × <span data-chk="ts-d">23″</span> D; miter saw <span data-chk="saw-height">15″</span> H (head locked down) × <span data-chk="miter-w">18½″</span> W × <span data-chk="miter-d">24″</span> D, with the saw table <span data-chk="miter-table-h">2¾″</span> above its base (carried over from your earlier measurement; check it). This is a derived plan, not the designer's drawings.</p>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const q=x=>Math.round(x*4)/4, fl=x=>Math.floor(x*4+1e-6)/4;
+const fr=x=>{const n=x<0;x=Math.abs(x);const w=Math.floor(x+1e-9),r=Math.round((x-w)*4);const W=r==4?w+1:w,R=r==4?0:r;return (n?'−':'')+(W||!R?W:'')+['','¼','½','¾'][R]+'″'};
+const f=x=>fr(q(x)), ff=x=>fr(fl(x));
+const T_=0.75, D2=26, D3=22.25, SAWT=13.5, TRAY=14.25;
+const HB={x0:5.5,x1:20,drop:[0,0,9.75,15.75]}; // hanging boxes under shelves 3 and 4: front 14½″, bottom this far below the shelf top
+
+function geo(v){
+  const T=41, d1=21.5, C=5;
+  const p=[-d1,0,D2,D2+D3], S=p.map(x=>T+x);
+  const f1=d1-2.25, b1=f1-25.5;
+  const s1gap=Math.sqrt(d1*d1-(f1+1.75)**2)-3.25;
+  return {T,d1,p,S,f1,b1,s1gap,sup:d1+D2+D3+3.5,holes:[1.75,1.75+d1,1.75+d1+D2,1.75+d1+D2+D3],rear:T-17+1.75,drop:T-TRAY,flip:T-23.3,depth:32.5-Math.min(b1,-8)};
+}
+
+const ah='<defs><marker id="ah" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L6,3L0,6z" fill="currentColor"/></marker></defs>';
+
+function plan(g){
+  let s=ah; const R=(x,y,w,h,c,n)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" class="${c}"${(n?` data-part="${n}" data-m="${x} ${y} ${w} ${h}"`:'')}/>`;
+  s+=R(-8,-26.75,40.5,3.5,'ghost','Base feet')+R(-8,23.25,40.5,3.5,'ghost','Base feet');
+  s+=R(g.p[0]-1.75,-23.25,g.sup,1.5,'sup','Rail (arm support)#ru')+R(g.p[0]-1.75,21.75,g.sup,1.5,'sup','Rail (arm support)#ru');
+  s+=R(-27.75,-20.25,25.5,40.5,'ply','Tray floor+Tray sides+Tray end (bench side)+Tray front lip+Filler panels')+R(-27,-14,23,28,'saw','Table saw (envelope)');
+  s+=`<line x1="-24" y1="0" x2="-7" y2="0" stroke="#111" stroke-width=".5"/>`;
+  s+=R(-1.75,-21.75,25.75,43.5,'ply','Shelf 2 back strip+Shelf 2 side strips+Flip panel')+R(2.25,-19.5,21.75,39,'arm','Flip panel')+R(5.25,-12,18.5,24,'saw','Miter saw base');
+  s+=`<line x1="5.25" y1="-10.5" x2="23.75" y2="-10.5" stroke="#111" stroke-width=".5"/><text x="14.5" y="-8.1" class="sm" text-anchor="middle" fill="#111" style="fill:#111">fence</text>`;
+  s+=R(24.25,-20.25,21.75,40.5,'ply','Shelves 3 and 4')+R(46.5,-20.25,21.75,40.5,'ply','Shelves 3 and 4');
+  s+=`<text x="-15.25" y="4.2" class="sm b" text-anchor="middle" style="fill:#111">table saw</text><text x="-15.25" y="-1.2" class="sm" text-anchor="middle" style="fill:#111">blade</text>`;
+  s+=`<text x="14.5" y="2.2" class="sm b" text-anchor="middle" style="fill:#111">miter saw</text><text x="13.1" y="17.8" class="sm" text-anchor="middle">flip panel</text>`;
+  s+=`<text x="35.1" y="1" class="lbl" text-anchor="middle">shelf 3</text><text x="57.4" y="1" class="lbl" text-anchor="middle">shelf 4</text>`;
+  s+=`<path d="M-34,0 L-29,0" class="arr"/><text x="-33.5" y="-2" class="sm">you</text><text x="-33.5" y="4.2" class="sm">feed →</text>`;
+  s+=`<path d="M14.5,33.5 L14.5,29" class="arr"/><text x="14.5" y="35.6" class="sm" text-anchor="middle">you stand here for the miter saw</text>`;
+  s+=`<path d="M-4,8 L60,8" class="arr" stroke-dasharray="1 .8"/><text x="45" y="11" class="sm">outfeed ≈ <tspan data-chk="outfeed">70″</tspan></text>`;
+  s+=`<line x1="-27.75" y1="-31" x2="68.25" y2="-31" class="dim"/><text x="20" y="-32" class="lbl" text-anchor="middle"><tspan data-chk="bench-length">96″</tspan> long</text>`;
+  s+=`<line x1="71" y1="-20.25" x2="71" y2="20.25" class="dim"/><text x="72" y="0" class="sm"><tspan data-chk="shelf-width">40½″</tspan></text><text x="72" y="3" class="sm">shelves</text>`;
+  s+=`<text x="12" y="-28.5" class="sm" text-anchor="middle">base, outside the rails (≈<tspan data-chk="width-base">53½″</tspan> overall)</text>`;
+  $('plan').innerHTML=s;
+}
+
+function tside(g){
+  const T=g.T,Y=y=>T+12-y,H=T+18; let s=ah;
+  const R=(x,y,w,h,c,n)=>`<rect x="${x}" y="${Y(y+h)}" width="${w}" height="${h}" class="${c}"${(n?` data-part="${n}" data-m="${x} ${y} ${w} ${h}"`:'')}/>`;
+  $('tside').setAttribute('viewBox',`-34 -2 112 ${H}`);
+  s+=`<line x1="-33" y1="${Y(0)}" x2="76" y2="${Y(0)}" stroke="currentColor" stroke-width=".4"/>`;
+  s+=R(-8,5,40.5,1.5,'ghost','Base feet')+R(-1.75,6.5,11.5,T-21.75,'ghost','Base side gussets')+R(-1.75,6.5,3.5,T-7.25,'ghost','Base uprights')+R(7.25,6.5,3.5,T-21.75,'ghost','Base uprights')+R(9.75,6.5,2.5,3.75,'ghost','Strut anchor blocks')+R(23,6.5,3.5,1.5,'ghost','Front floor tie')+`<circle cx="-6" cy="${Y(2)}" r="2" class="piv"/><circle cx="30.5" cy="${Y(2)}" r="2" class="piv"/>`;
+  s+=`<text x="16" y="${Y(12)}" class="sm" text-anchor="middle">base side frame</text>`;
+  s+=R(g.p[0]-1.75,T-4.25,g.sup,3.5,'sup','Rail (arm support)')+R(g.p[0]+9-1.75,T-18.75,g.sup,3.5,'sup','Rail (arm support)');
+  g.p.forEach((p,i)=>{s+=R(p-1.75,T-18.75,3.5,18,'arm','Arm post')+R(p+1.75,T-18.75,9,3.5,'arm','Arm foot');if(i>0)s+=R(p+1.75,T-4.25,9,3.5,'arm','Arm top bar');s+=`<circle cx="${p}" cy="${Y(T-2.5)}" r=".6" class="piv"/><circle cx="${p+9}" cy="${Y(T-17)}" r=".6" class="piv"/>`});
+  const e=-27.75;
+  s+=R(e,T-TRAY,25.5,TRAY,'ghost','Tray floor+Tray sides+Tray end (bench side)+Tray front lip')+R(e+0.75,T-SAWT,23,SAWT,'saw','Table saw (envelope)')+R(e+2.5,T-T_,23,T_,'ply','Filler panels');
+  s+=`<text x="${e+12}" y="${Y(T-7)}" class="sm b" text-anchor="middle" style="fill:#111">table saw</text>`;
+  s+=R(e+4.75,T-TRAY-3,2.5,3,'arm','Leg frame hinge blocks')+R(e+5,1.25,1.5,T-TRAY-2.75,'arm','Leg frame legs (shelf 1)')+R(e+4.75,0,2,0.4,'arm')+`<polygon points="${e+6.5},${Y(10.1)} ${e+6.5},${Y(8.9)} ${e+18.25},${Y(T-TRAY-0.6)} ${e+18.25},${Y(T-TRAY)}" class="arm"/>`+`<text x="${e+7}" y="${Y(3)}" class="sm">leg frame</text>`;
+  s+=R(-1.75,T-T_,4,T_,'ply','Shelf 2 back strip')+R(2.25,T-7,21.75,4.25,'arm','Flip panel')+R(5.25,T-2.75,18.5,2.75,'saw','Miter saw base')+R(10.5,T,8,12.25,'saw','Miter saw head');
+  s+=`<text x="14.5" y="${Y(T+6)}" class="sm b" text-anchor="middle" style="fill:#111">miter</text><text x="13.1" y="${Y(T-5.6)}" class="sm" text-anchor="middle">flip panel</text>`;
+  s+=R(24.5,8,1.5,T-10.75,'arm','Front post')+`<text x="27" y="${Y(14)}" class="sm">front post</text>`;
+  s+=R(-0.25,T-4.75,2.25,4,'arm','Back bearing block');
+  s+=`<line x1="11" y1="${Y(9)}" x2="17" y2="${Y(T-17)}" stroke="currentColor" stroke-width=".8" stroke-linecap="round"/><text x="15.5" y="${Y(14)}" class="sm">gas strut</text>`;
+  [[2,'3'],[3,'4']].forEach(([i,n])=>{const p=g.p[i],dr=HB.drop[i];s+=R(p+HB.x0,T-dr,HB.x1-HB.x0,dr-T_,'box','Case bottoms+Case sides')+`<text x="${p+12.75}" y="${Y(T-dr/2)+0.8}" class="sm" text-anchor="middle" style="fill:#111">drawer</text>`;s+=R(p-1.75,T-T_,21.75,T_,'ply','Shelves 3 and 4')+`<text x="${p+9}" y="${Y(T)-1.2}" class="sm" text-anchor="middle">shelf ${n}</text>`});
+  const p4=g.p[3],lx=p4+9,lz=T-17;s+=R(lx-1.75,1.25,3.5,g.rear-1.25,'arm','Rear leg (shelf 4)')+R(lx-1,0,2,0.4,'arm')+`<polygon points="${lx-1.75},${Y(lz-12.75)} ${lx-1.75},${Y(lz-11.25)} ${lx-12},${Y(lz+0.75)} ${lx-12},${Y(lz-0.75)}" class="arm"/><text x="${lx-9}" y="${Y(lz-9)}" class="sm" text-anchor="end">brace</text>`+`<text x="${p4+11.5}" y="${Y(10)}" class="sm">rear leg</text>`;
+  s+=`<line x1="-31" y1="${Y(0)}" x2="-31" y2="${Y(T)}" class="dim"/><text x="-30.3" y="${Y(T/2)}" class="lbl">${f(T)}</text>`;
+  s+=`<line x1="${e}" y1="${Y(T+16)}" x2="68.25" y2="${Y(T+16)}" class="dim"/><text x="20" y="${Y(T+16.6)}" class="lbl" text-anchor="middle"><tspan data-chk="bench-length">96″</tspan></text>`;
+  s+=`<path d="M-33,${Y(T+2.5)} L${e-0.5},${Y(T+2.5)}" class="arr"/><text x="-33" y="${Y(T+4)}" class="sm">you</text>`;
+  $('tside').innerHTML=s;
+}
+
+function sside(g,id='sside',inv=false){
+  const top=g.S[3],Y=y=>top+6-y; let s='';
+  const R=(x,y,w,h,c,n)=>`<rect x="${x}" y="${Y(y+h)}" width="${w}" height="${h}" class="${c}"${(n?` data-part="${n}" data-m="${x} ${y} ${w} ${h}"`:'')}/>`;
+  $(id).setAttribute('viewBox',`-14 -2 58 ${top+12}`);
+  s+=`<line x1="-13" y1="${Y(0)}" x2="40" y2="${Y(0)}" stroke="currentColor" stroke-width=".4"/>`;
+  s+=R(-8,5,40.5,1.5,'ghost','Base feet')+R(-1.75,6.5,11.5,g.T-21.75,'ghost','Base side gussets')+R(-1.75,6.5,3.5,g.T-7.25,'ghost','Base uprights')+R(7.25,6.5,3.5,g.T-21.75,'ghost','Base uprights')+R(9.75,6.5,2.5,3.75,'ghost','Strut anchor blocks')+R(23,6.5,3.5,1.5,'ghost','Front floor tie')+R(24.5,8,1.5,g.T-10.75,'arm','Front post')+`<circle cx="-6" cy="${Y(2)}" r="2" class="piv"/><circle cx="30.5" cy="${Y(2)}" r="2" class="piv"/>`;
+  s+=R(-1.75,g.S[0]-2.5-1.75,3.5,g.sup,'sup','Rail (arm support)')+R(7.25,g.S[0]-17-1.75,3.5,g.sup,'sup','Rail (arm support)');
+  s+=`<line x1="11.5" y1="${Y(g.T-9)}" x2="11.5" y2="${Y(g.T+5)}" stroke="currentColor" stroke-width=".8" stroke-linecap="round"/>`;
+  g.S.forEach((t,i)=>{s+=R(-1.75,t-18.75,3.5,18,'arm','Arm post')+R(1.75,t-18.75,9,3.5,'arm','Arm foot');if(i>0)s+=R(1.75,t-4.25,9,3.5,'arm','Arm top bar')});
+  const S=g.S;
+  s+=R(g.b1,S[0]-TRAY,25.5,TRAY,'ghost','Tray floor+Tray sides+Tray end (bench side)+Tray front lip')+R(g.b1+0.75,S[0]-SAWT,23,SAWT,'saw','Table saw (envelope)')+R(g.b1+2.5,S[0]-T_,23,T_,'ply','Filler panels');
+  s+=`<text x="${g.b1+12.5}" y="${Y(S[0]-7)}" class="sm b" text-anchor="middle" style="fill:#111">table saw</text>`;
+  if(!inv){
+  s+=R(-1.75,S[1]-T_,4,T_,'ply','Shelf 2 back strip')+R(2.25,S[1]-7,21.75,4.25,'arm','Flip panel')+R(5.25,S[1]-2.75,18.5,2.75,'saw','Miter saw base')+R(10.5,S[1],8,12.25,'saw','Miter saw head');
+  s+=`<text x="13" y="${Y(S[1]+3.5)}" class="sm b" text-anchor="middle" style="fill:#111">miter, head down</text>`;
+  }else{
+  const T=S[1];
+  s+=R(-1.75,T-T_,4,T_,'ply','Shelf 2 back strip')+R(2.25,T-4.25,21.75,4.25,'arm','Flip panel')+R(5.25,T-7,18.5,2.75,'saw','Miter saw base')+R(10.5,T-19.25,8,12.25,'saw','Miter saw head');
+  s+=`<text x="14.5" y="${Y(T-13)}" class="sm b" text-anchor="middle" style="fill:#111">miter</text><text x="14.5" y="${Y(T-15.4)}" class="sm" text-anchor="middle" style="fill:#111">upside down</text>`;
+  s+=`<text x="12" y="${Y(T)-1}" class="sm" text-anchor="middle">flat top, usable shelf</text>`;
+  // shelf 1 at the tightest moment of the fold: its leading corner passes under the saw head's back corner
+  const hx=10.5,hz=T-19.25,c=(g.f1-hx)/g.d1,th=Math.acos(c),dx=-g.d1*c,dz=-g.d1*Math.sin(th);
+  const gap=(T+dz)-0; const clr=hz-(T+dz);
+  s+=`<rect x="${g.b1+dx}" y="${Y(T+dz)}" width="25.5" height="${TRAY}" fill="none" stroke="#e4002b" stroke-width=".3" stroke-dasharray=".8 .5"/>`;
+  s+=`<circle cx="${hx}" cy="${Y(hz)}" r="1.2" fill="none" stroke="#e4002b" stroke-width=".3"/>`;
+  s+=`<text x="${hx-1.6}" y="${Y(hz)-1.4}" class="sm" text-anchor="end" style="fill:#e4002b">≈${clr.toFixed(1)}″ gap at ${Math.round(th*180/Math.PI)}°</text>`;
+  s+=`<text x="${g.b1+dx+1}" y="${Y(T+dz)+2.6}" class="sm" style="fill:#e4002b">shelf 1 mid-fold</text>`;
+  }
+  [2,3].forEach(i=>{const dr=HB.drop[i];s+=R(HB.x0,S[i]-dr,HB.x1-HB.x0,dr-T_,'box','Case bottoms+Case sides')+`<text x="12.75" y="${Y(S[i]-dr/2)-0.4}" class="sm" text-anchor="middle" style="fill:#111">drawer</text><text x="12.75" y="${Y(S[i]-dr/2)+2.2}" class="sm" text-anchor="middle" style="fill:#111">${f(dr-1.5)} clear</text>`;s+=R(-1.75,S[i]-T_,21.75,T_,'ply','Shelves 3 and 4')});
+  S.forEach((t,i)=>{s+=`<line x1="26" y1="${Y(t)}" x2="33" y2="${Y(t)}" class="dim"/><text x="33.5" y="${Y(t)+0.9}" class="lbl">${f(t)}</text><text x="33.5" y="${Y(t)+3.4}" class="sm">shelf ${i+1}</text>`});
+  $(id).innerHTML=s;
+}
+
+function xsec(g){
+  const T=g.T,ax=T-3.5,Y=y=>T+20-y; let s='';
+  const R=(x,y,w,h,c,n)=>`<rect x="${x}" y="${Y(y+h)}" width="${w}" height="${h}" class="${c}"${(n?` data-part="${n}" data-m="${x} ${y} ${w} ${h}"`:'')}/>`;
+  $('xsec').setAttribute('viewBox',`-32 -2 64 ${T+24}`);
+  s+=`<line x1="-31" y1="${Y(0)}" x2="31" y2="${Y(0)}" stroke="currentColor" stroke-width=".4"/>`;
+  s+=`<circle cx="0" cy="${Y(ax)}" r="19.8" class="dim"/>`;
+  [-1,1].forEach(k=>{s+=R(k>0?23.25:-26.75,5,3.5,1.5,'ghost','Base feet')+R(k>0?23.25:-24.75,6.5,1.5,T-7.25,'ghost','Base uprights')+R(k>0?24.75:-25.5,6.5,0.75,T-21.75,'ghost','Base side gussets')});
+  s+=`<circle cx="-25" cy="${Y(2)}" r="2" class="piv"/><circle cx="25" cy="${Y(2)}" r="2" class="piv"/>`;
+  [-1,1].forEach(k=>{s+=R(k>0?20.25:-21.75,T-18.75,1.5,18,'arm','Arm post')+R(k>0?21.75:-23.25,T-4.25,1.5,3.5,'sup','Rail (arm support)')+R(k>0?21.75:-23.25,T-18.75,1.5,3.5,'sup','Rail (arm support)')});
+  s+=R(-19.5,ax-3.5,39,4.25,'arm','Flip panel')+`<circle cx="0" cy="${Y(ax)}" r=".7" class="piv"/>`;
+  [-1,1].forEach(k=>{s+=R(k>0?18.5:-21.5,ax-0.19,3,0.38,'piv')});s+=`<text x="17" y="${Y(ax-2.2)}" class="sm" text-anchor="end">flip lock</text>`;
+  s+=R(-12,T-2.75,24,2.75,'saw','Miter saw base')+R(-4,T,8,12.25,'saw','Miter saw head');
+  s+=R(-12,ax-0.75-2.75,24,2.75,'sawg','Miter saw base@180')+R(-4,ax-0.75-2.75-12.25,8,12.25,'sawg','Miter saw head@180');
+  s+=`<text x="0" y="${Y(T+7)}" class="sm b" text-anchor="middle" style="fill:#111">saw up</text><text x="0" y="${Y(ax-12)}" class="sm" text-anchor="middle">stored</text>`;
+  s+=`<text x="-21" y="${Y(T+15)}" class="sm">↖ you stand</text><text x="-21" y="${Y(T+12.6)}" class="sm">this side</text>`;
+  s+=`<line x1="-20.25" y1="${Y(T+19)}" x2="20.25" y2="${Y(T+19)}" class="dim"/><text x="0" y="${Y(T+19.5)}" class="sm" text-anchor="middle"><tspan data-chk="arms-apart">40½″</tspan> clear between arms</text>`;
+  s+=`<text x="0" y="${Y(ax-20.8)}" class="sm" text-anchor="middle">flip circle ≈<tspan data-chk="sweep-dia">39½″</tspan></text>`;
+  s+=`<text x="22" y="${Y(T-10)}" class="sm">arm</text><text x="25" y="${Y(T-1)}" class="sm">rail</text>`;
+  $('xsec').innerHTML=s;
+}
+
+function tables(g){
+  const T=g.T;
+  $('keyfigs').innerHTML=[[f(T),'table height, both saws flush','hi'],[f(g.S[3]),'folded height'],['96″','bench length'],[`≈54 × ${Math.round(g.depth)}″`,'folded footprint']].map(([b,t,c])=>`<div class="${c||''}"><b>${b}</b><span>${t}</span></div>`).join('');
+  $('s1gap').textContent=ff(g.s1gap);
+  $('flipfloor').textContent=ff(g.flip)+' above the floor';
+  $('h3').textContent=f(g.S[2]);
+  $('clr').tBodies[0].innerHTML=[
+    ['4',g.S[3],'storage','No limit'],
+    ['Drawer under 4',g.S[3]-HB.drop[3]+0.75,'drawer','Inside about 35½ wide × 11 deep × 13″ tall. Fits the box exactly, so nothing hangs below it'],
+    ['3',g.S[2],'storage','Back 7¼″: about 20–21½″, the place for tall items. Under shelf 4’s drawer (the front 14½″): 6″ at its back edge, 5½″ at 10″ from the front, 3¾″ at 5″, and nothing taller than ½″ at the front edge'],
+    ['Drawer under 3',g.S[2]-HB.drop[2]+0.75,'drawer','Inside about 35½ wide × 11 deep × 7″ tall'],
+    ['2 (fixed)',g.S[1],'miter saw, upright','Its tallest point no more than <span data-chk="head-max-h">12¼″</span> above the top and no more than <span data-chk="head-limit-saw">13½″</span> forward of the saw’s back end (with the saw mounted <span data-chk="saw-mount-in">3″</span> in from the panel’s back edge, that’s <span data-chk="head-limit-edge">20½″</span> from shelf 2’s back edge). Lock the head down. Upside down, the flat face takes items up to about 23″ in the back 7¼″, 15″ under shelf 3’s drawer, falling to 8″ at the front edge'],
+    ['1',g.S[0],'table saw, flush',`Nothing may stick up more than ${ff(g.s1gap)} near its leading edge. Blade down, riving knife and fence off`],
+  ].map(r=>`<tr><td>${r[0]}</td><td class="n">${f(r[1])}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('');
+  $('chg').tBodies[0].innerHTML=[
+    ['Arms','L: 18″ post + 9″ bar, both holes in the post','C: 18″ post + 9″ top bar + 9″ foot; lower hole moved 9″ forward to the foot tip','With both holes in the post, the two rails end up on the same line when folded and hit each other. With the lower hole 9″ forward, they stay at least 5½″ apart at every angle'],
+    ['Shelves 3 and 4','On top of the arms','Between the arms, on ¾ × 1½″ cleats','Folding, each shelf’s arm post swings down past the edge of the shelf below. A shelf that sat on top of the arms would be in its way'],
+    ['Under shelves 3 and 4','Nothing','A drawer case at the front of each: 14½″ deep, 39″ wide, hanging 9¾″ under shelf 3 and 15¾″ under shelf 4, each with a 12″ drawer. Optional hinged lid over shelf 3’s drawer','The front of each gap is swept by the shelf above only at a steep angle, so a box there clears the shelf below. Under shelf 3 the miter saw head sets the size. Under shelf 4 it is as big as the fold allows, at the cost of shelf 3’s front, which now takes only low items'],
+    ['Width','28½″ shelves','40½″ shelves set between the arms, 40½″ clear','Room for the miter saw to flip sideways'],
+    ['Rail holes',`1¾, 24, 48, 70¼″ on 72″`,`${g.holes.map(fr).join(', ')} on ${f(g.sup)}`,'Shelf 2 grows to 25¾″ to hold the flip panel and bearings'+'. Shelf 1 sits ¾″ closer so it clears the floor by ¾″ when folded'],
+    ['Shelf 1','21¾″ plywood shelf','Table saw tray 30½ × 25½″ outside, 14¼″ deep, with flush filler panels','Saw table flush with the bench. The tray reaches past the end so the saw front is at the end'],
+    ['Shelf 2','Fixed 23¾″ shelf','Fixed back strip, a 39 × 21¾″ flip panel 4¼″ thick, and side strips','Miter saw table flush when up, flat face flush when flipped'],
+    ['Under shelf 2','Main support','Back rail no more than 3¼″ deep, a bearing block, a centre front post, and an open middle','Shelf 1 swings through here. The flip needs about 23½″ below the top'],
+    ['Legs','Rear legs on shelf 4','Rear legs, plus one hinged leg frame under shelf 1’s tray, <span data-chk="legframe-in">5″</span> in from the end','The table saw end is cantilevered. One frame braced both ways sets up in one move and leaves room for your feet at the end'],
+    ['Casters','In the photos, not in the parts list','Four 4″ total-locking casters under the base feet only','The legs stay on the floor, so the table height is unchanged. Lock the casters in table mode'],
+    ['Table saw wings','None','Optional: hook-on wings on their own legs, or slide-out wings on bars under shelf 1','Both come off before folding; nothing can stick out past shelf 1’s sides while it folds between the base frames'],
+    ['Gas struts','2, optional','2, from a block on each base foot to the lower rail','They push toward shelf mode. With the drawer cases, shelves 3 and 4 outweigh the table saw end, so the bench wants to unfold: the struts help you lift it closed and slow it as it opens'],
+    ['Pivot bolts','3/8″','½″ hex bolts in steel sleeves, nylon washers, counterbored flush where a rail slides past','Saw loads, and no play'],
+    ['Rigidity','One locking pin','Locking pin on each side, latches at all three shelf joints, braced legs on leveling feet','In table mode the linkage can still move. Tying the shelves together and bracing the legs stops it rocking under the saws'],
+  ].map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
+  const cuts=[
+    ['Arm post',8,'18″','2x4, premium or select grade','Top pivot hole 1¾″ from the top, centred. For arms, rails and uprights pick straight, flat boards with no knots near the holes; stud grade is too rough'],
+    ['Arm top bar',6,'9″','2x4','Under the shelf. Not on shelf 1, where the tray sides carry the top'],
+    ['Arm foot',8,'9″','2x4','At the bottom, pointing forward. Lower pivot hole 1¾″ from its tip, centred'],
+    ['Base uprights',4,'2 × '+f(g.T-7.25)+', 2 × '+f(g.T-21.75),'2x4','Back and middle uprights of each base side frame, up to the fixed shelf’s two pivot bolts. Standing on the base foot, their back faces <span data-chk="upright-back">6¼″</span> and <span data-chk="upright-mid">15¼″</span> from the foot’s back end (the table saw end)'],
+    ['Base side gussets',2,'11½ × 19¼″','¾″ plywood','Glued and screwed to the outer faces of the back and middle uprights, sitting on the base foot, flush with the back upright’s back edge. Without it each side frame is three boards meeting at butt joints and racks. The fixed lower pivot bolt and both locking pin holes pass through it'],
+    ['Rail (arm support)',4,f(g.sup),'2x4, premium or select grade',`Holes at ${g.holes.map(fr).join(', ')}. Clamp each side’s two rails together and drill them as a pair, so the hole spacing matches exactly and the linkage doesn’t bind`],
+    ['Shelves 3 and 4',2,'40½ × 21¾″','¾″ plywood','Set between the arms on the cleats. The drawer case glued and screwed underneath stiffens it against sag. Don’t add a strip under shelf 4’s back edge: shelf 3’s drawer slides under there'],
+    ['Shelf cleats',4,'¾ × 1½ × 21¾″','1½ × ¾″ hardwood','Screwed to the inner faces of shelf 3 and 4 arms (post and top bar), flush with the bar tops, 1½″ tall. Only ¾″ thick: the case sides sit right inside them'],
+    ['Case bottoms',2,'39 × 14½″','¾″ plywood','Underside 9¾″ (shelf 3) and 15¾″ (shelf 4) below the shelf top'],
+    ['Case sides',4,'2 × 14½ × 8¼″, 2 × 14½ × 14¼″','¾″ plywood','Screwed through the shelf cleats and up into the shelf; the bottom screws up into them. The slides mount on these'],
+    ['Case backs',2,'37½ × 8¼″, 37½ × 14¼″','¾″ plywood','<span data-chk="case-back-from-edge">7¼″</span> from the shelf’s back edge'],
+    ['Drawer fronts',2,'37¼ × 8″, 37¼ × 14″','¾″ plywood','Inset flush with the shelf front, with a ⅛″ margin all round (to the case sides, the case bottom and the shelf above). Use a flush or recessed pull: nothing may stick out past the front'],
+    ['Drawer box sides',4,'2 × 12 × 7½″, 2 × 12 × 13½″','½″ plywood','Groove for the bottom. The box is 36½″ wide outside: ½″ narrower than the case each side for the slides. ⅜″ clear of the case bottom and the shelf above, 1″ clear of the case back'],
+    ['Drawer box front and back',4,'2 × 35½ × 7½″, 2 × 35½ × 13½″','½″ plywood','The front is screwed to the drawer front from inside'],
+    ['Drawer bottoms',2,'35½ × 11½″','¼″ plywood','In grooves'],
+    ['Drawer slides',2,'12″ pairs','full-extension ball-bearing side-mount, ½″ thick, about 1¾″ tall, with hold-in detent','Cabinet member screwed to the case sides, set back ¾″ for the inset front, centred on the drawer box height. 100 lb rating for the shelf 4 drawer. In table mode shelf 3’s drawer opens about <span data-chk="drawer3-max">7½″</span> before it reaches shelf 4’s case; fold to shelf mode to open it fully'],
+    ['Drawer latches',2,'','turn button or barrel bolt','Holds the drawer shut while folding'],
+    ['Lid (option)',1,'40½ × 14½″','¾″ plywood','Shelf 3 only. Cut from shelf 3, which becomes a 40½ × 7¼″ fixed strip plus this lid. It rests on the shelf cleats'],
+    ['Lid hinge (option)',1,'40″','piano hinge, mortised flush','Along the joint, so the lid lifts at the front. Add a lid stay'],
+    ['Shelf 2 back strip',1,'43½ × 4″','¾″ plywood','Over the fixed arms'],
+    ['Shelf 2 side strips',2,'1¼ × 12¾″','¾″ plywood or hardwood','Keep their inner edges <span data-chk="side-strip-y">20½″</span> from the centre line. The flip panel’s corners swing out to <span data-chk="panel-radius">19.8″</span>, so this leaves about <span data-chk="side-strip-gap">¾″</span>'],
+    ['Flip panel skins',2,'39 × 21¾″','¾″ plywood','The saw mounts on one skin; the other is the flat face'],
+    ['Flip panel frame','1 set','2¾″ deep','2x4 ripped','Perimeter plus 2 cross members. Pivot pins ¾″ below the saw face'],
+    ['Flip lock bolts',2,'⅜″ × 5″ steel pin, square nose','spring bolt in a bored channel','In each long edge of the flip panel, at pin height, <span data-chk="lock-bolt-x">4″</span> from the panel’s back edge. A compression spring behind it pushes it 1½″ out of the edge; a ¼″ cross-pin handle rides in the finger slot'],
+    ['Flip lock finger slots',2,'≈½ × 2″, with a ½″ side notch','cut through the panel','Beside the saw, 2½″ in from each long edge, from skin to skin. The notch is the safety catch: the handle stays drawn only when you put it there'],
+    ['Flip lock strike plates',2,'⅛ × 1½ × 2½″','steel plate with a ⅜″ hole','Screwed to the inner face of each shelf 2 arm’s top bar, hole at pin height (¾″ above the bar’s bottom edge). Back it with a ⅜″ ID steel sleeve ¾″ into the bar. The plate takes the bearing load the thin strip of wood below the hole can’t'],
+    ['Stop dogs',2,'¼ × ¾ × 1″ on a 1½″ steel angle','steel angle','Through-bolted (¼″ bolts) to the front frame member of the panel, not screwed into the plywood edge, which would tear out. On the front end beside the pin, one just below the pin axis and one just above it, both 2¼–3¼″ off centre on the same side'],
+    ['Bump stops',2,'1 × ¾ × ½″ rubber on a small steel angle','rubber bumper','Bolted to each side of the front post, under the dogs. Upright, one dog lands on one pad; upside down, the other dog lands on the other pad. Shim them so the bolts line up with their holes'],
+    ['Pivot pins',2,'¾″ × 4″','steel bolt or rod','One into the back bearing block, one into the front post. Each is fixed to the panel in a pin flange and turns in a ¾″ bronze bushing in the block and post'],
+    ['Pin flanges',2,'¾″ bore, about 2½″ round, ¼″ thick','steel pipe flange or bored steel plate','Screwed to each end of the flip panel, centred on the pivot axis ¾″ below the saw face. A set screw or cross pin locks the pin in it. Lock the back pin first. The front pin goes in last, from the front through the post’s bushing, once the panel is in place: with both pins fixed, the panel won’t fit between the block and the post. Leave ¼″ between each flange and the bearing block or post'],
+    ['Pin bushings',2,'¾″ ID × 1½″','flanged bronze bushing','Pressed into the bearing block and the front post'],
+    ['Back rail',1,'1½ × 2½ × 40½″','hardwood','Between the fixed arms, tight under the shelf'],
+    ['Back bearing block',1,'2¼ × 4 × 6″','hardwood','Bolted to the back rail’s front face, tight under shelf 2’s back strip, 6″ wide across the bench. Glue up three 1½ × 2½ × 6″ layers, then plane to 4″ tall and 2¼″ deep, which leaves ¼″ for the pin flange'],
+    ['Front post',1,f(g.T-2.75-8),'2x4 on edge (1½ × 3½″)','From the front floor tie (about <span data-chk="post-base-z">8″</span> up, on the casters) to the pin. It stands on the tie: drive two 5″ structural screws up through the tie into its end'],
+    ['Front post braces',2,'≈17½″, ends cut at 45°','1½ × ¾″ hardwood','In the plane of the post, one each side: from the floor tie <span data-chk="brace-out">14″</span> out from the centre up to the post’s side <span data-chk="brace-up">12″</span> above the tie. Screwed to the tie’s top and the post’s side. Without them only the tie joint stops the post rocking sideways under the flip panel'],
+    ['Front floor tie',1,'53½″','2x4','Laid flat across the top of both base feet, its back edge <span data-chk="tie-from-end">31″</span> from their back ends. It carries the front post. No back tie'],
+    ['Tray floor',1,'30½ × 25½″','¾″ plywood','The sides, the end and the front lip all stand on it. The top face sits <span data-chk="tray-floor-below">13½″</span> below the bench top'],
+    ['Tray sides',2,'25½ × 13½″','¾″ plywood','Bolted to shelf 1’s arms through the hanger blocks. Notch the front <span data-chk="notch-in">2½″</span> down <span data-chk="notch-down">3¼″</span> so the saw’s fence rails can telescope out sideways'],
+    ['Tray hanger blocks',2,'3½ × 5 × 12¾″','three 2x4 layers glued, plus a ½″ plywood shim','Fill the 5″ gap between each tray side and shelf 1’s arm post, at the post, flush with the tray sides’ tops. Three ⅜″ × 8″ carriage bolts through the side, the block and the post, spread up the block'],
+    ['Filler cleats',2,'¾ × ¾ × 17½″','¾″ plywood strip','On the outer face of each tray side, flush with its top, from the hanger block to the tray end. Carries the filler’s inner edge'],
+    ['Tray end (bench side)',1,'29 × 13½″','¾″ plywood',''],
+    ['Tray front lip',1,'29 × 2″','¾″ plywood','At the operator end. The end stays open above it so you can reach the saw’s switch, blade height wheel, bevel lock and front fence rail. Steel corner angles inside the two front corners make up for the missing wall'],
+    ['Tray corner angles',2,'1½ × 1½ × 10″','steel angle','Outside each open front corner, from the tray floor up to just below the fence-rail notch: one leg screwed to the tray side’s outer face, the other across the front edges of the side and the lip. Inside the corner they would take ½″ off each side of the saw’s space'],
+    ['Dust port hole',1,'to suit your saw','in the tray floor','Under the saw’s dust port, for a hose that goes out underneath. Unplug the hose before folding'],
+    ['Filler panels',2,'5 × 23″','¾″ plywood','Flush with the saw table. Glued and screwed to the filler cleat and the hanger block. They stop <span data-chk="notch-in">2½″</span> short of the operator end, over the fence rail notch'],
+    ['Leg frame legs (shelf 1)',2,'24″','2x2 (1½ × 1½″) hardwood','Threaded insert in the bottom for a leveling foot. Legs <span data-chk="legframe-in">5″</span> in from the operator end, <span data-chk="legframe-width">27″</span> apart outside'],
+    ['Leg frame hinge blocks',2,'1½ × 2½ × 3″','hardwood','Under the tray floor, just outside each leg. The ½″ hinge rod passes through both blocks and the leg tops, which stop 1½″ short of the tray so they can turn. The 3″ drop lets the folded frame lie below the slide-out bars'],
+    ['Leg frame hinge rod',1,'½ × 30″','steel rod, with collars',''],
+    ['Leg frame stretcher',1,'24″','1½ × 1½″ hardwood','Between the legs, <span data-chk="stretcher-up">8″</span> up'],
+    ['Leg frame diagonal',1,'≈28″, cut long and trim to fit','1½ × ¾″ hardwood','Across the operator-side face of the legs, from the stretcher at one leg to the top of the other. Stops sideways racking. On this face it folds under the legs, clear of the slide-out bar sleeves'],
+    ['Leg frame brace cleats',2,'1½ × 1½ × 2¾″','hardwood','Glued and screwed under the tray floor, 10″ along from the hinge rod, just inside each leg. The top end of each lock brace bolts to it'],
+    ['Leg frame lock braces',2,'≈14″ open (two 7″ halves)','folding brace with over-centre lock','Inside each leg: from the leg, 10″ below the rod, to a cleat under the tray 10″ along from the rod. The knee folds in toward the rod, so the folded brace lies flat. Snaps rigid when the frame is down'],
+    ['Rear leg (shelf 4)',2,f(g.rear-1.25),'2x4','Hole 1¾″ from the top. Threaded insert in the bottom for a leveling foot'],
+    ['Rear leg braces',2,'1½ × 1½ × 17½″','hardwood','Holes <span data-chk="rear-brace-holes">15¼″</span> apart. Bolted to the leg’s face nearest the bench, <span data-chk="rear-brace-down">12″</span> below its pivot; in table mode pinned to the lower rail <span data-chk="rear-brace-along">12″</span> along from the leg. Folds up against the leg'],
+    ['Leveling feet',4,'⅜″-16 × 2″ stud, 1½″ pad','swivel leveling foot + threaded insert','Under the rear legs and shelf 1’s leg frame. Set about <span data-chk="foot-out">1¼″</span> out, which leaves ±½″ of adjustment'],
+    ['Shelf latches',3,'about 3″','toggle draw latch, 150 lb or more','Two at the shelf 3–4 joint, under the side cleats. One on the front post’s front face, below the flip pin’s hole (so the front pin can come out) and catching under shelf 3’s back edge: that one needs about 4″ of reach'],
+    ['Barrel bolts',2,'½″ × 3″','steel barrel bolt','Under shelf 1’s fillers at the leading edge, shooting 1″ into the fixed back rail'],
+    ['Locking pins',2,'½″ × 4½″','detent pin with ring and lanyard','One pin per side, two holes in the base, both through the gusset as well. Table mode: through the back upright at the lower pivots’ height, <span data-chk="pin-table-behind">9″</span> behind the fixed lower pivot, into a rail hole <span data-chk="pin-table-railend">14¼″</span> from the rail’s end. Shelf mode: through the middle upright, <span data-chk="pin-shelf-below">14″</span> below the fixed lower pivot, into a rail hole <span data-chk="pin-shelf-railend">9¼″</span> from the end. Drill each hole through the upright and rail together, in place: in table mode with the rails level, in shelf mode with them plumb (check with a level). In shelf mode the pin is also what holds the rails at plumb. Tie each pin to its upright so it can’t get lost'],
+    ['Pivot bolts, moving shelves',10,'½ × 3½″','hex bolt, nyloc nut','Through arm and rail on shelves 1, 3 and 4. Counterbore head and nut flush: the rails slide past the base uprights'],
+    ['Pivot bolts, rear legs',2,'½ × 5″','hex bolt, nyloc nut','Shelf 4’s lower pivot: arm, rail and rear leg. Head outside the leg, nut counterbored in the arm'],
+    ['Pivot bolts, fixed shelf',4,'2 × ½ × 5½″ (upper), 2 × ½ × 6″ (lower)','hex bolt, nyloc nut','Arm, rail and base upright; the lower ones also pass the base gusset. Head outside, nut counterbored in the arm'],
+    ['Hook-on wings (option 1)',2,'25½ × 20″','¾″ plywood, edge-banded','Flush with the saw table. Saddle cleats underneath: ¾ × 2″ inside the arm, 17½″ long, butting the arm post and notched 3″ at two places for the latches; and ¾ × 2″ outside the rail, 21″ long'],
+    ['Wing stop blocks (option 1)',2,'¾ × 2¼ × 3½″','hardwood','On the outer cleat’s end, dropping over the end of the upper rail'],
+    ['Wing draw latches (option 1)',4,'about 3″','toggle draw latch','Two per wing, under its inner edge, 6″ and 15″ from the operator end of shelf 1 (in the cleat notches). Catch under shelf 1’s filler; leave the catches fitted'],
+    ['Wing height adjusters (option 1)',4,'⅜″-16','nylon-tipped adjuster + threaded insert','Under the wing where it rests on the upper rail, 3″ and 17″ along'],
+    ['Wing leg lock braces (option 1)',4,'≈13″ open','folding lock brace','From each leg, 15″ below the top, to the wing’s underside 10″ in'],
+    ['Wing leg diagonals (option 1)',2,'≈37½″, cut long and trim to fit','1½ × ¾″ hardwood','Across the inner faces of each pair of legs, from the stretcher at one leg to near the top of the other'],
+    ['Wing legs (option 1)',4,f(41-0.75-1.25),'1½ × 1½″ hardwood','Two per wing near the outer edge, hinged under the wing, with a stretcher 6″ up and a leveling foot each'],
+    ['Slide-out bars (option 2)',8,'1 × ¾ × 34″','steel tube','Two positions under the tray floor: 2–4″ from the operator end and 11½–13½″ in, a left and a right bar side by side at each. They pull out 16″'],
+    ['Bar sleeves (option 2)',4,'≈1⅛ × ⅞ × 39½″','steel tube or hardwood channel','Under the tray floor, <span data-chk="bars-rail-gap">⅛″</span> above the lower rail at the 11½″ position'],
+    ['Wing posts (option 2)',4,'1 × 1 × 13½″','steel tube or hardwood','Drop into sockets at the bar ends, carry the wing'],
+    ['Slide-out wings (option 2)',2,'25½ × 16″','¾″ plywood','Same outer saddle cleat as option 1'],
+    ['Gas struts',2,'600 mm extended, 250 mm stroke (23.6″, 9.8″)','gas spring with eye or ball-socket ends','Used between <span data-chk="strut-min">16.2″</span> (table mode) and <span data-chk="strut-max">23.1″</span> (folded), so it never bottoms out or tops out. Rod end down at the base, body up at the rail. Force: see the note under the cut list'],
+    ['Strut anchor blocks',2,'2½ × 1½ × 3¾″','hardwood','Standing on each base foot, against the outer face of the middle upright, just past the gusset: <span data-chk="anchor-x0">17¾</span>–<span data-chk="anchor-x1">20¼″</span> from the foot’s back end (the table saw end). The anchor stud is <span data-chk="anchor-x">19″</span> from that end and <span data-chk="anchor-z">9″</span> off the floor'],
+    ['Strut studs',4,'10 mm ball stud or ½″ shoulder bolt','steel','Base end: in the anchor block, 9″ off the floor. Rail end: on the lower rail <span data-chk="stud-along">8″</span> from the fixed lower pivot toward shelf 4, with a 3″ spacer out to the strut'],
+    ['Pivot sleeves','32','½″ ID','steel or bronze bushing','Press into every pivot hole in the arms (16), rails (16) and rear legs (2), so the bolts don’t wear the wood oval. Nylon washer between each pair of parts'],
+    ['Base feet',2,'40½″','2x4','Outside the rails, with a caster under each end, <span data-chk="caster-spacing">36½″</span> apart. They stick out 6″ past the base at each end: folded, the bench is about 89″ tall, and the wider wheelbase lets it take about 60% more push at the top before it tips. Strap it to the wall when parked, and roll it slowly in shelf mode'],
+    ['Casters',4,'4″ wheel','total-locking, plate mount','Base only, about 5″ mounting height'],
+  ];
+  // where to buy: Home Depot for lumber and common hardware, Amazon.ca for specialty hardware.
+  // Search links, not product pages: check stock and the exact size before buying.
+  const HD=q=>['Home Depot','https://www.homedepot.ca/search?q='+encodeURIComponent(q),q],
+    // RONA product pages for the lumber and sheet goods (rona.ca blocks automated checks, so these are pages its search index lists, not a site search)
+    // Home Depot item pages, by row name first, then by search. Rows with no listed item keep a search link.
+    HDI={'2x4x8 SPF stud':[['Home Depot','https://www.homedepot.ca/product/1000112108']],
+      '3/4 inch sanded plywood 4x8':[['Home Depot','https://www.homedepot.ca/product/hdg-3-4-inch-x-4-feet-x-8-feet-sanded-birch-plywood/1001860350']],
+      '1/2 inch sanded plywood 4x8':[['Home Depot','https://www.homedepot.ca/product/metrie-1-2-inch-x-4-feet-x-8-feet-sanded-birch-plywood/1001822308']],
+      '1/4 inch sanded plywood 4x8':[['Home Depot','https://www.homedepot.ca/product/hdg-1-4-inches-6mm-4x8-sanded-gs1-fir-plywood/1000113424']],
+      'barrel bolt 3 inch':[['Home Depot','https://www.homedepot.ca/product/everbilt-3-inch-barrel-bolt-zinc-plated-1-pack/1000773444']],
+      'continuous piano hinge 48 inch':[['Home Depot (72″, cut)','https://www.homedepot.ca/product/everbilt-72-inch-x-2-inch-nickel-continuous-hinge-1-pc-/1000770024']],
+      '1/2 inch steel rod 36 inch':[['Home Depot','https://www.homedepot.ca/product/paulin-1-2-x-36-inch-steel-round-rod/1000126721']],
+      'steel square tube 1 inch':[['Home Depot','https://www.homedepot.ca/product/paulin-1-x-36-x-0-065-inch-steel-square-tube/1000126763']],
+      'Pivot pins':[['Home Depot (¾″ rod)','https://www.homedepot.ca/product/paulin-3-4-x-36-inch-steel-round-rod/1000126723']],
+      'Front post':[['Home Depot','https://www.homedepot.ca/product/1000112108']],
+      'Pivot bolts, moving shelves':[['Home Depot bolt','https://www.homedepot.ca/product/paulin-1-2-inch-13-x-3-1-2-inch-grade-2-hex-bolt-coarse-thread-1pc/1000123574'],['nut','https://www.homedepot.ca/product/paulin-1-2-13-inch-nylon-insert-stop-nut-pozi-lok-zinc-plated-grade-5-unc/1000122839']],
+      'Pivot bolts, rear legs':[['Home Depot bolt','https://www.homedepot.ca/product/paulin-1-2-inch-13-x-5-inch-grade-2-hex-bolt-coarse-thread-1pc/1000123629'],['nut','https://www.homedepot.ca/product/paulin-1-2-13-inch-nylon-insert-stop-nut-pozi-lok-zinc-plated-grade-5-unc/1000122839']],
+      'Pivot bolts, fixed shelf':[['Home Depot 6″ bolt','https://www.homedepot.ca/product/paulin-1-2x6-hex-hd-cap-screw-gr2-unc/1000123647'],['nut','https://www.homedepot.ca/product/paulin-1-2-13-inch-nylon-insert-stop-nut-pozi-lok-zinc-plated-grade-5-unc/1000122839']],
+      'Bar sleeves (option 2)':null},
+    RN={'2x4x8 SPF stud':'https://rona.ca/en/product/spruce-stud-2-x-4-x-8-ep248s-0971047',
+      '3/4 inch sanded plywood 4x8':'https://rona.ca/en/product/3-4-in-x-4-ft-x-8-ft-plywood-fir-select-cp34ss-0938022',
+      '1/2 inch sanded plywood 4x8':'https://rona.ca/en/product/1-2-in-x-4-ft-x-8-ft-plywood-acx-g1s-g4715225045480-0938031',
+      '1/4 inch sanded plywood 4x8':'https://rona.ca/en/product/mccorry-1-4-in-x-4-ft-x-4-ft-lauan-underlayment-plywood-ply-06-00283-51206977',
+      '1x2 poplar 8 ft':'https://rona.ca/en/product/metrie-select-d4s-1-in-x-2-in-x-6-ft-clear-poplar-board-lp102-06-3437027'},AZ=q=>['Amazon.ca','https://www.amazon.ca/s?k='+encodeURIComponent(q)];
+  const BUY=[
+    [/^Flip lock bolts /,()=>HD('3/8 inch steel rod 36 inch')],[/^Flip lock finger slots /,()=>HD('1/2 inch spiral router bit')],
+    [/^Flip lock strike plates /,()=>HD('1/8 inch flat steel bar 1-1/2 inch')],
+    [/^Stop dogs /,()=>HD('steel angle 1-1/2 inch 1/8')],[/^Bump stops /,()=>AZ('rubber bumper pad bolt-on 1 inch')],
+    [/^Tray corner angles /,()=>HD('steel angle 1-1/2 inch 1/8')],[/^Dust port hole /,()=>HD('hole saw kit')],[/^Strut anchor blocks /,()=>HD('2x4 hardwood poplar board')],[/^Strut studs /,()=>AZ('10mm ball stud gas spring mount')],[/^Casters /,()=>AZ('4 inch total lock caster plate mount')],
+    [/^Back rail |^Back bearing block /,()=>HD('2x4 hardwood poplar board')],[/^Pin flanges /,()=>HD('3/4 inch black iron floor flange')],[/^Pin bushings /,()=>AZ('3/4 inch ID bronze flanged bushing 1-1/2 inch long')],[/^Tray hanger blocks /,()=>HD('2x4x8 SPF stud')],[/^Front post /,()=>HD('4x4 8 ft douglas fir')],
+    [/gas spring/,()=>AZ('gas spring 600mm 250mm stroke eye end')],[/detent pin/,()=>AZ('1/2 inch detent pin ring lanyard')],
+    [/toggle draw latch/,()=>AZ('toggle draw latch 150 lb')],[/leveling foot/,()=>AZ('swivel leveling foot 3/8-16 threaded insert')],
+    [/nylon-tipped adjuster/,()=>AZ('nylon tipped leveler 3/8-16 threaded insert')],[/bushing/,()=>AZ('1/2 inch ID bronze bushing flanged')],
+    [/drawer.*side-mount|ball-bearing side-mount/,()=>AZ('12 inch full extension ball bearing drawer slide soft close')],
+    [/folding (lock )?brace/,()=>AZ('folding locking brace hinge support heavy duty')],[/ball stud|shoulder bolt/,()=>AZ('10mm ball stud gas spring mount')],
+    [/caster/,()=>AZ('4 inch total lock caster plate mount')],[/piano hinge/,()=>HD('continuous piano hinge 48 inch')],
+    [/barrel bolt/,()=>HD('barrel bolt 3 inch')],[/turn button/,()=>HD('barrel bolt 2 inch')],
+    [/hex bolt/,()=>HD('1/2 inch hex bolt nylon lock nut')],[/steel rod|steel bolt or rod/,()=>HD('1/2 inch steel rod 36 inch')],
+    [/steel tube/,()=>HD('steel square tube 1 inch')],[/4x4/,()=>HD('4x4 8 ft pressure treated')],
+    [/2x4/,()=>HD('2x4x8 SPF stud')],[/¼″ plywood/,()=>HD('1/4 inch sanded plywood 4x8')],[/½″ plywood/,()=>HD('1/2 inch sanded plywood 4x8')],
+    [/plywood/,()=>HD('3/4 inch sanded plywood 4x8')],[/hardwood/,c=>HD(/¾″/.test(c[3]+c[2])?'1x2 poplar 8 ft':'2x2 poplar 8 ft')],
+  ];
+  const buy=c=>{const t=c[0]+' '+c[2]+' '+c[3],m=BUY.find(([re])=>re.test(t));if(!m)return '';const [st,u,q]=m[1](c),A=(t,h)=>`<a href="${h}" target="_blank" rel="noopener">${t}</a>`;
+    let main=A(st,u);if(st=='Home Depot'){const it=c[0] in HDI?HDI[c[0]]:HDI[q];main=it?it.map(([t,h])=>A(t,h)).join(' · '):A('Home Depot (search)',u)}
+    return main+(RN[q]?` · <a href="${RN[q]}" target="_blank" rel="noopener">RONA</a>`:'')};
+  document.querySelector('#cuts tbody').innerHTML=cuts.map(c=>`<tr>${c.map((v,i)=>`<td${i==1?' class="n"':''}>${v}</td>`).join('')}<td>${buy(c)}</td></tr>`).join('');
+}
+
+function draw(){
+  cutplan(geo(document.querySelector('input[name=ht]:checked')?.value||'41'));
+  const v=document.querySelector('input[name=ht]:checked')?.value||'41', g=geo(v);
+  plan(g);tside(g);sside(g);sside(g,'sinv',true);xsec(g);tables(g);
+}
+document.querySelectorAll('input[name=ht]').forEach(r=>r.addEventListener('change',draw));
+draw();
+
+
+/* ---------- cutting plan ---------- */
+// cut-list optimizer: MaxRects (2D) for sheet goods, best-fit decreasing (1D) for lumber
+function packSheets(parts,W,H,kerf){
+  // parts: [{n,w,h}] (w,h in inches). Returns sheets: [{placed:[{n,x,y,w,h,rot}]}]
+  const orders=[
+    (a,b)=>b.w*b.h-a.w*a.h,
+    (a,b)=>Math.max(b.w,b.h)-Math.max(a.w,a.h),
+    (a,b)=>(b.w+b.h)-(a.w+a.h),
+    (a,b)=>Math.min(b.w,b.h)-Math.min(a.w,a.h),
+  ];
+  let best=null;
+  for(const ord of orders)for(const rule of ['bssf','baf','blsf']){
+    const list=parts.slice().sort(ord),sheets=[];
+    for(const p of list){
+      let done=false;
+      for(const sh of sheets){if(place(sh,p,rule)){done=true;break}}
+      if(!done){const sh={free:[{x:0,y:0,w:W+kerf,h:H+kerf}],placed:[]};if(!place(sh,p,rule))throw new Error('part too big: '+p.n);sheets.push(sh)}
+    }
+    // score: fewest sheets, then most usable offcut (largest free rect) on the last sheet
+    const last=sheets[sheets.length-1],big=Math.max(0,...last.free.map(f=>f.w*f.h));
+    const score=sheets.length*1e7-big;
+    if(!best||score<best.score)best={score,sheets};
+  }
+  return best.sheets.map(s=>({placed:s.placed,free:s.free}));
+  function place(sh,p,rule){
+    let bestF=null,bs=Infinity,bs2=Infinity;
+    for(const [w,h,rot] of [[p.w+kerf,p.h+kerf,false],[p.h+kerf,p.w+kerf,true]]){
+      for(const f of sh.free){if(w<=f.w+1e-9&&h<=f.h+1e-9){
+        const lw=f.w-w,lh=f.h-h;let a,b;
+        if(rule=='bssf'){a=Math.min(lw,lh);b=Math.max(lw,lh)}else if(rule=='blsf'){a=Math.max(lw,lh);b=Math.min(lw,lh)}else{a=f.w*f.h-w*h;b=Math.min(lw,lh)}
+        if(a<bs||(a==bs&&b<bs2)){bs=a;bs2=b;bestF={x:f.x,y:f.y,w,h,rot}}}}
+    }
+    if(!bestF)return false;
+    const r=bestF;sh.placed.push({n:p.n,x:r.x,y:r.y,w:r.w-kerf,h:r.h-kerf,rot:r.rot});
+    // split free rects
+    const nf=[];
+    for(const f of sh.free){
+      if(r.x>=f.x+f.w||r.x+r.w<=f.x||r.y>=f.y+f.h||r.y+r.h<=f.y){nf.push(f);continue}
+      if(r.x>f.x)nf.push({x:f.x,y:f.y,w:r.x-f.x,h:f.h});
+      if(r.x+r.w<f.x+f.w)nf.push({x:r.x+r.w,y:f.y,w:f.x+f.w-r.x-r.w,h:f.h});
+      if(r.y>f.y)nf.push({x:f.x,y:f.y,w:f.w,h:r.y-f.y});
+      if(r.y+r.h<f.y+f.h)nf.push({x:f.x,y:r.y+r.h,w:f.w,h:f.y+f.h-r.y-r.h});
+    }
+    sh.free=nf.filter((a,i)=>!nf.some((b,j)=>j!=i&&a.x>=b.x-1e-9&&a.y>=b.y-1e-9&&a.x+a.w<=b.x+b.w+1e-9&&a.y+a.h<=b.y+b.h+1e-9&&(j<i||a.w*a.h<b.w*b.h)));
+    return true;
+  }
+}
+function packBoards(parts,L,kerf){
+  // parts [{n,l}] -> boards [{cuts:[{n,x,l}],used}]
+  const list=parts.slice().sort((a,b)=>b.l-a.l),boards=[];
+  for(const p of list){
+    if(p.l>L)throw new Error('too long: '+p.n);
+    let bi=-1,left=Infinity;
+    boards.forEach((b,i)=>{const r=L-b.used-p.l;if(r>=-1e-9&&r<left){left=r;bi=i}});
+    if(bi<0){boards.push({cuts:[],used:0});bi=boards.length-1}
+    const b=boards[bi];b.cuts.push({n:p.n,x:b.used,l:p.l});b.used+=p.l+kerf;
+  }
+  return boards;
+}
+
+// the parts to cut, per material, for option o (0 base, 1 hook-on wings, 2 slide-out wings).
+// checks/check-plan.js compares these with the cut list, so keep the two in step.
+function cpParts(g,o){
+  const R=(n,q,w,h)=>Array.from({length:q},()=>({n,w,h})),Lx=(n,q,l)=>Array.from({length:q},()=>({n,l}));
+  const P34=[...R('Shelf 3',1,40.5,21.75),...R('Base side gusset',2,11.5,19.25),...R('Filler cleat',2,17.5,0.75),...R('Shelf 4',1,40.5,21.75),...R('Flip panel skin',2,39,21.75),
+    ...R('Case bottom',2,39,14.5),...R('Case side, shelf 3',2,14.5,8.25),...R('Case side, shelf 4',2,14.5,14.25),
+    ...R('Case back, shelf 3',1,37.5,8.25),...R('Case back, shelf 4',1,37.5,14.25),
+    ...R('Drawer front, shelf 3',1,37.25,8),...R('Drawer front, shelf 4',1,37.25,14),
+    ...R('Shelf 2 back strip',1,43.5,4),...R('Shelf 2 side strip',2,12.75,1.25),
+    ...R('Tray floor',1,30.5,25.5),...R('Tray side',2,25.5,13.5),...R('Tray end',1,29,13.5),...R('Tray front lip',1,29,2),...R('Filler panel',2,23,5)];
+  if(o==1)P34.push(...R('Hook-on wing',2,25.5,20),...R('Wing inner cleat',2,17.5,2),...R('Wing outer cleat',2,21,2),...R('Wing stop block',2,3.5,2.25));
+  if(o==2)P34.push(...R('Slide-out wing',2,25.5,16),...R('Wing outer cleat',2,21,2));
+  const P12=[...R('Hanger block shim',2,3.5,12.75),...R('Drawer side, shelf 3',2,12,7.5),...R('Drawer side, shelf 4',2,12,13.5),...R('Drawer front/back, shelf 3',2,35.5,7.5),...R('Drawer front/back, shelf 4',2,35.5,13.5)];
+  const P14=R('Drawer bottom',2,35.5,11.5);
+  const L24=[...Lx('Rail',4,g.sup),...Lx('Arm post',8,18),...Lx('Arm top bar',6,9),...Lx('Arm foot',8,9),...Lx('Base upright, back',2,g.T-7.25),...Lx('Base upright, middle',2,g.T-21.75),
+    ...Lx('Front post',1,g.T-2.75-8),...Lx('Tray hanger layer',6,12.75),...Lx('Front floor tie',1,53.5),...Lx('Rear leg',2,g.rear-1.25),...Lx('Base foot',2,40.5),...Lx('Flip frame, long (rip 2¾″)',2,39),...Lx('Flip frame, short (rip 2¾″)',4,18.75)];
+  const H15=[...Lx('Leg frame leg',2,24),...Lx('Leg frame brace cleat',2,2.75),...Lx('Leg frame stretcher',1,24),...Lx('Rear leg brace',2,17.5)];
+  if(o==1)H15.push(...Lx('Wing leg',4,41-0.75-1.25));
+  const H34=[...Lx('Shelf cleat',4,21.75),...Lx('Leg frame diagonal',1,28.5),...Lx('Front post brace',2,17.5)];if(o==1)H34.push(...Lx('Wing leg diagonal',2,38));
+  const H25=[...Lx('Back rail',1,40.5),...Lx('Bearing block layer (glue 3, plane to 4″)',3,6),...Lx('Leg frame hinge block',2,3),...Lx('Strut anchor block',2,3.75)];
+  return {P34,P12,P14,L24,H15,H34,H25};
+}
+function cutplan(g){
+  const o=+(document.querySelector('input[name=cpo]:checked')?.value||0),K=0.125;
+  const {P34,P12,P14,L24,H15,H34,H25}=cpParts(g,o);
+  // full 4 × 8′ sheets; the last one drops to a 4 × 4′ or 2 × 4′ panel if its parts fit one
+  const sheets=[['¾″ plywood',P34],['½″ plywood',P12],['¼″ plywood',P14]].map(([nm,P])=>{const S=packSheets(P,96,48,K);S.forEach(x=>{x.W=96;x.H=48});
+    const last=S[S.length-1],lp=last.placed.map(q=>({n:q.n,w:q.rot?q.h:q.w,h:q.rot?q.w:q.h}));
+    for(const [W,H] of [[48,24],[48,48]]){try{const T=packSheets(lp,W,H,K);if(T.length==1){Object.assign(last,T[0],{W,H});break}}catch(e){}}
+    return [nm,S,P]});
+  // 1D with restarts
+  const boards=(P,L)=>{let best=packBoards(P,L,K),seed=11;const r=()=>(seed=(seed*16807)%2147483647)/2147483647;
+    for(let t=0;t<600;t++){const sh=P.slice().sort((a,b)=>b.l-a.l+(r()-0.5)*30),bs=[];
+      for(const p of sh){let bi=bs.findIndex(b=>L-b.used-p.l>=-1e-9);if(bi<0){bs.push({cuts:[],used:0});bi=bs.length-1}bs[bi].cuts.push({n:p.n,x:bs[bi].used,l:p.l});bs[bi].used+=p.l+K}
+      if(bs.length<best.length)best=bs}
+    return best};
+  const lum=[['2x4, 8′',L24,96],['Hardwood 1½ × 1½″, 8′',H15,96],['Hardwood 1½ × ¾″, 8′',H34,96],['Hardwood 1½ × 2½″, 8′',H25,96]].map(([nm,P,L])=>[nm,boards(P,L),L,P]);
+  const fr=v=>{const w=Math.floor(v+1e-6),r=v-w,m={0:'',0.125:'⅛',0.25:'¼',0.375:'⅜',0.5:'½',0.625:'⅝',0.75:'¾',0.875:'⅞'}[Math.round(r*8)/8];return (w||!m?w:'')+(m||'')};
+  const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+  let h='';
+  sheets.forEach(([nm,S,P])=>{
+    const used=P.reduce((a,p)=>a+p.w*p.h,0);
+    S.forEach((sh,si)=>{
+      const tags=[];let svg=`<svg viewBox="-1 -1 ${sh.W+2} ${sh.H+2}" style="max-width:${sh.W/96*100}%" role="img" aria-label="${esc(nm)} sheet ${si+1} of ${S.length}: ${sh.placed.length} parts">`+
+        `<defs><pattern id="hx${nm[0]}${si}" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="2" stroke="currentColor" stroke-width=".35" opacity=".35"/></pattern></defs>`+
+        `<rect x="0" y="0" width="${sh.W}" height="${sh.H}" fill="url(#hx${nm[0]}${si})" stroke="currentColor" stroke-width=".3"/>`;
+      sh.placed.forEach(p=>{const W=p.rot?p.h:p.w,H=p.rot?p.w:p.h,dw=p.w,dh=p.h,lab=esc(p.n),dim=`${fr(Math.max(W,H))} × ${fr(Math.min(W,H))}`;
+        svg+=`<rect x="${p.x}" y="${p.y}" width="${dw}" height="${dh}" fill="var(--wood)" stroke="currentColor" stroke-width=".25"/>`;
+        const fs=Math.min(1.7,dh*0.32,dw/(Math.max(lab.length,dim.length)*0.56));
+        if(fs>=0.9&&dh>=2.2)svg+=`<text x="${p.x+dw/2}" y="${p.y+dh/2-fs*0.15}" font-size="${fs}" text-anchor="middle" fill="currentColor">${lab}</text><text x="${p.x+dw/2}" y="${p.y+dh/2+fs*1.05}" font-size="${fs*0.85}" text-anchor="middle" fill="currentColor" opacity=".75">${dim}</text>`;
+        else{const t=tags.length+1;tags.push(`${t}: ${lab}, ${dim}″`);const f2=Math.min(1.3,dh*0.8,dw*0.5);svg+=`<text x="${p.x+dw/2}" y="${p.y+dh/2+f2*0.35}" font-size="${f2}" text-anchor="middle" fill="currentColor">${t}</text>`}});
+      svg+='</svg>';
+      const area=sh.placed.reduce((a,p)=>a+p.w*p.h,0);
+      const sz=sh.W==96?'4 × 8′ sheet':sh.H==48?'4 × 4′ panel':'2 × 4′ panel';
+      h+=`<div class="sheet"><h3>${nm}, ${S.length>1?`piece ${si+1} of ${S.length}: `:''}${sz} <span class="note">· ${sh.placed.length} parts, ${Math.round(area/(sh.W*sh.H)*100)}% used</span></h3>${svg}${tags.length?`<p class="legend">${tags.join(' · ')}</p>`:''}</div>`;
+    });
+  });
+  lum.forEach(([nm,B,L,P])=>{
+    let rows='';const bh=3.5,gap=1.6,Hh=B.length*(bh+gap);
+    let svg=`<svg viewBox="-1 -1 ${L+2} ${Hh+1}" role="img" aria-label="${esc(nm)}: ${B.length} boards">`;
+    B.forEach((b,bi)=>{const y=bi*(bh+gap);svg+=`<rect x="0" y="${y}" width="${L}" height="${bh}" fill="url(#hxl)" stroke="currentColor" stroke-width=".2"/>`;
+      b.cuts.forEach(c=>{const lab=esc(c.n),fs=Math.min(1.25,c.l/(lab.length*0.56+0.5));svg+=`<rect x="${c.x}" y="${y}" width="${c.l}" height="${bh}" fill="var(--wood)" stroke="currentColor" stroke-width=".2"/>`;
+        if(fs>=0.7)svg+=`<text x="${c.x+c.l/2}" y="${y+bh*0.45}" font-size="${fs}" text-anchor="middle" fill="currentColor">${lab}</text>`;
+        svg+=`<text x="${c.x+c.l/2}" y="${y+bh*0.85}" font-size="${Math.min(1.05,c.l/3.5)}" text-anchor="middle" fill="currentColor" opacity=".75">${fr(c.l)}″</text>`});
+      const left=L-b.used+K;if(left>=6)svg+=`<text x="${L-0.4}" y="${y+bh*0.62}" font-size="1" text-anchor="end" fill="currentColor" opacity=".6">${fr(left)}″ offcut</text>`});
+    svg='<svg style="display:none"><defs><pattern id="hxl" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="2" stroke="currentColor" stroke-width=".3" opacity=".35"/></pattern></defs></svg>'+svg+'</svg>';
+    h+=`<div class="sheet"><h3>${nm} <span class="note">· ${B.length} board${B.length>1?'s':''}, ${P.length} part${P.length>1?'s':''}</span></h3>${svg}</div>`;
+  });
+  $('cpv').innerHTML=h;
+  const cnt=nm=>{const S=sheets.find(x=>x[0]==nm)[1],f=S.filter(x=>x.W==96).length,o=S.filter(x=>x.W!=96).map(x=>x.H==48?'4×4′':'2×4′');return (f?f+' × 4×8′':'')+(f&&o.length?' + ':'')+o.join(' + ')};
+  $('cpsum').innerHTML=[[cnt('¾″ plywood'),'¾″ plywood','hi'],[cnt('½″ plywood'),'½″ plywood'],[cnt('¼″ plywood'),'¼″ plywood'],[lum[0][1].length+' 2x4s + '+lum.slice(1).map(x=>x[1].length).reduce((a,b)=>a+b,0)+' hardwood','8′ boards']].map(([b,t,c])=>`<div class="${c||''}"><b>${b}</b><span>${t}</span></div>`).join('');
+}
+document.querySelectorAll('input[name=cpo]').forEach(r=>r.addEventListener('change',()=>cutplan(geo('41'))));
+
+/* ---------- 3D fold viewer ---------- */
+const AG=geo('41');
+const OPT={dr:0,lid:0,wing:0};
+const COL={wing:[230,205,160],box:[222,196,150],drw:[236,224,198],lid:[214,186,120],ply:[201,180,138],arm:[226,212,182],rail:[150,150,145],saw:[255,214,0],base:[176,170,158],leg:[214,198,164],steel:[110,110,110],rubber:[45,45,45],tray:[190,168,122]};
+const AXZ=AG.T-3.5; // flip pin height
+function parts(deg,phi){
+  const g=AG,T=g.T,th=deg*Math.PI/180,c=Math.cos(th),sn=Math.sin(th),L=[];
+  const mk=(grp,col,q,y0,y1)=>({grp,col,V:[...q.map(([x,z])=>[x,y0,z]),...q.map(([x,z])=>[x,y1,z])]});
+  const B=(grp,col,x0,x1,y0,y1,z0,z1)=>{const p=mk(grp,col,[[x0,z0],[x1,z0],[x1,z1],[x0,z1]],y0,y1);L.push(p);return p};
+  const both=f=>{f(1);f(-1)};
+  // cylinder along ax ('x','y','z') from a0 to a1, centred at c (the other two coordinates used); nc = not collision-checked (it sits inside a joint)
+  const Cy=(grp,col,ax,c,r,a0,a1,nc)=>{const [x,y,z]=c;let p;
+    if(ax=='x')p=B(grp,col,a0,a1,y-r,y+r,z-r,z+r);else if(ax=='y')p=B(grp,col,x-r,x+r,a0,a1,z-r,z+r);else p=B(grp,col,x-r,x+r,y-r,y+r,a0,a1);
+    p.cyl={ax,c,r,a0,a1};p.nc=!!nc;p.hw=true;return p};
+  // flat bar in the x-z plane from A to B, w wide, between y0 and y1
+  const Bar=(grp,col,A,E,w,y0,y1)=>{const dx=E[0]-A[0],dz=E[1]-A[1],l=Math.hypot(dx,dz),nx=-dz/l*w/2,nz=dx/l*w/2;
+    const p=mk(grp,col,[[A[0]-nx,A[1]-nz],[E[0]-nx,E[1]-nz],[E[0]+nx,E[1]+nz],[A[0]+nx,A[1]+nz]],y0,y1);L.push(p);return p};
+  const sideY=(k,a,b)=>k>0?[a,b]:[-b,-a];
+  // N: tag a part with its cut-list row (checks/check-plan.js matches model sizes against the cut list); u joins boxes of one physical part
+  const N=(p,n,u)=>{p.n=n;if(u)p.u=u;return p};
+  const C=g.p.map(p=>({x:p*c,z:T+p*sn}));
+  const grp=['c1','fx','c3','c4'];
+  C.forEach((o,i)=>both(k=>{const [y0,y1]=sideY(k,20.25,21.75);
+    N(B(grp[i],'arm',o.x-1.75,o.x+1.75,y0,y1,o.z-18.75,o.z-0.75),'Arm post');
+    if(i>0)N(B(grp[i],'arm',o.x+1.75,o.x+10.75,y0,y1,o.z-4.25,o.z-0.75),'Arm top bar');
+    N(B(grp[i],'arm',o.x+1.75,o.x+10.75,y0,y1,o.z-18.75,o.z-15.25),'Arm foot');}));
+  const rail=(id,px,pz)=>both(k=>{const [y0,y1]=sideY(k,21.75,23.25),a=g.p[0]-1.75,b=g.p[3]+1.75,nx=-sn*1.75,nz=c*1.75;
+    const A=[px+a*c,pz+a*sn],E=[px+b*c,pz+b*sn];
+    L.push(N(mk(id,'rail',[[A[0]-nx,A[1]-nz],[E[0]-nx,E[1]-nz],[E[0]+nx,E[1]+nz],[A[0]+nx,A[1]+nz]],y0,y1),'Rail (arm support)'));});
+  rail('ru',0,T-2.5);rail('rl',9,T-17);
+  [2,3].forEach(i=>{const o=C[i],b=o.z-HB.drop[i],x0=o.x+HB.x0,x1=o.x+HB.x1;
+    N(B(grp[i],'box',x0,x1,-19.5,19.5,b,b+0.75),'Case bottoms');both(k=>{const [y0,y1]=sideY(k,18.75,19.5);N(B(grp[i],'box',x0,x1,y0,y1,b+0.75,o.z-0.75),'Case sides')});
+    N(B(grp[i],'box',x0,x0+0.75,-18.75,18.75,b+0.75,o.z-0.75),'Case backs');
+    // drawer: inset ¾″ front with a ⅛″ margin all round; ½″ plywood box, ⅜″ clear of the case top and bottom, 1″ clear of the case back;
+    // 12″ full-extension ball-bearing slides (½″ thick, 1¾″ tall) in the ½″ gap each side; opens by OPT.dr
+    const dx=OPT.dr,z0=b+0.75+0.375,z1=o.z-0.75-0.375,zc=(z0+z1)/2;
+    N(B(grp[i],'drw',x1-0.75+dx,x1+dx,-18.625,18.625,b+0.875,o.z-0.875),'Drawer fronts');
+    {const pz=Math.min(o.z-2.5,(b+o.z)/2+1);B(grp[i],'steel',x1+dx,x1+dx+0.06,-2,2,pz-0.6,pz+0.6).nc=true;}
+    both(k=>{const Y=(u,v)=>sideY(k,u,v);const [y0,y1]=Y(17.75,18.25);N(B(grp[i],'drw',x1-12.75+dx,x1-0.75+dx,y0,y1,z0,z1),'Drawer box sides');
+      // slide: cabinet member on the case side, intermediate at half travel, drawer member on the box side
+      {const [a,c]=Y(18.6,18.75);const p=B(grp[i],'steel',x1-12.75,x1-0.75,a,c,zc-0.875,zc+0.875);p.hw=true;}
+      {const [a,c]=Y(18.43,18.6);const p=B(grp[i],'steel',x1-12.75+dx/2,x1-0.75+dx/2,a,c,zc-0.75,zc+0.75);p.hw=true;}
+      {const [a,c]=Y(18.25,18.43);const p=B(grp[i],'steel',x1-12.75+dx,x1-0.75+dx,a,c,zc-0.6,zc+0.6);p.hw=true;}});
+    N(B(grp[i],'drw',x1-12.75+dx,x1-12.25+dx,-17.75,17.75,z0,z1),'Drawer box front and back');N(B(grp[i],'drw',x1-1.25+dx,x1-0.75+dx,-17.75,17.75,z0,z1),'Drawer box front and back');
+    N(B(grp[i],'drw',x1-12.5+dx,x1-1+dx,-17.75,17.75,z0+0.25,z0+0.5),'Drawer bottoms');});   // bottoms sit in ¼″ grooves in the box front and back});
+  [2,3].forEach(i=>{const o=C[i];
+    if(OPT.lid&&i==2){N(B(grp[i],'ply',o.x-1.75,o.x+HB.x0,-20.25,20.25,o.z-0.75,o.z),'Shelf 3 fixed strip (lid option)');
+      const lid=N(B(grp[i],'lid',o.x+HB.x0,o.x+HB.x1,-20.25,20.25,o.z-0.75,o.z),'Lid (option)'),a=OPT.lid*Math.PI/180,ca=Math.cos(a),sa=Math.sin(a),hx=o.x+HB.x0,hz=o.z;
+      lid.V=lid.V.map(([x,y,z])=>{const u=x-hx,w=z-hz;return [hx+u*ca-w*sa,y,hz+u*sa+w*ca]});}
+    else N(B(grp[i],'ply',o.x-1.75,o.x+20,-20.25,20.25,o.z-0.75,o.z),'Shelves 3 and 4');both(k=>{const [y0,y1]=sideY(k,19.5,20.25);N(B(grp[i],'arm',C[i].x-1.75,C[i].x+20,y0,y1,C[i].z-2.25,C[i].z-0.75),'Shelf cleats')});});
+  // fixed shelf 2
+  N(B('fx','ply',-1.75,2.25,-21.75,21.75,T-0.75,T),'Shelf 2 back strip');
+  both(k=>{const [y0,y1]=sideY(k,20.5,21.75);N(B('fx','ply',2.25,15,y0,y1,T-0.75,T),'Shelf 2 side strips')});
+  N(B('fx','arm',-1.75,-0.25,-20.25,20.25,T-3.25,T-0.75),'Back rail');
+  N(B('fx','arm',-0.25,2,-3,3,T-4.75,T-0.75),'Back bearing block');   // hardwood, bolted to the back rail's front face, under shelf 2's back strip
+  // flip panel and miter saw, drawn upright then turned phi degrees about the pins
+  const fl=[N(B('fl','steel',24,24.25,2.25,3.25,AXZ-0.75,AXZ),'Stop dogs'),N(B('fl','steel',24,24.25,2.25,3.25,AXZ,AXZ+0.75),'Stop dogs'),N(B('fl','tray',2.25,24,-19.5,19.5,T-7,T-2.75),'Flip panel'),N(B('fl','saw',5.25,23.75,-12,12,T-2.75,T),'Miter saw base'),N(B('fl','saw',10.5,18.5,-4,4,T,T+12.25),'Miter saw head')];
+  const f=phi*Math.PI/180,cf=Math.cos(f),sf=Math.sin(f),rot=([x,y,z])=>{const r=z-AXZ;return [x,y*cf-r*sf,AXZ+y*sf+r*cf]};
+  fl.forEach(p=>{p.V=p.V.map(rot)});
+  // flip locks: a square-nosed spring bolt in each long edge of the panel, at pin height, 4″ from the panel's back edge (x = 6¼).
+  // Locked, it stands 1½″ out of the panel edge into a sleeved hole in the arm's strike plate. Its handle sits in an L-shaped
+  // finger slot through the panel beside the saw: slide it in to draw the bolt, then across into the short leg of the L to hold it out.
+  // A pin-height hole lands in the same place after a half turn, so the same two bolts and holes lock the saw up or down.
+  const locked=phi<=0.01||phi>=179.99;
+  both(k=>{const vc=(a,b,r)=>{const A=rot(a),E=rot(b),p=B('fl','steel',Math.min(A[0],E[0])-r,Math.max(A[0],E[0])+r,Math.min(A[1],E[1])-r,Math.max(A[1],E[1])+r,Math.min(A[2],E[2])-r,Math.max(A[2],E[2])+r);p.cyl={ax:'v',a:A,b:E,r};p.nc=true;p.hw=true;return p};
+    const out=locked?21:19.4,hy=locked?17:15.4;vc([6.25,k*16,AXZ],[6.25,k*out,AXZ],0.19);vc([6.25,k*hy,AXZ-1],[6.25,k*hy,AXZ+0.5],0.22);});
+  // base
+  both(k=>{const [y0,y1]=sideY(k,23.25,26.75),[u0,u1]=sideY(k,23.25,24.75);
+    N(B('fx','base',-8,32.5,y0,y1,5,6.5),'Base feet');
+    {const [g0,g1]=sideY(k,24.75,25.5);N(B('fx','ply',-1.75,9.75,g0,g1,6.5,T-15.25),'Base side gussets');}   // gusset: makes the foot and both uprights one rigid frame
+    N(B('fx','steel',-7,-5,y0+0.75,y1-0.75,0,5),'Casters');N(B('fx','steel',29.5,31.5,y0+0.75,y1-0.75,0,5),'Casters');
+    N(B('fx','base',-1.75,1.75,u0,u1,6.5,T-0.75),'Base uprights');N(B('fx','base',7.25,10.75,u0,u1,6.5,T-15.25),'Base uprights');});
+  N(B('fx','base',23,26.5,-26.75,26.75,6.5,8),'Front floor tie');N(B('fx','base',24.5,26,-1.75,1.75,8,T-2.75),'Front post');
+  // two diagonal braces from the floor tie up to the post's sides
+  both(k=>{const P=[[k*14,8],[k*1.75,20]],dy=P[1][0]-P[0][0],dz=P[1][1]-P[0][1],l=Math.hypot(dy,dz),ny=-dz/l*0.75,nz=dy/l*0.75;
+    const Q=[[P[0][0]-ny,P[0][1]-nz],[P[1][0]-ny,P[1][1]-nz],[P[1][0]+ny,P[1][1]+nz],[P[0][0]+ny,P[0][1]+nz]];L.push({grp:'fx',col:'base',n:'Front post braces',V:[...Q.map(([y,z])=>[24.5,y,z]),...Q.map(([y,z])=>[25.25,y,z])]});});
+  // shelf 1
+  const x1=C[0].x,z1=C[0].z;
+  N(B('c1','tray',x1-6.25,x1+19.25,-15.25,15.25,z1-14.25,z1-13.5),'Tray floor');
+  both(k=>{const [y0,y1]=sideY(k,14.5,15.25);N(B('c1','tray',x1-3.75,x1+19.25,y0,y1,z1-13.5,z1),'Tray sides','tside'+k);
+    {const [h0,h1]=sideY(k,15.25,20.25);N(B('c1','arm',x1-1.75,x1+1.75,h0,h1,z1-13.5,z1-0.75),'Tray hanger blocks');}   // hanger block: bolts the tray side to the arm post
+    {const [c0,c1]=sideY(k,15.25,16);N(B('c1','arm',x1+1.75,x1+19.25,c0,c1,z1-1.5,z1-0.75),'Filler cleats');}   // filler cleat
+    N(B('c1','tray',x1-6.25,x1-3.75,y0,y1,z1-13.5,z1-3.25),'Tray sides','tside'+k);
+    // the front 2½″ of each side wall and filler is notched 3¼″ down, so telescoping fence rails can slide out sideways
+    const [f0,f1]=sideY(k,15.25,20.25);N(B('c1','ply',x1-3.75,x1+19.25,f0,f1,z1-0.75,z1),'Filler panels');
+  });
+  // ---- shelf 1 leg frame: one frame on one ½″ rod, 5″ in from the operator end ----
+  // legs turn on the rod between hardwood hinge blocks outside them; stretcher + diagonal; a two-piece lock brace inside each leg.
+  // lt: 0 = standing, 1 = folded flat under the tray (the main model uses 0 in table mode, 1 otherwise)
+  const lt=OPT.lt??(deg<=0.01?0:1);
+  {const hx=x1-0.5,hz=z1-16.5,G=z1-41,ang=lt*Math.PI/2,ca=Math.cos(ang),sa=Math.sin(ang);
+    const R=([x,y,z])=>{const u=x-hx,w=z-hz;return [hx+u*ca-w*sa,y,hz+u*sa+w*ca]};
+    const F=(col,x0,x1_,y0,y1,z0,z1_)=>{const p=B('c1',col,x0,x1_,y0,y1,z0,z1_);p.V=p.V.map(R);p.mv=p.leg=true;return p};
+    const pt=(x,z)=>{const [a,,b]=R([x,0,z]);return [a,b]};
+    both(k=>{const Y=(a,b)=>k>0?[a,b]:[-b,-a];
+      {const [b0,b1]=Y(13.5,15);const p=N(B('c1','leg',x1-1.5,x1+1,b0,b1,z1-17.25,z1-14.25),'Leg frame hinge blocks');p.leg=true;}
+      const [l0,l1]=Y(12,13.5);N(F('leg',x1-1.25,x1+0.25,l0,l1,G+1.25,z1-15.75),'Leg frame legs (shelf 1)');
+      // leveling foot, turned with the leg
+      {const top=pt(hx,G+1.25),mid=pt(hx,G+0.4),bot=pt(hx,G);
+        const mkc=(A,E,r,nc)=>{const p=B('c1','steel',Math.min(A[0],E[0])-r,Math.max(A[0],E[0])+r,k*12.75-r,k*12.75+r,Math.min(A[1],E[1])-r,Math.max(A[1],E[1])+r);p.cyl={ax:'v',a:[A[0],k*12.75,A[1]],b:[E[0],k*12.75,E[1]],r};p.nc=!!nc;p.hw=p.mv=p.leg=true;return p};
+        mkc(top,mid,0.19,true);mkc(mid,bot,0.75);}
+      // folding lock brace: leg (10″ below the rod) to a cleat under the tray (10″ along from the rod); the knee folds in toward the rod
+      const [c0,c1]=Y(10.5,12);{const p=N(B('c1','leg',hx+9.25,hx+10.75,c0,c1,z1-17,z1-14.25),'Leg frame brace cleats');p.leg=true;p.nc=true;}
+      const S=pt(hx,hz-10),C=[hx+10,hz],h=Math.SQRT2*5,dx=C[0]-S[0],dz=C[1]-S[1],d=Math.hypot(dx,dz);
+      let K;if(d<1e-6)K=[C[0]-h,C[1]];else{const m=[(S[0]+C[0])/2,(S[1]+C[1])/2],o=Math.sqrt(Math.max(0,h*h-d*d/4)),n=[-dz/d,dx/d],K1=[m[0]+n[0]*o,m[1]+n[1]*o],K2=[m[0]-n[0]*o,m[1]-n[1]*o];K=Math.hypot(K1[0]-hx,K1[1]-hz)<Math.hypot(K2[0]-hx,K2[1]-hz)?K1:K2;}
+      [Bar('c1','leg',S,K,1.25,c0,c1),Bar('c1','leg',K,C,1.25,c0,c1)].forEach(p=>{p.mv=p.leg=true;p.n='Leg frame lock braces';p.u='lb'+k});
+    });
+    {const p=Cy('c1','steel','y',[hx,0,hz],0.25,-15,15,true);p.leg=true;}
+    N(F('leg',x1-1.25,x1+0.25,-12,12,G+8,G+9.5),'Leg frame stretcher');
+    // diagonal across the legs (stops sideways racking), on their operator-side face, so it folds under the legs
+    {const P=[[-12,G+9.5],[12,z1-17.25]],dy=P[1][0]-P[0][0],dz=P[1][1]-P[0][1],l=Math.hypot(dy,dz),ny=-dz/l*0.75,nz=dy/l*0.75;
+      const Q=[[P[0][0]-ny,P[0][1]-nz],[P[1][0]-ny,P[1][1]-nz],[P[1][0]+ny,P[1][1]+nz],[P[0][0]+ny,P[0][1]+nz]];
+      const p={grp:'c1',col:'leg',n:'Leg frame diagonal',V:[...Q.map(([y,z])=>[x1-2,y,z]),...Q.map(([y,z])=>[x1-1.25,y,z])]};p.V=p.V.map(R);p.mv=p.leg=true;L.push(p);}
+  }
+  // operator end left open above a 2″ lip, so the saw's switch, height wheel, bevel lock and front fence rail stay reachable
+  N(B('c1','tray',x1-6.25,x1-5.5,-14.5,14.5,z1-13.5,z1-11.5),'Tray front lip');
+  // corner angles: outside each open front corner (inside, they'd hit the saw), stopping below the fence-rail notch
+  both(k=>{const Y=(a,b)=>sideY(k,a,b);N(B('c1','steel',x1-6.25,x1-4.75,...Y(15.25,15.375),z1-13.5,z1-3.5),'Tray corner angles','ca'+k).hw=true;N(B('c1','steel',x1-6.375,x1-6.25,...Y(13.75,15.375),z1-13.5,z1-3.5),'Tray corner angles','ca'+k).hw=true;});N(B('c1','tray',x1+18.5,x1+19.25,-14.5,14.5,z1-13.5,z1),'Tray end (bench side)');
+  N(B('c1','saw',x1-5.5,x1+17.5,-14,14,z1-13.5,z1),'Table saw (envelope)');
+  both(k=>{const [y0,y1]=sideY(k,23.25,24.75),yc=k*24,px=C[3].x+9,pz=C[3].z-17,fb=Math.max(0,pz-24);
+    N(B('c4','leg',px-1.75,px+1.75,y0,y1,fb+1.25,pz+1.75),'Rear leg (shelf 4)').leg=true;
+    Cy('c4','steel','z',[px,yc,0],0.19,fb+0.4,fb+1.25,true).leg=true;Cy('c4','steel','z',[px,yc,0],0.75,fb,fb+0.4).leg=true;
+    // brace: hinged on the leg 12″ below the pivot, pinned to the lower rail 12″ along it in table mode; folded up along the leg otherwise
+    const A=[px-2.5,pz-12];
+    {const f0=Math.atan2(12,-9.5),bl=Math.hypot(9.5,12),f=f0+(Math.PI/2-f0)*lt,E=[A[0]+bl*Math.cos(f),A[1]+bl*Math.sin(f)];
+      const b=Bar('c4','leg',A,E,1.5,y0,y1);b.mv=b.leg=true;b.n='Rear leg braces';b.hc=bl;
+      if(lt==0){const p=Cy('c4','steel','y',[E[0],0,E[1]],0.25,k>0?21.75:-25.06,k>0?25.06:-21.75,true);p.leg=true;}}
+    {const p=Cy('c4','steel','y',[A[0],0,A[1]],0.25,k>0?23.25:-25.06,k>0?25.06:-23.25,true);p.leg=true;}});
+  // ---- table saw wings (options) ----
+  // 1: hook-on wing, 20″, saddle cleats straddle the upper rail, own folding legs. 2: slide-out bars under the tray floor, 16″ wing on posts.
+  // Wings are only on in table mode; folding, they're off (option 1) or the panel is off and the bars pushed in (option 2).
+  const tm=deg<=0.01;
+  if(OPT.wing==1&&tm)both(k=>{const Y=(a,b)=>k>0?[a,b]:[-b,-a];
+    {const [a,b]=Y(20.25,40.25);N(B('wg','wing',x1-6.25,x1+19.25,a,b,z1-0.75,z1),'Hook-on wings (option 1)');}
+    // inner saddle cleat butts the +x face of shelf 1's arm post (stop one way), notched for the two latches
+    {const [a,b]=Y(20.5,21.5);[[1.75,4],[7,13],[16,19.25]].forEach(([u,v])=>B('wg','wing',x1+u,x1+v,a,b,z1-2.75,z1-0.75));}
+    {const [a,b]=Y(23.25,24);B('wg','wing',x1-1.75,x1+19.25,a,b,z1-2.75,z1-0.75);}
+    // stop block: drops over the end of the upper rail (stop the other way)
+    {const [a,b]=Y(21.75,24);N(B('wg','wing',x1-2.5,x1-1.75,a,b,z1-4.25,z1-0.75),'Wing stop blocks (option 1)');}
+    // draw latches: body under the wing's inner edge, catch under shelf 1's filler (the catch stays on shelf 1)
+    [[4,7],[13,16]].forEach(([u,v])=>{const [a,b]=Y(20.25,21.5);B('wg','steel',x1+u,x1+v,a,b,z1-1.75,z1-0.75);});
+    // nylon height adjusters where the wing rests on the rail
+    [3,17].forEach(u=>Cy('wg','steel','z',[x1+u,k*22.5,0],0.4,z1-0.8,z1-0.75,true));
+    const [l0,l1]=Y(37.75,39.25),yc=k*38.5;
+    [[x1-5.75,x1-4.25],[x1+17.25,x1+18.75]].forEach(([a,b],n)=>{N(B('wg','leg',a,b,l0,l1,1.25,z1-0.75),'Wing legs (option 1)');Cy('wg','steel','z',[(a+b)/2,yc,0],0.19,0.4,1.25,true);Cy('wg','steel','z',[(a+b)/2,yc,0],0.75,0,0.4);
+      // folding lock brace from the leg up to the wing's underside, beside the leg
+      const bx0=n==0?b:a-0.75,bx1=bx0+0.75,P=[[38.5,25],[28,z1-0.75]].map(([y,z])=>[k*y,z]);
+      const dy=P[1][0]-P[0][0],dz=P[1][1]-P[0][1],l=Math.hypot(dy,dz),ny=-dz/l*0.6,nz=dy/l*0.6;
+      const Q=[[P[0][0]-ny,P[0][1]-nz],[P[1][0]-ny,P[1][1]-nz],[P[1][0]+ny,P[1][1]+nz],[P[0][0]+ny,P[0][1]+nz]];
+      L.push({grp:'wg',col:'leg',V:[...Q.map(([y,z])=>[bx0,y,z]),...Q.map(([y,z])=>[bx1,y,z])]});});
+    B('wg','leg',x1-4.25,x1+17.25,l0,l1,6,7.5);
+    // diagonal brace between the legs, on their inner faces, so the frame can't rack
+    {const [d0,d1]=Y(37,37.75);Bar('wg','leg',[x1-4.25,7.5],[x1+17.25,z1-3],1.5,d0,d1).n='Wing leg diagonals (option 1)';}});
+  // wing latch catches live on shelf 1 whether or not the wings are fitted (only drawn when option 1 is chosen)
+  if(OPT.wing==1)both(k=>{const [a,b]=k>0?[18.75,20.25]:[-20.25,-18.75];[[4.75,6.25],[13.75,15.25]].forEach(([u,v])=>B('c1','steel',x1+u,x1+v,a,b,z1-1.5,z1-0.75).k='wing');});
+  if(OPT.wing==2){
+    const pos=[[x1-4,x1-2],[x1+11.5,x1+13.5]];
+    pos.forEach(([a,b])=>B('c1','steel',a,b,-19.75,19.75,z1-15.1,z1-14.25).k='wing');
+    both(k=>{const Y=(u,v)=>k>0?[u,v]:[-v,-u];
+      pos.forEach(([a,b])=>{const xa=k>0?b-1:a,xb=xa+1;
+        if(tm){const [u,v]=Y(2,36);B('c1','steel',xa,xb,u,v,z1-15,z1-14.35).k='wing';const [pu,pv]=Y(34,35);B('wg','steel',xa,xb,pu,pv,z1-14.35,z1-0.75);}
+        else{const [u,v]=Y(-14,19.5);B('c1','steel',xa,xb,u,v,z1-15,z1-14.35).k='wing';}});
+      if(tm){const [a,b]=Y(20.25,36.25);N(B('wg','wing',x1-6.25,x1+19.25,a,b,z1-0.75,z1),'Slide-out wings (option 2)');const [c,d]=Y(23.25,24);B('wg','wing',x1-1.75,x1+19.25,c,d,z1-2.75,z1-0.75);}});
+  }
+  // ---- hardware ----
+  // pivot bolts: ½″; on the moving shelves counterbored flush on both faces; the fixed shelf's pass through the base upright with the head outside
+  C.forEach((o,i)=>[[o.x,o.z-2.5],[o.x+9,o.z-17]].forEach(([px,pz],j)=>both(k=>{const Y=(a,b)=>k>0?[a,b]:[-b,-a];
+    const out=i==1&&j==1?25.5:i==1||(i==3&&j==1)?24.75:23.25,[s0,s1]=Y(20.25,out);N(Cy(grp[i],'steel','y',[px,0,pz],0.25,s0,s1,true),i==1?(j==0?'Pivot bolts, fixed shelf|upper':'Pivot bolts, fixed shelf|lower'):i==3&&j==1?'Pivot bolts, rear legs':'Pivot bolts, moving shelves');
+    if(out>23.25){const [h0,h1]=Y(out,out+0.31);Cy(grp[i],'steel','y',[px,0,pz],0.45,h0,h1).k='bolt'}else{const [h0,h1]=Y(23.25,23.3);Cy(grp[i],'steel','y',[px,0,pz],0.55,h0,h1,true).k='bolt'}
+    const [n0,n1]=Y(20.2,20.25);Cy(grp[i],'steel','y',[px,0,pz],0.55,n0,n1,true).k='bolt';})));
+  // gas struts: they push toward shelf mode, because shelves 3 and 4 (with their drawer cases) outweigh the table saw end.
+  // Anchor on a block on each base foot, 11″ forward and 9″ up; rail stud on the lower rail 8″ from the fixed lower pivot toward shelf 4.
+  // Length 16.2″ in table mode (most compressed, strongest, where gravity pulls hardest) to 23.1″ folded.
+  const SA=[11,9],ST=8,ra=deg*Math.PI/180,SR=[9+ST*Math.cos(ra),T-17+ST*Math.sin(ra)];
+  both(k=>{const Y=(a,b)=>k>0?[a,b]:[-b,-a],yc=k*26.75;N(B('fx','base',9.75,12.25,...Y(24.75,26.25),6.5,10.25),'Strut anchor blocks');
+    const [a0,a1]=Y(26.25,27.25);Cy('fx','steel','y',[SA[0],0,SA[1]],0.3,a0,a1,true).k='stud';
+    const [r0,r1]=Y(23.25,27.25);Cy('rl','steel','y',[SR[0],0,SR[1]],0.3,r0,r1).k='stud';
+    const dx=SR[0]-SA[0],dz=SR[1]-SA[1],l=Math.hypot(dx,dz),ux=dx/l,uz=dz/l,body=12.5;
+    // rod end down at the anchor, body up at the rail
+    const V=(a,b,r)=>{const p=B('st','steel',0,0,0,0,0,0);p.cyl={ax:'v',a:[SA[0]+ux*a,yc,SA[1]+uz*a],b:[SA[0]+ux*b,yc,SA[1]+uz*b],r};p.nc=true;p.hw=true;return p};
+    V(0,l-body,0.16);V(l-body,l,0.4);
+    const [c0,c1]=Y(26.35,27.15);const cb=Bar('st','steel',[SA[0]+ux*1,SA[1]+uz*1],[SR[0]-ux*1,SR[1]-uz*1],0.8,c0,c1);cb.hide=true;});
+  // pin flanges: a steel flange on each end of the panel holds its pin (they're round about the axis, so turning doesn't change them)
+  N(Cy('fl','steel','x',[0,0,AXZ],1.25,2,2.25),'Pin flanges');N(Cy('fl','steel','x',[0,0,AXZ],1.25,24,24.25),'Pin flanges');
+  // flip-panel pins on the axis
+  N(Cy('fx','steel','x',[0,0,AXZ],0.375,-0.25,3.25,true),'Pivot pins|back');N(Cy('fx','steel','x',[0,0,AXZ],0.375,23,26,true),'Pivot pins|front').out=[1,0,0];
+  // flip locks live in the panel (see the panel code); here: a steel strike plate on each arm's inner face, sleeved hole at pin height
+  both(k=>{const Y=(a,b)=>k>0?[a,b]:[-b,-a];Object.assign(B('fx','steel',5,7.5,...Y(20.125,20.25),AXZ-1.25,AXZ+1),{hw:true,k:'flip'});
+    // rubber bump stop on a steel angle bolted to the front post's side; a stop dog on the panel's front end lands on it (upright: the +y dog on the +y pad; upside down: the other dog on the −y pad)
+    {const [a0,a1]=Y(1.75,1.9),[b0,b1]=Y(1.75,3.25);[B('fx','steel',24.5,25.5,a0,a1,AXZ-1.5,AXZ-0.75),B('fx','steel',24,25.5,b0,b1,AXZ-1.5,AXZ-1.25),B('fx','rubber',24,24.75,...Y(2.25,3.25),AXZ-1.25,AXZ-0.75)].forEach(p=>{p.hw=true;p.k='flip'});}
+  });
+  // locking pins, one per side, two holes in the base:
+  //  table mode: through the back upright into the lower rail, 9″ behind the fixed lower pivot (rail hole A)
+  //  shelf mode: through the middle upright into the lower rail, 14″ below the fixed lower pivot (rail hole B), where the rail stands against that upright
+  //  in between, the pin is out and drawn hanging on its lanyard by the table-mode hole
+  both(k=>{const Y=(a,b)=>k>0?[a,b]:[-b,-a],sh=deg>=89.99,t=(deg<=0.01||sh)?0:2,P=sh?[9,0,T-31]:[0,0,T-17];const [a0,a1]=Y(21.75+t,25.5+t),[h0,h1]=Y(25.5+t,26+t);
+    N(Cy('fx','steel','y',P,0.25,a0,a1,true),'Locking pins');Cy('fx','steel','y',P,0.6,h0,h1).k='lockpin';});
+  // draw latches at the shelf 3–4 joint: body under shelf 4's back cleat, catch under shelf 3's front cleat
+  both(k=>{const [y0,y1]=sideY(k,19.5,20.25);B('c4','steel',C[3].x-1.75,C[3].x+1.25,y0,y1,C[3].z-3,C[3].z-2.25).k='latch';B('c3','steel',C[2].x+18.5,C[2].x+20,y0,y1,C[2].z-3,C[2].z-2.25).k='latch';});
+  // draw latch at the shelf 2–3 joint: on the base front post, catch under shelf 3's back edge
+  B('fx','steel',26,26.75,-0.75,0.75,T-6.5,T-4.5).k='latch';B('c3','steel',C[2].x,C[2].x+1,-0.75,0.75,C[2].z-1.5,C[2].z-0.75).k='latch';
+  // barrel bolts at the shelf 1–2 joint: under shelf 1's fillers, shooting into the fixed back rail
+  both(k=>{const [y0,y1]=sideY(k,16.5,18);B('c1','steel',x1+16.25,x1+19.25,y0,y1,z1-1.5,z1-0.75);
+    Cy('c1','steel','x',[0,k*17.25,z1-1.125],0.25,x1+16.25,x1+19.25+(deg<=0.01?1:0),true);});
+  return L;
+}
+/* collision test: separating-axis test for two boxes in 3D */
+const sub=(a,b)=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]],crs=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+function edges(V){return [sub(V[1],V[0]),sub(V[3],V[0]),sub(V[4],V[0])]}
+function sat(a,b){
+  const ea=edges(a.V),eb=edges(b.V),ax=[crs(ea[1],ea[2]),crs(ea[2],ea[0]),crs(ea[0],ea[1]),crs(eb[1],eb[2]),crs(eb[2],eb[0]),crs(eb[0],eb[1])];
+  for(const u of ea)for(const v of eb)ax.push(crs(u,v));
+  for(const n of ax){const l=Math.hypot(n[0],n[1],n[2]);if(l<1e-6)continue;
+    let amin=Infinity,amax=-Infinity,bmin=Infinity,bmax=-Infinity;
+    for(const p of a.V){const d=(p[0]*n[0]+p[1]*n[1]+p[2]*n[2])/l;if(d<amin)amin=d;if(d>amax)amax=d}
+    for(const p of b.V){const d=(p[0]*n[0]+p[1]*n[1]+p[2]*n[2])/l;if(d<bmin)bmin=d;if(d>bmax)bmax=d}
+    if(Math.min(amax,bmax)-Math.max(amin,bmin)<=0.02)return false;}
+  return true;
+}
+function bb(p){if(!p.b){const m=[Infinity,Infinity,Infinity,-Infinity,-Infinity,-Infinity];p.V.forEach(v=>{for(let i=0;i<3;i++){m[i]=Math.min(m[i],v[i]);m[i+3]=Math.max(m[i+3],v[i])}});p.b=m}return p.b}
+function hits(L){const h=new Set();for(let i=0;i<L.length;i++)for(let j=i+1;j<L.length;j++){const A=L[i],Bp=L[j];if(A.grp===Bp.grp||A.nc||Bp.nc)continue;
+  const a=bb(A),b=bb(Bp);if(a[0]>=b[3]||b[0]>=a[3]||a[1]>=b[4]||b[1]>=a[4]||a[2]>=b[5]||b[2]>=a[5])continue;
+  if(sat(A,Bp)){h.add(i);h.add(j)}}return h}
+const view={xray:false,hw:false};
+// which build step fits each part (see "Build steps"); checks/check-plan.js makes sure every part gets one
+function STG(p){const n=(p.n||'').split('|')[0];
+  if(p.k)return {latch:10,lockpin:10,stud:11,flip:9,wing:12,bolt:5}[p.k];
+  if(/^(Arm post|Arm top bar|Arm foot|Rail \(arm support\)|Pivot bolts|Rear leg \(shelf 4\))$/.test(n))return 5;
+  if(/^(Base |Casters$|Strut anchor|Front floor tie$|Front post)/.test(n))return 4;
+  if(/^(Pivot pins|Pin flanges|Stop dogs)$/.test(n))return 9;
+  if(n==='Locking pins')return 10;
+  if(n==='Table saw (envelope)')return 11;
+  if(p.grp==='c4'&&p.leg)return 8;
+  return {fx:5,ru:5,rl:5,c3:6,c4:6,c1:7,fl:9,st:11,wg:12}[p.grp];
+}
+const GL={};
+function glInit(V=GL,id='anim3d',aria='Rotatable 3D model of the saw station; drag to turn, scroll or pinch to zoom, arrow keys to turn'){
+  const box=$(id);
+  if(!window.THREE||!THREE.OrbitControls){box.innerHTML='<p class="note" style="padding:16px">The 3D view needs WebGL and the three.js library, which didn’t load here. The gap readouts below still work.</p>';return false}
+  const r=new THREE.WebGLRenderer({antialias:true,alpha:true});r.setPixelRatio(Math.min(2,devicePixelRatio||1));box.appendChild(r.domElement);
+  r.domElement.setAttribute('tabindex','0');r.domElement.setAttribute('aria-label',aria);
+  const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(32,1.15,1,2000);
+  sc.add(new THREE.AmbientLight(0xffffff,0.55));const dl=new THREE.DirectionalLight(0xffffff,0.75);dl.position.set(60,120,90);sc.add(dl);const dl2=new THREE.DirectionalLight(0xffffff,0.25);dl2.position.set(-80,40,-60);sc.add(dl2);
+  const grid=new THREE.GridHelper(140,14,0x888888,0xbbbbbb);grid.position.set(0,-42,0);grid.material.transparent=true;grid.material.opacity=.45;sc.add(grid);
+  const ctl=new THREE.OrbitControls(cam,r.domElement);ctl.target.set(0,0,0);ctl.enablePan=true;ctl.minDistance=60;ctl.maxDistance=600;
+  ctl.addEventListener('change',()=>V.draw());
+  Object.assign(V,{r,sc,cam,ctl,box,meshes:[],edges:null,draw(){r.render(sc,cam)}});
+  const size=()=>{const w=box.clientWidth,h=Math.round(Math.min(w*0.9,640));r.setSize(w,h);cam.aspect=w/h;cam.updateProjectionMatrix();V.draw()};
+  V.ro=new ResizeObserver(size);V.ro.observe(box);
+  V.preset=(yaw,pitch,dist=230,tg=[0,0,0])=>{const a=yaw*Math.PI/180,p=pitch*Math.PI/180;cam.position.set(tg[0]+dist*Math.cos(p)*Math.sin(a),tg[1]+dist*Math.sin(p),tg[2]+dist*Math.cos(p)*Math.cos(a));ctl.target.set(...tg);ctl.update();V.draw()};
+  if(V===GL)V.preset(-38,18);size();
+  r.domElement.addEventListener('keydown',e=>{const k={ArrowLeft:[-5,0],ArrowRight:[5,0],ArrowUp:[0,5],ArrowDown:[0,-5]}[e.key];if(!k)return;e.preventDefault();
+    const o=cam.position.clone().sub(ctl.target),s=new THREE.Spherical().setFromVector3(o);s.theta+=k[0]*Math.PI/180;s.phi=Math.min(Math.PI-0.01,Math.max(0.01,s.phi-k[1]*Math.PI/180));o.setFromSpherical(s);cam.position.copy(ctl.target).add(o);ctl.update();V.draw()});
+  return true;
+}
+const FQ=[[0,1,2,3],[4,5,6,7],[0,1,5,4],[1,2,6,5],[2,3,7,6],[3,0,4,7]];
+const EG=[[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]];
+function render3d(deg,phi){
+  const L=parts(deg,phi),H=hits(L);
+  $('hitv').textContent=H.size?`Collision: ${H.size} parts touching`:'No collisions';
+  $('hitv').className=H.size?'bad':'';
+  $('modev').textContent=deg<=0.01?'Table mode':deg>=89.99?'Shelf mode':'Folding…';
+  if(!GL.r)return;
+  drawL(GL,L,H,view);
+}
+function drawL(W,L,H,look){
+  const bx=[],cy=[];L.forEach((p,i)=>{if(!p.hide)(p.cyl?cy:bx).push(i)});
+  if(W.meshes.length!==bx.length){
+    W.meshes.forEach(m=>{W.sc.remove(m);m.geometry.dispose();m.material.dispose()});
+    W.meshes=bx.map(()=>{const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(new Float32Array(108),3));
+      const m=new THREE.Mesh(g,new THREE.MeshLambertMaterial({side:THREE.DoubleSide}));m.frustumCulled=false;W.sc.add(m);return m});
+    if(W.edges){W.sc.remove(W.edges);W.edges.geometry.dispose()}
+    const eg=new THREE.BufferGeometry();eg.setAttribute('position',new THREE.BufferAttribute(new Float32Array(bx.length*72),3));
+    W.edges=new THREE.LineSegments(eg,new THREE.LineBasicMaterial({color:0x222222,transparent:true,opacity:.45}));W.edges.frustumCulled=false;W.sc.add(W.edges);
+  }
+  if(!W.cyls)W.cyls=[];
+  while(W.cyls.length<cy.length){const m=new THREE.Mesh(new THREE.CylinderGeometry(1,1,1,18),new THREE.MeshLambertMaterial());W.sc.add(m);W.cyls.push(m)}
+  W.cyls.forEach((m,k)=>m.visible=k<cy.length);
+  const paint=(m,p,hit)=>{const c=hit?[228,0,43]:look.hi&&look.hi(p)?[255,106,0]:look.hw&&p.hw?[255,106,0]:COL[p.col];m.material.color.setRGB(c[0]/255,c[1]/255,c[2]/255);
+    const gh=look.ghost&&look.ghost(p),xr=(look.xray||gh)&&!hit&&!(look.hw&&p.hw)&&!(look.hi&&look.hi(p))&&!(look.ghost&&!gh);m.material.transparent=xr;m.material.opacity=xr?(gh?0.16:0.28):1;m.material.depthWrite=!xr;m.material.needsUpdate=true};
+  const ep=W.edges.geometry.attributes.position.array;
+  bx.forEach((li,i)=>{const p=L[li];
+    const V=p.V.map(([x,y,z])=>[x-20,z-42,-y]);W.meshes[i].userData.flip=p.grp==='fl';
+    const m=W.meshes[i],a=m.geometry.attributes.position.array;let n=0;
+    FQ.forEach(([A,B,C,D])=>{[A,B,C,A,C,D].forEach(k=>{a[n++]=V[k][0];a[n++]=V[k][1];a[n++]=V[k][2]})});
+    m.geometry.attributes.position.needsUpdate=true;m.geometry.computeVertexNormals();
+    paint(m,p,H.has(li));
+    let e=i*72;EG.forEach(([A,B])=>{for(const k of [A,B]){ep[e++]=V[k][0];ep[e++]=V[k][1];ep[e++]=V[k][2]}});
+  });
+  cy.forEach((li,k)=>{const p=L[li],q=p.cyl,m=W.cyls[k];m.rotation.set(0,0,0);m.quaternion.identity();
+    if(q.ax=='v'){const A=new THREE.Vector3(q.a[0]-20,q.a[2]-42,-q.a[1]),E=new THREE.Vector3(q.b[0]-20,q.b[2]-42,-q.b[1]),d=E.clone().sub(A),h=d.length();
+      m.position.copy(A).add(E).multiplyScalar(0.5);m.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),d.normalize());m.scale.set(q.r,h,q.r);}
+    else{const {ax,c,r,a0,a1}=q,mid=(a0+a1)/2,h=a1-a0;const P=[...c];P[{x:0,y:1,z:2}[ax]]=mid;m.position.set(P[0]-20,P[2]-42,-P[1]);
+      if(ax=='x')m.rotation.z=Math.PI/2;else if(ax=='y')m.rotation.x=Math.PI/2;m.scale.set(r,h,r);}
+    m.userData.flip=false;paint(m,p,H.has(li));});
+  W.edges.geometry.attributes.position.needsUpdate=true;W.edges.material.opacity=look.xray?0.7:0.45;
+  W.draw();
+}
+const OBS=inv=>inv?[[-1.75,-0.25,-3.25],[-0.25,2.25,-4.5],[2.25,24,-4.25],[5.25,23.75,-7],[10.5,18.5,-19.25]]:[[-1.75,-0.25,-3.25],[-0.25,2.25,-4.5],[2.25,24,-7]];
+const TOPS=inv=>inv?[[-1.75,24,0]]:[[-1.75,24,0],[10.5,18.5,12.25]];
+function gapsAt(deg,inv){
+  const g=AG,T=g.T,th=deg*Math.PI/180,c=Math.cos(th),sn=Math.sin(th);
+  const X=g.p.map(p=>p*c),Z=g.p.map(p=>T+p*sn);
+  const ov=(a,b,c2,d)=>Math.min(b,d)-Math.max(a,c2)>0.001;
+  let g1=Infinity;OBS(inv).forEach(([a,b,zb])=>{if(ov(X[0]-6.25,X[0]+19.25,a,b))g1=Math.min(g1,(T+zb)-Z[0])});
+  let g3=Infinity;TOPS(inv).forEach(([a,b,zt])=>{if(ov(X[2]-1.75,X[2]+20,a,b))g3=Math.min(g3,(Z[2]-0.75)-(T+zt));if(ov(X[2]+HB.x0,X[2]+HB.x1,a,b))g3=Math.min(g3,(Z[2]-HB.drop[2])-(T+zt))});
+  let g4=Infinity;if(ov(X[3]-1.75,X[3]+20,X[2]-1.75,X[2]+20))g4=(Z[3]-0.75)-Z[2];if(ov(X[3]+HB.x0,X[3]+HB.x1,X[2]-1.75,X[2]+20))g4=Math.min(g4,(Z[3]-HB.drop[3])-Z[2]);
+  const rr=9*sn+14.5*c-3.5;
+  return [g1,g3,g4,rr,Z[0]-18.75];
+}
+const worst={};
+['up','dn'].forEach(m=>{const w=[0,0,0,0,0].map(()=>[Infinity,0]);for(let d=0;d<=90;d+=0.25){gapsAt(d,m=='dn').forEach((v,i)=>{if(v<w[i][0])w[i]=[v,d]})}worst[m]=w});
+const fmt=v=>v===Infinity?'clear':(v<0?'hits by ':'')+Math.abs(v).toFixed(2)+'″';
+function showGaps(deg,phi){
+  if(phi>0.01&&phi<179.99){$('gaps').innerHTML='<div><b>mid-flip</b>Gap readouts show with the saw fully upright or fully upside down. Collisions above are still checked live.</div>';return}
+  const inv=phi>90,now=gapsAt(deg,inv),w=worst[inv?'dn':'up'];
+  const names=['Shelf 1 under shelf 2'+(inv?' and the saw':''),'Shelf 3 and its drawer over shelf 2'+(inv?'':' and the saw'),'Shelf 4 and its drawer over shelf 3','Upper rail to lower rail','Shelf 1 arms above the floor'];
+  $('gaps').innerHTML=names.map((n,i)=>`<div class="${w[i][0]<0.5?'bad':''}"><b>${fmt(now[i])}</b>${n} now · tightest ${fmt(w[i][0])} at ${w[i][1]}°</div>`).join('');
+}
+{
+  glInit();
+  const sl=$('fold');let raf=0,raf2=0,phi=0;
+  const upd=()=>{const d=+sl.value;$('angv').textContent=d+'°';$('flipv').textContent=phi<=0.01?'upright':phi>=179.99?'upside down':Math.round(phi)+'°';$('flkv').textContent=(phi<=0.01||phi>=179.99)?'locked':'held out';render3d(d,phi);showGaps(d,phi)};
+  const flipTo=to=>{cancelAnimationFrame(raf2);if(matchMedia('(prefers-reduced-motion: reduce)').matches){phi=to;upd();return}
+    let last=performance.now();const step=t=>{const dt=Math.min(0.05,(t-last)/1000);last=t;const dir=Math.sign(to-phi);if(!dir)return;phi+=dir*120*dt;if((to-phi)*dir<=0)phi=to;upd();if(phi!==to)raf2=requestAnimationFrame(step)};raf2=requestAnimationFrame(step)};
+  $('bup').addEventListener('click',()=>flipTo(0));$('bdn').addEventListener('click',()=>flipTo(180));
+  if(GL.r){const el=GL.r.domElement,ray=new THREE.Raycaster(),m=new THREE.Vector2();let drag=null;
+    const pick=e=>{const r=el.getBoundingClientRect();m.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(m,GL.cam);return ray.intersectObjects(GL.meshes.filter(o=>o.userData.flip))[0]};
+    el.addEventListener('pointerdown',e=>{if(!pick(e))return;cancelAnimationFrame(raf2);GL.ctl.enabled=false;drag={y:e.clientY,p:phi};el.setPointerCapture(e.pointerId);el.style.cursor='grabbing';e.preventDefault()},true);
+    el.addEventListener('pointermove',e=>{if(!drag){el.style.cursor=pick(e)?'grab':'';return}phi=Math.max(0,Math.min(180,drag.p+(e.clientY-drag.y)*0.6));upd()});
+    const end=()=>{if(!drag)return;drag=null;GL.ctl.enabled=true;el.style.cursor='';if(phi<12)flipTo(0);else if(phi>168)flipTo(180)};
+    el.addEventListener('pointerup',end);el.addEventListener('pointercancel',end);}
+  const play=to=>{cancelAnimationFrame(raf);const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(red){sl.value=to;upd();return}
+    let last=performance.now();const step=t=>{const dt=Math.min(0.05,(t-last)/1000);last=t;let v=+sl.value;const dir=Math.sign(to-v);if(!dir)return;v+=dir*30*dt;if((to-v)*dir<=0)v=to;sl.value=v;upd();if(v!==to)raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)};
+  sl.addEventListener('input',()=>{cancelAnimationFrame(raf);upd()});
+  $('bfold').addEventListener('click',()=>play(90));
+  $('bunfold').addEventListener('click',()=>play(0));
+  $('xray').addEventListener('change',e=>{view.xray=e.target.checked;upd()});
+  $('hwv').addEventListener('change',e=>{view.hw=e.target.checked;upd()});
+  $('odr').addEventListener('change',e=>{OPT.dr=e.target.checked?7:0;upd()});
+  $('olid').addEventListener('change',e=>{OPT.lid=e.target.checked?95:0;upd()});
+  document.querySelectorAll('input[name=wing]').forEach(r=>r.addEventListener('change',e=>{OPT.wing=+e.target.value;upd()}));
+  const presets={v34:[-38,18],vside:[0,0],vend:[-90,0],vtop:[0,89],vunder:[-30,-25]};
+  Object.entries(presets).forEach(([id,[y,p]])=>$(id).addEventListener('click',()=>{if(GL.preset)GL.preset(y,p)}));
+  upd();
+  // ---- legs close-up ----
+  const LV={};glInit(LV,'legs3d','3D close-up of the legs folding; drag to turn, scroll or pinch to zoom');
+  let lt=0,lraf=0;
+  const lupd=()=>{OPT.lt=lt;const L=parts(0,0);OPT.lt=undefined;
+    const L2=L.map(p=>p.mv?Object.assign({},p,{grp:p.grp+'-mv',b:null}):p),H=hits(L2);
+    $('lhit').textContent=H.size?`Collision: ${H.size} parts touching`:'No collisions';$('lhit').className=H.size?'bad':'';
+    $('lstat').textContent=lt<=0?'Standing, locked':lt>=1?'Folded':'Folding…';
+    if(LV.r)drawL(LV,L,H,{xray:false,hw:false,ghost:p=>!p.leg});};
+  const lplay=to=>{cancelAnimationFrame(lraf);if(matchMedia('(prefers-reduced-motion: reduce)').matches){lt=to;lupd();return}
+    let last=performance.now();const step=t=>{const dt=Math.min(0.05,(t-last)/1000);last=t;const dir=Math.sign(to-lt);if(!dir)return;lt+=dir*0.6*dt;if((to-lt)*dir<=0)lt=to;lupd();if(lt!==to)lraf=requestAnimationFrame(step)};lraf=requestAnimationFrame(step)};
+  $('lfold').addEventListener('click',()=>lplay(1));$('lunfold').addEventListener('click',()=>lplay(0));
+  const lsaw=()=>{if(LV.preset)LV.preset(-58,12,105,[-42,-24,0])},lrear=()=>{if(LV.preset)LV.preset(62,10,115,[36,-28,0])};
+  $('lvsaw').addEventListener('click',lsaw);$('lvrear').addEventListener('click',lrear);
+  lsaw();lupd();
+  // ---- build-step pictures: the bench at the end of each step, new parts in orange ----
+  {const SV={};
+   const nm=re=>p=>re.test((p.n||'').split('|')[0]);
+   const STEPS={
+     1:{show:p=>nm(/^(Arm post|Arm top bar|Arm foot|Rail \(arm support\))$/)(p)&&p.V.every(v=>v[1]>0),hi:()=>false,cam:[0,2]},
+     2:{show:nm(/^(Back bearing block|Tray hanger blocks)$/),hi:()=>true,cam:[-30,25]},
+     3:{show:p=>nm(/^(Arm post|Arm top bar|Arm foot|Rail \(arm support\))$/)(p)||p.k==='bolt'&&STG(p)===5,hi:()=>true},
+     4:{upto:4,cam:[-50,22]},5:{upto:5},6:{upto:6},7:{upto:7,cam:[-60,16]},8:{upto:8,cam:[55,12]},9:{upto:9,cam:[-25,35]},10:{upto:10,cam:[30,15]},
+     '10b':{upto:10,focus:p=>(p.n||'')==='Locking pins'&&p.V.every(v=>v[1]<0)&&p.V.some(v=>v[0]<12),pad:5,cam:[-25,12]},
+     '10c':{upto:10,focus:p=>p.k==='latch'&&p.grp!=='fx'&&p.V.every(v=>v[1]<0),pad:8,cam:[-35,28],xray:true},
+     '10d':{show:p=>STG(p)<=10&&p.grp!=='fl'&&!/^Drawer/.test(p.n||''),hi:p=>STG(p)===10,focus:p=>p.k==='latch'&&(p.grp==='fx'||Math.abs(p.V[0][1])<2),pad:7,cam:[-70,12],xray:true},
+     11:{upto:11,deg:40},
+     '11b':{upto:11,focus:p=>p.grp==='st'&&p.V.every(v=>v[1]<0)||p.k==='stud'&&pts(p).every(v=>v[1]<0),pad:3,cam:[-8,8]},12:{upto:12,wing:1,cam:[-60,20]},13:{upto:12,deg:90,none:true,cam:[-35,15]}};
+   const pts=p=>{if(!p.cyl)return p.V;const q=p.cyl;if(q.ax=='v')return [q.a,q.b].flatMap(e=>[-1,1].map(s=>e.map(c=>c+s*q.r)));
+     const i={x:0,y:1,z:2}[q.ax];return [q.a0,q.a1].flatMap(t=>[-1,1].map(s=>q.c.map((c,j)=>j===i?t:c+s*q.r)))};
+   const fit=(L,[yaw,pitch]=[-38,18],pad=0)=>{let lo=[1e9,1e9,1e9],hi=[-1e9,-1e9,-1e9];
+     L.forEach(p=>pts(p).forEach(([x,y,z])=>{const v=[x-20,z-42,-y];v.forEach((c,i)=>{lo[i]=Math.min(lo[i],c-pad);hi[i]=Math.max(hi[i],c+pad)})}));
+     const tg=lo.map((c,i)=>(c+hi[i])/2);let d=Math.hypot(...hi.map((c,i)=>c-lo[i]))*1.5;SV.ctl.minDistance=1;SV.ctl.maxDistance=5000;
+     const C=[0,1,2,3,4,5,6,7].map(b=>new THREE.Vector3(b&1?hi[0]:lo[0],b&2?hi[1]:lo[1],b&4?hi[2]:lo[2]));
+     for(let i=0;i<6;i++){SV.preset(yaw,pitch,d,tg);SV.cam.updateMatrixWorld();const m=Math.max(...C.map(v=>{const q=v.clone().project(SV.cam);return Math.max(Math.abs(q.x),Math.abs(q.y))}));d*=Math.pow(m/0.9,0.8)}};
+   const snap=()=>{if(!SV.r)return;const w0=OPT.wing;
+     Object.entries(STEPS).forEach(([k,d])=>{const img=$('stepimg'+k);if(!img)return;OPT.wing=d.wing||0;
+       const L=parts(d.deg||0,0).filter(p=>!p.hide&&(d.show?d.show(p):STG(p)<=d.upto)),hi=d.hi||(d.none?()=>false:p=>STG(p)===d.upto);
+       drawL(SV,L,new Set(),{xray:!!d.xray,hw:false,hi});fit(d.focus?L.filter(d.focus):L,d.cam,d.pad||0);img.src=SV.r.domElement.toDataURL('image/png');});
+     OPT.wing=w0;};
+   if(glInit(SV,'stepgl','')){SV.ro.disconnect();SV.r.setPixelRatio(1.5);SV.r.setSize(640,480);SV.cam.aspect=4/3;SV.cam.updateProjectionMatrix();SV.ctl.enabled=false;snap()}
+   else document.querySelectorAll('#steps figure.s3d').forEach(f=>f.remove());}
+  document.querySelectorAll('input[name=wing]').forEach(r=>r.addEventListener('change',lupd));
+}
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

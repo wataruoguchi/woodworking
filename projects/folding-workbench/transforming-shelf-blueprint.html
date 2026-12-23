@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transforming shelf blueprint</title>
+<meta name="claude:search" content="A woodworking blueprint for a folding shelf that converts into an 8-foot workbench, reconstructed from a free build write-up. Shows side elevations in shelf and table mode with heights, the clearance envelope for items on each shelf while folding, a cut list and shopping list. Includes a small calculator for caster height and item height.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#111,#ececea);--mute:light-dark(#5b5b57,#a8a8a3);--con:light-dark(#d8d8d4,#2c2c2a);--line:light-dark(#111,#ececea);--y:#ffe600;--wood:light-dark(#f1efe9,#262624)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px}
+main{max-width:1240px;margin:0 auto;padding:0 20px}
+header{padding:40px 0 8px}
+h1{font-weight:500;font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 10px}
+h2{font-weight:500;font-size:26px;line-height:1.15;margin:0 0 8px}
+h3{font-weight:700;font-size:16px;margin:18px 0 6px}
+p{max-width:70ch;margin:0 0 12px}
+.lede{font-size:18px;color:var(--mute)}
+section{padding:36px 0;border-top:2px solid var(--line)}
+.band{background:var(--con);margin:0 -20px;padding:36px 20px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px;align-items:start}
+figure{margin:0}
+figcaption{font-size:14px;color:var(--mute);margin-top:6px;max-width:70ch}
+svg{display:block;width:100%;height:auto}
+.key{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:2px;background:var(--line);border:2px solid var(--line);margin:18px 0}
+.key div{background:var(--bg);padding:12px 14px}
+.key b{display:block;font-size:34px;font-weight:500;line-height:1.1}
+.key span{font-size:14px;color:var(--mute)}
+.key .hi{background:var(--y);color:#111}.key .hi span{color:#333}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--con);vertical-align:top}
+th{font-weight:700;border-bottom:2px solid var(--line)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.ctl{display:flex;flex-wrap:wrap;gap:16px;margin:12px 0 4px}
+label{display:flex;flex-direction:column;font-size:14px;color:var(--mute);gap:4px}
+input{font:inherit;font-size:16px;width:140px;min-height:44px;padding:8px 10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:0}
+input:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.out{font-size:17px;margin-top:10px}
+.out li{margin:4px 0}
+.note{font-size:14px;color:var(--mute)}
+ul,ol{padding-left:22px;max-width:76ch}
+a{color:inherit}
+.tag{display:inline-block;background:var(--y);color:#111;padding:0 6px;font-weight:700}
+svg .ply{fill:#c9b48a;stroke:currentColor;stroke-width:.2}svg .arm{fill:var(--wood);stroke:currentColor;stroke-width:.2}svg .sup{fill:var(--con);fill-opacity:.85;stroke:currentColor;stroke-width:.2}svg .ghost{fill:none;stroke:currentColor;stroke-width:.2;stroke-dasharray:.8 .5}svg .piv{fill:var(--bg);stroke:currentColor;stroke-width:.25}svg .dim{stroke:currentColor;stroke-width:.15;stroke-dasharray:.6 .4}svg .lbl{font:2.6px "Hanken Grotesk",sans-serif;fill:currentColor}svg .sm{font:2.2px "Hanken Grotesk",sans-serif;fill:currentColor}#sweepsvg .xs{font:1.1px "Hanken Grotesk",sans-serif;fill:currentColor}.wide svg{min-width:700px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<main>
+<header>
+<h1>Transforming shelf ↔ 8&nbsp;ft workbench</h1>
+<p class="lede">Rebuilt from Matthew Peech's free write-up, “DIY Transforming Storage Shelf”. The shelf stands about <b>87¼″ tall</b>. While it folds, the shelf above sweeps down over the front of each shelf below, so tall items have to sit at the back.</p>
+</header>
+
+<div class="key" id="keyfigs"></div>
+<p class="note">All heights are measured to the top of each shelf, floor to plywood, with no casters. Enter a caster height below to add it to every figure on the page.</p>
+
+<section>
+<div class="grid2">
+<figure>
+<svg id="shelfsvg" viewBox="-34 -4 92 100" role="img" aria-label="Side elevation in shelf mode: four shelves stacked at 18.75, 41, 65 and 87.25 inches"></svg>
+<figcaption>Shelf mode, side view. Both pairs of supports stand vertical behind the shelves. Each shelf hangs from an L-shaped arm, and the bottom arm and lower support just reach the floor.</figcaption>
+</figure>
+<div>
+<h2>Heights</h2>
+<div class="ctl">
+<label for="cast">Caster height (in)<input id="cast" type="number" min="0" max="8" step="0.25" value="0" inputmode="decimal"></label>
+</div>
+<div class="scroll"><table id="htab"><thead><tr><th>Shelf</th><th class="n">Top surface</th><th class="n">Clear height in shelf mode</th><th class="n">Safe at front edge while folding</th></tr></thead><tbody></tbody></table></div>
+<p class="note">“Clear height” is the gap up to the underside of the shelf above, with the unit parked. “Safe at front edge” is the tallest item that survives a fold when it sits right at the front lip.</p>
+<h3>How these were derived</h3>
+<ul class="note">
+<li>Pivot holes are 24″, 48″ and 70¼″ along each 72″ support, with the first at 1¾″. That puts the shelves 22¼″, 24″ and 22¼″ apart.</li>
+<li>The arm pivots are 14½″ apart (18″ arm, holes 1¾″ from each end), and the top pivot sits 1¾″ below the shelf.</li>
+<li>The rear table leg is 25¾″ with its hole at 1¾″, so it reaches 24″ below the lower pivot. If that leg stands plumb, the table top is 0.75 + 1.75 + 14.5 + 24 = <b>41″</b>.</li>
+<li>Three independent checks line up at that height: the bottom arm and the lower support both touch the floor in shelf mode, and the rear leg touches it in table mode. That's strong evidence 41″ is the design height.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="grid2">
+<div>
+<h2>Tall items go at the back</h2>
+<p>The shelves are linked by a parallelogram, so each one stays level as it swings forward and down. The shelf above doesn't lift clear of the shelf below until it is almost flat. Items at the back edge, beside the supports, keep almost the full gap. Items near the front lip get crushed.</p>
+<p>The yellow area in the drawing is the space that's safe for items. Anything that pokes above it will be hit by the shelf coming down.</p>
+<div class="ctl">
+<label for="item">Item height (in)<input id="item" type="number" min="0" max="24" step="0.5" value="12" inputmode="decimal"></label>
+</div>
+<ul class="out" id="itemout"></ul>
+<p class="note">Assumes items stay within about 25″ of the shelf width, inside the arms. The top shelf has nothing above it, so only your ceiling limits it.</p>
+</div>
+<figure>
+<svg id="sweepsvg" viewBox="-4 -4 34 30" role="img" aria-label="The shelf above sweeps down over the shelf below; the safe item height falls from 21.5 inches at the back to under 4 inches at the front"></svg>
+<figcaption>Shelf 1 (or 3) during the fold: the outlines show the shelf above at 90°, 60°, 40°, 25° and 12° of support angle, and the curve is the safe item height. Shelf 2, the fixed one, has a 24″ pitch, so its curve is about 1¾″ taller.</figcaption>
+</figure>
+</div>
+<div class="scroll" style="margin-top:20px"><table id="sweeptab"></table></div>
+</section>
+
+<section>
+<figure>
+<div class="scroll wide"><svg id="tablesvg" viewBox="-30 -6 108 58" role="img" aria-label="Side elevation in table mode: four shelves end to end at 41 inches, about 90 inches long"></svg></div>
+<figcaption>Table mode, side view. The supports lie horizontal and the four shelves sit end to end, with gaps of ½″, ¼″ and ½″. The fixed shelf rides on the base and the rear leg swings down under the far end. A bolt through an upright and the lower support locks the table open.</figcaption>
+</figure>
+</section>
+
+<section>
+<h2>Cut list</h2>
+<p class="note">Dimensions come from the write-up. My notes are in the last column.</p>
+<table class="stack" id="cuts"><thead><tr><th>Part</th><th class="n">Qty</th><th>Size</th><th>Stock</th><th>Note</th></tr></thead><tbody></tbody></table>
+
+<div class="grid2" style="margin-top:28px">
+<div>
+<h3>Shopping list (corrected)</h3>
+<ul id="shop"></ul>
+</div>
+<div>
+<h3>Where the published list falls short</h3>
+<ul>
+<li><b>2x10:</b> the list says one 8 ft board, but the cuts need about 250″. Plan on two boards and rip them.</li>
+<li><b>2x4:</b> the cuts total about 593″ against six boards' 576″. Buy seven.</li>
+<li><b>Pivot bolts:</b> there are 16 pivots (4 arms × 2 holes × 2 sides) and the list gives 10 + 2. You need 14 × 3½″ and 2 × 5½″ bolts, plus one more 3½″ bolt for the locking pin.</li>
+<li><b>Arm width:</b> the holes are centred 1¾″ in, which means 3½″-wide arm stock. Rip it from the 2x10 or use plain 2x4.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Build order</h2>
+<ol>
+<li>Make 8 L-arms from an 18″ and a 9″ piece each, glued and pocket-screwed. Add a corner bracket to 6 of them. Drill 3/8″ holes 1¾″ from each end, centred on the 18″ piece.</li>
+<li>Mark 4 supports at 1¾″, 24″, 48″ and 70¼″, then counterbore 1″ wide by ½″ deep and drill 3/8″. Bolt each side together as a parallelogram (2 supports + 4 arms), with the arms inside, washers both sides and lock nuts. The arms without brackets go on the 24″ holes.</li>
+<li>Join the two sides with the 34½″ main support, flush with the back of the 24″ arms and overhanging 1½″ each side.</li>
+<li>Build the base: 2 chamfered feet, 4 × 28″ uprights set 3 13/16″ from each end with a 9¼″ spacer, braces 1½″ down from the top, fillers, and 37½″ ties.</li>
+<li>Drop the main support onto the braces and screw it down. Fit the fixed 23¾″ shelf over it and the three 21¾″ shelves on the moving arms.</li>
+<li>Swap the rear arms' lower bolts for 5½″ bolts and hang the 25¾″ legs on them. Drill the locking-pin hole through an upright and the lower support with the unit in table mode.</li>
+<li>Lag-screw the base, then add gas struts and a chain to stop the legs swinging, if you want them. Cycle it empty before loading it.</li>
+</ol>
+</section>
+
+<section>
+<h2>What's not certain</h2>
+<ul>
+<li>The free post gives cut sizes but no assembled heights or depth offsets, so every height here is derived. The 41″ table height rests on three checks that agree. Front-to-back positions in the drawings, especially where the base sits, are schematic.</li>
+<li>Casters appear in the photos but not in the parts list. If you add them, lengthen the rear legs by the caster height, or table mode will slope down to the far end.</li>
+<li>Exact measurements are in the paid plan ($15, 30 pages). Check against it before you cut the arms or drill the supports: <a href="https://owl-gazelle-jkyj.squarespace.com/store-X2iBm/p/transforming-shelf-workbench-plans-convertible-tableshelf-build-plans-transforming-shelf-plans-diy-tableshelf-plans-table-plans-diy">Transforming Shelf / Workbench Plans</a>. Source write-up: <a href="https://owl-gazelle-jkyj.squarespace.com/blog/diy-transforming-storage-shelf">DIY Transforming Storage Shelf</a>.</li>
+</ul>
+</section>
+<p class="note" style="padding:20px 0 40px">A derived blueprint for personal use, not the designer's drawings.</p>
+</main>
+
+<script>
+{
+const T=0.75, P=[-22.25,0,24,46.25], D=[21.75,23.75,21.75,21.75], E=-1.75;
+const S=P.map(p=>41+p); // shelf-mode top surfaces: 18.75, 41, 65, 87.25
+const $=i=>document.getElementById(i);
+const f=x=>{const r=Math.round(x*4)/4,w=Math.floor(r),q=r-w;return (w?w:'')+(q?['','¼','½','¾'][q*4]:'')+(w||q?'':'0')+'″'};
+const pitch=[22.25,24,22.25];
+const safe=(d,u)=>Math.sqrt(Math.max(0,d*d-u*u))-T;
+
+function render(){
+  const C=Math.max(0,parseFloat($('cast').value)||0);
+  $('keyfigs').innerHTML=[
+    [f(S[3]+C),'overall height, shelf mode','hi'],
+    [f(41+C),'table height'],
+    ['90¼″','table length'],
+    ['24 × 38″','shelf-mode footprint, approx.'],
+  ].map(([b,s,c])=>`<div class="${c||''}"><b>${b}</b><span>${s}</span></div>`).join('');
+  $('htab').tBodies[0].innerHTML=S.map((s,i)=>{
+    const clear=i<3?f(pitch[i]-T):'open to ceiling';
+    const front=i<3?f(safe(pitch[i],D[i])):'no limit';
+    return `<tr><td>${i+1}${i==1?' (fixed)':''}${i==3?' (top)':''}</td><td class="n">${f(s+C)}</td><td class="n">${clear}</td><td class="n">${front}</td></tr>`}).reverse().join('');
+}
+
+function item(){
+  const h=Math.max(0,parseFloat($('item').value)||0);
+  $('itemout').innerHTML=[0,1,2].map(i=>{
+    const d=pitch[i],need=h+T;
+    if(need>=d) return `<li>Shelf ${i+1}: won't fit. The parked clearance is only ${f(d-T)}.</li>`;
+    const reach=Math.min(D[i],Math.sqrt(d*d-need*need));
+    return reach>=D[i]?`<li>Shelf ${i+1}: fits anywhere on the shelf.</li>`:`<li>Shelf ${i+1}: keep it within <b>${f(reach)}</b> of the back edge (the shelf is ${f(D[i])} deep).</li>`}).join('')+'<li>Shelf 4: no limit.</li>';
+}
+
+/* shelf-mode elevation, inches, y up */
+function shelfSvg(){
+  const Y=y=>90-y; let s='';
+  const r=(x,y,w,h,c)=>`<rect x="${x}" y="${Y(y+h)}" width="${w}" height="${h}" class="${c}"/>`;
+  s+=`<line x1="-30" y1="${Y(0)}" x2="56" y2="${Y(0)}" stroke="currentColor" stroke-width=".5"/>`;
+  // base (schematic)
+  s+=r(-1.8,0,23.9,1.5,'ghost')+r(2,1.5,3.5,28,'ghost')+r(14.75,1.5,3.5,28,'ghost');
+  // supports (two, overlapping in this view)
+  s+=r(-2.6,0,3.5,72,'sup')+r(-0.9,14.5,3.5,72,'sup');
+  S.forEach((t,i)=>{
+    s+=r(-1.75,t-T-18,3.5,18,'arm')+r(1.75,t-T-3.5,9,3.5,'arm');
+    s+=r(E,t-T,D[i],T,'ply');
+    s+=`<circle cx="0" cy="${Y(t-2.5)}" r=".7" class="piv"/><circle cx="0" cy="${Y(t-17)}" r=".7" class="piv"/>`;
+    s+=`<line x1="${E+D[i]+1}" y1="${Y(t)}" x2="40" y2="${Y(t)}" class="dim"/><text x="41" y="${Y(t)+1}" class="lbl">${f(t)}</text>`;
+    s+=`<text x="${E+D[i]/2}" y="${Y(t)-1.4}" class="sm" text-anchor="middle">shelf ${i+1}${i==1?' · fixed':''}</text>`;
+  });
+  for(let i=0;i<3;i++){const a=S[i],b=S[i+1]-T;s+=`<line x1="-17" y1="${Y(a)}" x2="-17" y2="${Y(b)}" class="dim"/><text x="-18.5" y="${Y((a+b)/2)+1}" class="sm" text-anchor="end">${f(b-a)} clear</text>`}
+  s+=`<text x="10" y="${Y(-3.2)}" class="sm" text-anchor="middle">back · supports       front →</text>`;
+  s+=`<text x="10" y="${Y(14)}" class="sm" text-anchor="middle">base (schematic)</text>`;
+  $('shelfsvg').innerHTML=s;
+}
+
+function tableSvg(){
+  const Y=y=>48-y; let s='';
+  const r=(x,y,w,h,c)=>`<rect x="${x}" y="${Y(y+h)}" width="${w}" height="${h}" class="${c}"/>`;
+  s+=`<line x1="-28" y1="${Y(0)}" x2="76" y2="${Y(0)}" stroke="currentColor" stroke-width=".4"/>`;
+  s+=r(-3,0,23.9,1.5,'ghost')+r(0.8,1.5,3.5,28,'ghost')+r(13.5,1.5,3.5,28,'ghost');
+  s+=r(-24,36.75,72,3.5,'sup')+r(-24,22.25,72,3.5,'sup');
+  P.forEach((p,i)=>{
+    s+=r(p-1.75,22.25,3.5,18,'arm')+r(p+1.75,36.75,9,3.5,'arm');
+    s+=r(p+E,40.25,D[i],T,'ply');
+    s+=`<circle cx="${p}" cy="${Y(38.5)}" r=".6" class="piv"/><circle cx="${p}" cy="${Y(24)}" r=".6" class="piv"/>`;
+    s+=`<text x="${p+E+D[i]/2}" y="${Y(41)-1.2}" class="sm" text-anchor="middle">${i+1}</text>`;
+  });
+  s+=r(48,0,3.5,25.75,'arm');
+  s+=`<text x="49.75" y="${Y(12)}" class="sm" text-anchor="middle" transform="rotate(-90 49.75 ${Y(12)})">rear leg 25¾″</text>`;
+  s+=`<line x1="-26.5" y1="${Y(0)}" x2="-26.5" y2="${Y(41)}" class="dim"/><text x="-25.5" y="${Y(20)}" class="lbl">41″</text>`;
+  s+=`<line x1="-24" y1="${Y(45)}" x2="66.25" y2="${Y(45)}" class="dim"/><text x="21" y="${Y(46.2)}" class="lbl" text-anchor="middle">90¼″</text>`;
+  [[-22.25,0,'22¼'],[0,24,'24'],[24,46.25,'22¼']].forEach(([a,b,t])=>{s+=`<text x="${(a+b)/2}" y="${Y(29)}" class="sm" text-anchor="middle">${t}″ pitch</text>`});
+  s+=`<text x="9" y="${Y(14)}" class="sm" text-anchor="middle">base</text>`;
+  $('tablesvg').innerHTML=s;
+}
+
+function sweepSvg(){
+  const d=22.25,Dl=21.75,Y=y=>24-y; let s='';
+  let pts=[];for(let u=0;u<=Dl+0.01;u+=0.25)pts.push(`${u},${Y(Math.max(0,safe(d,u))+T)}`);
+  s+=`<polygon points="0,${Y(T)} ${pts.join(' ')} ${Dl},${Y(T)}" fill="#ffe600" stroke="#111" stroke-width=".15"/>`;
+  s+=`<rect x="0" y="${Y(T)}" width="${Dl}" height="${T}" class="ply"/>`;
+  [90,60,40,25,12].forEach(a=>{const t=a*Math.PI/180,x=d*Math.cos(t),y=T+d*Math.sin(t);
+    s+=`<rect x="${x}" y="${Y(y)}" width="${Dl}" height="${T}" fill="none" stroke="currentColor" stroke-width=".15" stroke-dasharray=".6 .4"/>`;
+    s+=`<text x="${x+0.3}" y="${Y(y)-0.5}" class="xs">${a}°</text>`});
+  s+=`<text x="0.4" y="${Y(T)+2.2}" class="xs">back</text><text x="${Dl-0.4}" y="${Y(T)+2.2}" class="xs" text-anchor="end">front</text>`;
+  s+=`<text x="1" y="${Y(10)}" class="xs">safe zone</text>`;
+  $('sweepsvg').innerHTML=s;
+  const us=[0,6,12,16,18,20,21.75];
+  $('sweeptab').innerHTML=`<tr><th>Distance from back edge</th>${us.map(u=>`<th class="n">${f(u)}</th>`).join('')}</tr>`+
+    [['Shelves 1 and 3 (22¼″ pitch)',22.25,21.75],['Shelf 2, fixed (24″ pitch)',24,23.75]].map(([n,d,D])=>`<tr><td>${n}</td>${us.map(u=>`<td class="n">${u>D?'':f(safe(d,u))}</td>`).join('')}</tr>`).join('')+
+    `<tr><td>Shelf 2 at its front lip (23¾″)</td><td class="n" colspan="${us.length}">${f(safe(24,23.75))}</td></tr>`;
+}
+
+
+
+const cuts=[
+ ['Arm, long leg',8,'18″','2x10 ripped to 3½″ (or 2x4)','3/8″ holes 1¾″ from each end, centred'],
+ ['Arm, short leg',8,'9″','2x10 ripped to 3½″ (or 2x4)','2 pocket holes in one end. Corner brackets on 6 of the 8 arms'],
+ ['Arm support',4,'72″','2x4','Holes at 1¾, 24, 48, 70¼″. 1″ counterbore, ½″ deep'],
+ ['Main support',1,'34½″','2x10 full width','Overhangs 1½″ each side'],
+ ['Base foot',2,'23⅞″','2x4','1″ 45° chamfers'],
+ ['Base upright',4,'28″','2x4','3 13/16″ from foot ends, 9¼″ apart'],
+ ['Main-support brace',2,'9¼″','2x4','1½″ below upright top'],
+ ['Leg tie',2,'37½″','2x4',''],
+ ['Rear table leg',2,'25¾″','2x4','3/8″ hole 1¾″ from top. Add the caster height if you use casters'],
+ ['Shelf, moving',3,'28½ × 21¾″','¾″ plywood',''],
+ ['Shelf, fixed',1,'28½ × 23¾″','¾″ plywood','Over the main support (shelf 2)'],
+ ['Fillers','—','to fit','2x4 offcut','Between uprights'],
+];
+document.querySelector('#cuts tbody').innerHTML=cuts.map(c=>`<tr>${c.map((v,i)=>`<td${i==1?' class="n"':''}>${v}</td>`).join('')}</tr>`).join('');
+$('shop').innerHTML=['2x10 × 8 ft: 2','2x4 × 8 ft: 7','¾″ plywood 4×8: 1 (all 4 shelves come from one 28½″ rip)','3/8″ bolts: 15 × 3½″ and 2 × 5½″, with 34 washers and 16 lock nuts','2½″ pocket screws: 16. 2½″ wood screws: 16. 1¼″ screws: about 24','2½″ lag screws: 4. 2×2″ corner brackets: 6, with 1″ screws','Optional: 2 side-pivot gas struts, about 2 ft of chain, casters'].map(x=>`<li>${x}</li>`).join('');
+
+shelfSvg();tableSvg();sweepSvg();render();item();
+$('cast').addEventListener('input',render);
+$('item').addEventListener('input',item);
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

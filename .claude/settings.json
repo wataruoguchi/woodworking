@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/projects/folding-workbench/checks/hook.sh",
+            "timeout": 60,
+            "statusMessage": "Checking the saw station plan…"
+          }
+        ]
+      }
+    ]
+  }
+}
