@@ -2,7 +2,7 @@
 
 Plans for woodworking projects. Each project lives in its own folder under [`projects/`](projects/).
 
-[![Transforming shelf ↔ 8 ft workbench: shelf mode, 87¼″ tall, and table mode, 90¼″ long](assets/og-image.png)](projects/folding-workbench/)
+[![3D model of the folding saw station in table mode: the table saw dropped into shelf 1 and the miter saw on shelf 2, with outfeed shelves and drawers](assets/og-image.png)](projects/folding-workbench/)
 
 ## Projects
 
