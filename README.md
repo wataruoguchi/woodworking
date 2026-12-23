@@ -16,3 +16,9 @@ A mobile folding workbench based on Matthew Peech's free write-up, "DIY Transfor
 - `HANDOFF.md`: notes for picking the work back up.
 
 Open the HTML files in a browser to view the plans.
+
+### [Dog gate](projects/dog-gate/)
+
+A pressure-mounted hallway dog gate that uses a folded IKEA FROST drying rack as its panel. A rabbeted block holds each corner of the rack, and a swivel foot on each block presses on the wall, so nothing is screwed into the walls or the rack. Loose spacer pucks let one build fit hallways from about 32⅛″ to 39⅞″.
+
+- `dog-gate-plan.html`: the plan, with drawings to scale that update for your hallway, a cut list, a hardware list with store links and a rough cost, build and install steps, and interactive views of how the feet tighten and how the pucks work.

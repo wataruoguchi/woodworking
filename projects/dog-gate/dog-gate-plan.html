@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dog gate plan</title>
+<meta name="claude:search" content="A woodworking plan for a pressure-mounted hallway dog gate that uses a folded IKEA FROST drying rack, stood on end, as its panel, held at each corner by a rabbeted wooden block with a swivel wall foot. Enter the range of hallway widths to get the block width, then a hallway's width at the two foot heights to see which feet need spacer pucks and where to set each one, with a front view and a top view drawn to scale. A width slider shows where the spacer pucks go as the hallway widens, with a chart of the widths each puck count covers. An interactive close-up shows how turning a foot tightens or loosens the gate against the wall or a puck. Also has a cut list, a hardware list with store links and a rough cost, build steps and install checks.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#111,#ececea);--mute:light-dark(#5b5b57,#a8a8a3);--con:light-dark(#d8d8d4,#2c2c2a);--y:#ffe600;--wood:light-dark(#e9d3a6,#8a7348);--fill:light-dark(#f4e7c8,#5e5032);--wall:light-dark(#ecebe6,#262624);--steel:light-dark(#8d8d88,#9d9d98)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px}
+main{max-width:1240px;margin:0 auto;padding:0 20px}
+header{padding:40px 0 8px}
+h1{font-weight:500;font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 10px}
+h2{font-weight:500;font-size:26px;line-height:1.15;margin:0 0 8px}
+h3{font-weight:700;font-size:16px;margin:18px 0 6px}
+p{max-width:70ch;margin:0 0 12px}
+.lede{font-size:18px;color:var(--mute)}
+section{padding:36px 0;border-top:2px solid var(--ink)}
+.band{background:var(--con);margin:0 -20px;padding:36px 20px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px;align-items:start}
+figure{margin:0}
+figcaption{font-size:14px;color:var(--mute);margin-top:6px;max-width:70ch}
+svg{display:block;width:100%;height:auto}
+.key{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:2px;background:var(--ink);border:2px solid var(--ink);margin:18px 0}
+.key div{background:var(--bg);padding:12px 14px}
+.key b{display:block;font-size:34px;font-weight:500;line-height:1.1}
+.key span{font-size:14px;color:var(--mute)}
+.key .hi{background:var(--y);color:#111}.key .hi span{color:#333}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--con);vertical-align:top}
+th{font-weight:700;border-bottom:2px solid var(--ink)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.ctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:12px 0 4px}
+label{display:flex;flex-direction:column;font-size:14px;color:var(--mute);gap:4px}
+input{font:inherit;font-size:16px;width:100%;min-height:44px;padding:8px 10px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:0}
+input:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.note{font-size:14px;color:var(--mute)}
+ul,ol{padding-left:22px;max-width:76ch}
+li{margin:4px 0}
+a{color:inherit}
+.tag{display:inline-block;background:var(--y);color:#111;padding:0 6px;font-weight:700}
+.bad{background:#e4002b;color:#fff;padding:0 6px;font-weight:700}
+.feet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:var(--ink);border:2px solid var(--ink);margin:14px 0}
+.feet div{background:var(--bg);padding:10px 12px}
+.feet b{display:block;font-size:28px;font-weight:500;line-height:1.1}
+.feet span{font-size:14px;color:var(--mute)}
+.block{border-left:6px solid var(--y);padding-left:16px;margin:16px 0}
+svg .wall{fill:var(--wall);stroke:var(--ink);stroke-width:.15}
+svg .base{fill:var(--con);stroke:var(--ink);stroke-width:.12}
+svg .post{fill:var(--wood);stroke:var(--ink);stroke-width:.15}
+svg .fl{fill:var(--fill);stroke:var(--ink);stroke-width:.12}
+svg .clt{fill:var(--wood);stroke:var(--ink);stroke-width:.15}
+svg .rk{fill:none;stroke:var(--ink);stroke-width:.35}
+svg .bar{stroke:var(--mute);stroke-width:.12}
+svg .st{stroke:var(--steel);stroke-width:.375}
+svg .pad{fill:#111;stroke:none}
+svg .wn{fill:var(--steel);stroke:var(--ink);stroke-width:.08}
+svg .bolt{fill:var(--steel);stroke:var(--ink);stroke-width:.06}
+svg .dim{stroke:var(--ink);stroke-width:.1;fill:none}
+svg .lbl{font:1.5px "Hanken Grotesk",sans-serif;fill:var(--ink)}
+svg .sm{font:1.15px "Hanken Grotesk",sans-serif;fill:var(--ink)}
+svg .hl{fill:var(--y);stroke:none}
+#close .sm{font-size:.22px}#close .post,#close .wall,#close .fl{stroke-width:.04}#close .wn{stroke-width:.025}#close .dim{stroke-width:.025}#close .st{stroke-width:.375}
+svg .rub{fill:#2b2b2b;stroke:none}svg .arr{fill:none;stroke:var(--ink);stroke-width:.06}svg .arrh{fill:var(--ink)}svg .push{stroke:#e4002b;stroke-width:.06;fill:none}svg .pushh{fill:#e4002b}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+button{font:inherit;font-size:16px;min-height:44px;padding:8px 14px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:0;cursor:pointer}
+button:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+input[type=range]{border:0;padding:0;accent-color:#111}
+.chk{flex-direction:row;align-items:center;gap:8px;min-height:44px;font-size:16px;color:var(--ink)}.chk input{width:22px;height:22px;min-height:0;accent-color:#111}
+.sq{height:14px;background:var(--con);border:2px solid var(--ink);margin:6px 0 4px}.sq div{height:100%;background:var(--y);width:0}
+#tstate{font-size:22px;font-weight:500;line-height:1.2;margin:8px 0 4px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<main>
+<header>
+<h1>Dog gate from a FROST drying rack</h1>
+<p class="lede">A folded IKEA FROST drying rack, stood on end, is the gate's panel. At each of its four corners, the rack's edge sits in a rabbet cut into a short wooden block, held there by a strip screwed across it. Each block carries a swivel foot that presses on the wall. Nothing is screwed into the walls or the rack. One build fits hallways across a range of widths: loose spacer pucks behind the feet take up the coarse steps, and each foot is set on its own, so the walls don't need to be parallel.</p>
+</header>
+
+<div class="key" id="keyfigs"></div>
+
+<section>
+<div class="grid2">
+<figure>
+<svg id="front" role="img" aria-label="Front view of the gate in the hallway: the rack in the middle standing on the floor, a block at each of its four corners with a strip across the rack's edge, and a foot on each block pressing on the wall"></svg>
+<figcaption>Front view, to scale, for the widths you enter. The rack's bars are drawn schematically. Each strip covers the rack's edge and screws into the block beside it.</figcaption>
+</figure>
+<div>
+<h2>Fit it to your hallway</h2>
+<p>The blocks are cut once, for the range of hallway widths the gate has to fit. Then, for each hallway, enter its width at the two foot heights and the page says which corners get a puck and where to set each foot.</p>
+<h3>Widths the gate must fit</h3>
+<div class="ctl">
+<label for="wmin">Narrowest hallway (in)<input id="wmin" type="number" step="0.0625" min="20" max="60" value="32.125"></label>
+<label for="wmax">Widest hallway (in)<input id="wmax" type="number" step="0.0625" min="20" max="60" value="36.5"></label>
+<label for="bb">Baseboard height (in)<input id="bb" type="number" step="0.125" min="0" max="10" value="4"></label>
+</div>
+<div id="build"></div>
+<h3>This hallway</h3>
+<div class="ctl">
+<label for="wlo">Width at the low feet (in)<input id="wlo" type="number" step="0.0625" min="20" max="60" value="34.25"></label>
+<label for="whi">Width at the high feet (in)<input id="whi" type="number" step="0.0625" min="20" max="60" value="34.5"></label>
+</div>
+<div id="fit"></div>
+<h3>Rack and hardware sizes</h3>
+<p class="note">These are assumptions until you measure your rack and the feet you buy. See "Measure before you cut" below.</p>
+<div class="ctl">
+<label for="rw">Rack width (in)<input id="rw" type="number" step="0.125" min="10" max="40" value="23.25"></label>
+<label for="rh">Rack height on end (in)<input id="rh" type="number" step="0.125" min="20" max="60" value="41.75"></label>
+<label for="rt">Rack thickness at the edge (in)<input id="rt" type="number" step="0.0625" min="0.25" max="1.25" value="1"></label>
+<label for="sl">Foot screw length (in)<input id="sl" type="number" step="0.125" min="1" max="6" value="2"></label>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="grid2">
+<div>
+<h2>How it holds</h2>
+<p>Each block has a rabbet along its inner edge, 1½″ wide and as deep as the rack's edge is thick. The rack's edge sits in it, and a strip screwed across the front traps it there. The feet push each block toward the rack, so the rabbet's shoulder bears on the rack's edge tube.</p>
+<p>The rack and the low blocks stand on the floor and carry the weight. The two low feet squeeze the low blocks toward each other, and the rack's bottom end carries that squeeze across the opening. The high feet do the same through the rack's top end. Those ends are the folded rack's strongest crosswise parts, which is why the blocks sit at the corners. The feet only hold the gate upright, so finger-tight is enough, and finger-tight won't dent drywall.</p>
+<p>Each foot is a swivel leveling foot whose screw turns in a T-nut set into the block's outer edge. A lock nut run tight against the foot's base gives you something to grip. The swivel pad tilts to sit flat even when the wall leans or the hallway narrows.</p>
+<p>For a wider hallway, a puck goes between the foot and the wall: a 1½″-thick square of 2×4 with a shallow recess the foot's pad sits in, and felt on its wall face. The foot's pressure holds it. Each corner takes up to two, and the feet cover the steps between them. Moving the gate to another hallway means adding or removing pucks, with nothing to unscrew.</p>
+</div>
+<figure>
+<svg id="plan" role="img" aria-label="Top view at the low feet: the walls, the two low blocks with the rack's edges in their rabbets, the strips across the front, and the feet reaching the walls, with pucks where needed"></svg>
+<figcaption>Top view at the low feet, to scale. The strips face the dogs.</figcaption>
+</figure>
+</div>
+</section>
+
+<section>
+<h2>Tightening and loosening</h2>
+<div class="grid2">
+<div>
+<p>The gate tightens and loosens at its four feet. Each foot's screw runs in a T-nut in its block, so turning the foot moves its pad toward or away from the wall. Grip the lock nut on the foot's base: turn it as if unscrewing the foot from the block to tighten, and the other way to loosen. Try it on one foot here.</p>
+<div class="btns">
+<button id="tl" type="button">Loosen half a turn</button>
+<button id="tt" type="button">Tighten half a turn</button>
+</div>
+<label for="turn">Foot position<input id="turn" type="range" min="0" max="24" step="1" value="10"></label>
+<label class="chk" for="tpuck"><input id="tpuck" type="checkbox"> With a puck behind the foot</label>
+<p id="tstate"></p>
+<p id="tnote" class="note"></p>
+<div class="sq" aria-hidden="true"><div id="tbar"></div></div>
+<p class="note">Squeeze on the wall, as a guide. The ⅜″-16 thread moves the pad 1⁄32″ every half turn, so the squeeze builds slowly. Stop when the push test passes, by hand only.</p>
+</div>
+<figure>
+<svg id="close" role="img" aria-label="Top view close-up of one foot: the block's outer end with its T-nut, the foot's screw, lock nut and swivel pad, and the wall, with a puck when chosen"></svg>
+<figcaption>Top view of the right low foot, to scale. Use the buttons and an arrow shows which way the lock nut turns.</figcaption>
+</figure>
+</div>
+</section>
+
+<section class="band">
+<h2>How the pucks work</h2>
+<p>The blocks never change. As the hallway gets wider, the feet turn out further, and when they run short, a puck takes up 1½″ so the feet can turn back in. Drag the width to see where pucks go and how far each foot is turned out.</p>
+<label for="pw">Hallway width: <b id="pwv"></b><input id="pw" type="range" min="31" max="41" step="0.0625" value="34.25"></label>
+<p id="pst"></p>
+<figure>
+<svg id="pplan" role="img" aria-label="Top view of the whole gate at the chosen width: the walls, the rack, a block at each side, and each foot with its pucks between it and the wall"></svg>
+<figcaption>Top view at the low feet, to scale. The high feet do the same.</figcaption>
+</figure>
+<figure>
+<svg id="pband" role="img" aria-label="Chart of which hallway widths each puck count covers. Each count covers about a 2½-inch band and the bands overlap, so every width in range is covered. A line marks the chosen width."></svg>
+<figcaption>Widths each puck count covers: the feet's travel, plus 1½″ per puck. The bands overlap, so no width is left out. The page picks the count that leaves the feet the most room either way, highlighted.</figcaption>
+</figure>
+</section>
+
+<section>
+<h2>Measure before you cut</h2>
+<p>These numbers aren't on IKEA's product page, so the plan assumes them. Each size is an input above, and changing it updates every figure on the page.</p>
+<div class="block"><b>Where the rack is stiff crosswise.</b> The blocks sit at the folded rack's top and bottom ends, on the assumption that each end is a straight crosswise tube that won't bend when the feet squeeze it. Stand the rack on end and press its two long edges toward each other near the top and near the bottom. If an end flexes, move that pair of blocks to the nearest crosswise tube that doesn't, and tell me where it is.</div>
+<div class="block"><b>Rack size, folded.</b> The plan uses 23¼ × 41¾″, the size IKEA lists for the flat-packed rack (59 × 106 cm). Measure your rack folded flat. Width and height go into the inputs above.</div>
+<div class="block"><b>Rack thickness at the edge.</b> This sets the rabbet's depth. The plan assumes 1″. Measure the folded rack's thickness within 1½″ of its long edges, at the top and bottom ends, and use the larger figure. It must be under 1¼″ to leave enough wood behind the rabbet.</div>
+<div class="block"><b>The feet you buy.</b> The plan uses ⅜″-16 swivel leveling feet with a 2″ screw, such as the HUAYY set linked below. Its listing says T-nuts, lock nuts and felt pads come with it. The plan assumes the base and pad are ¾″ tall and the T-nut grips the last ½″ of the screw. Measure both once you have them.</div>
+<div class="block"><b>Baseboard.</b> The low feet press on the wall 2″ above the baseboard's top. The plan assumes a 4″ baseboard up to ¾″ thick. A taller baseboard makes the low blocks longer. A thicker one is fine as long as it's thinner than the gap shown for the low feet.</div>
+</section>
+
+<section>
+<h2>Cut list</h2>
+<div class="scroll"><table class="stack" id="cuts"><thead><tr><th>Part</th><th class="n">Qty</th><th>Size</th><th>Stock</th><th>Note</th></tr></thead><tbody></tbody></table></div>
+<h3>Hardware</h3>
+<div class="scroll"><table class="stack" id="hw"><thead><tr><th>Item</th><th class="n">Qty</th><th>Note</th><th>Buy</th></tr></thead><tbody></tbody></table></div>
+<h3>Rough hardware cost</h3>
+<p class="note">Before tax, in Canadian dollars, checked December 2026. "Listed" prices come from homedepot.ca listings in search results. The store pages couldn't be opened to confirm them. "Estimate" means no price could be found, so the range is a guess at what such an item usually costs. Check each one before you buy.</p>
+<div class="scroll"><table class="stack" id="cost"><thead><tr><th>Item</th><th>You buy</th><th class="n">Cost</th><th>Basis</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section>
+<h2>Build</h2>
+<ol id="steps"></ol>
+<h3>Install</h3>
+<ol>
+<li>Stand the gate in the hallway on its felt pads, with the strips facing the dogs' side. Check there's no stair behind it. A pressure gate must never go at the top of stairs.</li>
+<li>Put a puck, felt side to the wall, on each foot the fit panel says needs one, with the foot's pad in its recess. Unscrew each foot until it presses lightly on the wall or its puck.</li>
+<li>Then turn each foot out half a turn by its lock nut, in turn: low left, low right, high left, high right. Stop when the gate doesn't move when you push its top edge firmly with one hand. Finger-tight only, never with a wrench.</li>
+<li>Check each foot's gap matches the fit panel within about ½″, and that the rack still stands upright. If one foot is out much further than its partner on the other side, the rack has shifted sideways: loosen that pair and centre it again.</li>
+<li>Before you leave the dogs, push and pull the gate at the top, the way a dog would lean on it, and check again after the first day. A pressure gate loosens a little as the pads settle.</li>
+</ol>
+<p class="note">On flat or fresh paint, a rubber pad can leave a mark. Put a felt pad, or a pressure-gate wall cup, between each foot and the wall. If the rack rattles in its rabbets, a strip of rubber shelf liner under each clamp strip quiets it. The pucks' felt faces already protect the wall where they're used.</p>
+</section>
+</main>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const FR=['','⅛','¼','⅜','½','⅝','¾','⅞'];
+const fr=x=>{const n=x<0;x=Math.abs(x);let w=Math.floor(x+1e-9),r=Math.round((x-w)*8);if(r==8){w++;r=0}return (n?'−':'')+(w||!r?w:'')+FR[r]};
+const fr16=x=>{const w=Math.floor(x+1e-9),r=Math.round((x-w)*16);return r%2?(w?w+' ':'')+r+'⁄16':fr(x)};
+const inch=x=>fr(x)+'″', in16=x=>fr16(x)+'″';
+// inches. BT: block thickness along the hallway. OVER: rabbet width, the rack's edge overlap.
+// HP: foot base and pad; TN: T-nut flange; ENG: screw held in the T-nut; HEX: lock nut on the base
+const BT=1.5, OVER=1.5, SW=2.5, ST=0.75, BLEN=7.5, HP=0.75, TN=0.0625, ENG=0.5, HEX=0.33, M=0.125, HOLE=2.25;
+const PT=1.5, PS=3.5, MAXP=2;   // puck thickness and size, most pucks per corner
+const STOCK=[['2×6',5.5],['2×8',7.25]];
+const val=id=>parseFloat($(id).value);
+const down16=x=>Math.floor(x*16+1e-6)/16;
+
+// pucks and the gate's sideways shift together. The rack is rigid, so the low and high pairs share one shift sh
+// (positive: the gate sits further right). Each foot's gap: left = gap+sh-PT*kL, right = gap-sh-PT*kR.
+function setup(gaps,emin,emax){
+  let best=null;
+  const ks=[];for(let a=0;a<=MAXP;a++)for(let b=0;b<=MAXP;b++)ks.push([a,b]);
+  for(const lo of ks)for(const hi of ks)for(let i=-48;i<=48;i++){
+    const sh=i/16,K=[lo,hi];
+    const e=gaps.map((g,j)=>[g+sh-PT*K[j][0],g-sh-PT*K[j][1]]);
+    const marg=Math.min(...e.flat().map(x=>Math.min(x-emin,emax-x)));
+    const n=lo[0]+lo[1]+hi[0]+hi[1];
+    // most travel left either way; on a near tie, fewer pucks, then the gate nearer the centre
+    if(!best||marg>best.marg+1e-6||(Math.abs(marg-best.marg)<=1e-6&&(n<best.n||(n==best.n&&Math.abs(sh)<Math.abs(best.sh)))))best={marg,sh,n,p:K.map((k,j)=>({kL:k[0],kR:k[1],K:k[0]+k[1],eL:e[j][0],eR:e[j][1]}))};
+  }
+  return best;
+}
+
+function calc(){
+  const rw=val('rw'),rh=val('rh'),rt=val('rt'),sl=val('sl'),bb=val('bb'),wlo=val('wlo'),whi=val('whi'),wmin=val('wmin'),wmax=val('wmax');
+  const emin=HP+HEX+TN, emax=HP+TN+sl-ENG;
+  const zlo=bb+2, lo=[0,Math.max(BLEN,zlo+2)], hi=[rh-BLEN,rh], zhi=rh-4;
+  // one block width for all four: at the narrowest hallway, with no pucks, the feet sit near the short end of their travel
+  const B=down16((wmin-rw)/2+OVER-(emin+M));
+  const cover=rw+2*(B-OVER)+2*(PT*MAXP+emax-M);
+  const gap=w=>(w-rw)/2-(B-OVER), su=setup([gap(wlo),gap(whi)],emin,emax), p=su.p, sh=su.sh;
+  const stock=STOCK.find(s=>s[1]>=B-1e-9), bmin=OVER+HOLE;
+  const marg=su.marg, rab=Math.max(0.25,rt-0.0625), probs=[];
+  if(B<bmin)probs.push(`The narrowest hallway leaves the blocks only ${in16(B)} wide, under the ${inch(bmin)} the foot's screw needs.`);
+  if(cover<wmax-1e-9)probs.push(`With up to ${MAXP} pucks a corner the gate reaches only ${inch(cover)}. Narrow the range, or use feet with longer screws.`);
+  if(2*(emax-emin)-2*M<PT/2)probs.push(`The feet's ${inch(sl)} screws don't travel far enough to cover the step between puck counts.`);
+  if(!stock)probs.push(`The blocks would be ${inch(B)} wide, wider than a 2×8.`);
+  if(rt>1.25)probs.push('The rack is too thick at the edge for a rabbet in 1½″ stock.');
+  const fits=marg>=-1e-9;
+  return {rw,rh,rt,sl,bb,wlo,whi,wmin,wmax,emin,emax,zlo,zhi,lo,hi,B,cover,p,sh,marg,fits,stock,rab,probs};
+}
+
+function svgFront(g){
+  const half=g.rw/2, H=g.rh+3.5, Y=z=>H-z;
+  const prs=[[g.lo,g.zlo,g.p[0]],[g.hi,g.zhi,g.p[1]]];
+  const at=(a,b,z)=>a+(b-a)*(z-g.zlo)/(g.zhi-g.zlo), wr=z=>at(g.wlo/2,g.whi/2,z), wl=z=>-wr(z);
+  const X0=Math.min(wl(0),wl(H))-6.5, X1=Math.max(wr(0),wr(H))+6.5;
+  let s='';
+  s+=`<polygon class="wall" points="${X0},${Y(0)} ${wl(0)},${Y(0)} ${wl(H)},${Y(H)} ${X0},${Y(H)}"/>`;
+  s+=`<polygon class="wall" points="${X1},${Y(0)} ${wr(0)},${Y(0)} ${wr(H)},${Y(H)} ${X1},${Y(H)}"/>`;
+  s+=`<rect class="base" x="${wl(0)}" y="${Y(g.bb)}" width=".6" height="${g.bb}"/><rect class="base" x="${wr(0)-.6}" y="${Y(g.bb)}" width=".6" height="${g.bb}"/>`;
+  s+=`<line class="dim" x1="${X0}" y1="${Y(0)}" x2="${X1}" y2="${Y(0)}" style="stroke-width:.3"/>`;
+  s+=`<g transform="translate(${g.sh} 0)">`;
+  s+=`<rect class="rk" x="${-half}" y="${Y(g.rh)}" width="${g.rw}" height="${g.rh}"/>`;
+  const nb=Math.max(4,Math.round(g.rw/1.6));for(let i=1;i<nb;i++){const x=-half+g.rw*i/nb;s+=`<line class="bar" x1="${x}" y1="${Y(g.rh-.4)}" x2="${x}" y2="${Y(.4)}"/>`}
+  [g.rh/3,2*g.rh/3].forEach(z=>s+=`<line class="bar" x1="${-half}" y1="${Y(z)}" x2="${half}" y2="${Y(z)}"/>`);
+  prs.forEach(([[z0,z1],z,q])=>{
+    const h=z1-z0, xo=half-OVER+g.B;   // outer edge of the right block
+    s+=`<rect class="post" x="${-xo}" y="${Y(z1)}" width="${g.B}" height="${h}"/><rect class="post" x="${half-OVER}" y="${Y(z1)}" width="${g.B}" height="${h}"/>`;
+    s+=`<rect class="clt" x="${-half-(SW-OVER)}" y="${Y(z1)}" width="${SW}" height="${h}"/><rect class="clt" x="${half-OVER}" y="${Y(z1)}" width="${SW}" height="${h}"/>`;
+    [z0+1.25,z1-1.25].forEach(zs=>[-half-(SW-OVER)/2,half+(SW-OVER)/2].forEach(x=>s+=`<circle class="bolt" cx="${x}" cy="${Y(zs)}" r=".25"/>`));
+    [[-xo,-1,q.eL,q.kL],[xo,1,q.eR,q.kR]].forEach(([x,d,e,k])=>{const w=x+d*e;
+      for(let i=0;i<k;i++){const px=w+d*PT*i;s+=`<rect class="fl" x="${d<0?px-PT:px}" y="${Y(z)-PS/2}" width="${PT}" height="${PS}"/>`}
+      s+=`<line class="st" x1="${x-d*1.4}" y1="${Y(z)}" x2="${w-d*HP}" y2="${Y(z)}"/>`;
+      s+=`<rect class="wn" x="${d<0?x-TN:x}" y="${Y(z)-.9}" width="${TN*2}" height="1.8"/>`;
+      s+=`<rect class="pad" x="${d<0?w:w-HP}" y="${Y(z)-1}" width="${HP}" height="2"/><rect class="wn" x="${d<0?w+HP:w-HP-HEX}" y="${Y(z)-.5}" width="${HEX}" height="1"/>`;
+      s+=`<text class="sm" x="${x+d*e/2}" y="${Y(z)-PS/2-.4}" text-anchor="middle">${inch(e)}</text>`;
+    });
+  });
+  s+=`</g>`;
+  [[g.zlo,g.wlo],[g.zhi,g.whi]].forEach(([z,w])=>s+=`<text class="lbl" x="${X0+.4}" y="${Y(z)-.3}">${inch(w)}</text><text class="sm" x="${X0+.4}" y="${Y(z)+1.3}">wide</text>`);
+  const dz=g.rh+1.8;
+  s+=`<line class="dim" x1="${-half+g.sh}" y1="${Y(dz)}" x2="${half+g.sh}" y2="${Y(dz)}"/><text class="lbl" x="${g.sh}" y="${Y(dz)-.6}" text-anchor="middle">rack ${inch(g.rw)}</text>`;
+  s+=`<text class="lbl" x="${g.sh}" y="${Y(g.rh/2)}" text-anchor="middle">FROST, folded,</text><text class="lbl" x="${g.sh}" y="${Y(g.rh/2)+1.9}" text-anchor="middle">stood on end</text>`;
+  s+=`<text class="sm" x="${X1-.3}" y="${Y(g.bb/2)}" text-anchor="end">baseboard</text>`;
+  $('front').setAttribute('viewBox',`${X0} -1 ${X1-X0} ${H+2}`);$('front').innerHTML=s;
+}
+
+function svgPlan(g){
+  const half=g.rw/2, q=g.p[0], xo=half-OVER+g.B, wl=-g.wlo/2, wr=g.wlo/2, d=g.rab, t=g.rt;
+  // y: the blocks run from -BT (dogs' side face) to 0 (your side). The rabbet is cut from the dogs' side face.
+  const yf=-BT, yr=yf-(t-d);          // rack front face, proud of the block by t-d
+  let s='';
+  s+=`<rect class="wall" x="${wl-3}" y="-8" width="3" height="13"/><rect class="wall" x="${wr}" y="-8" width="3" height="13"/>`;
+  s+=`<g transform="translate(${g.sh} 0)">`;
+  [-1,1].forEach(k=>{
+    const a=k*(half-OVER), b=k*xo, ix=Math.min(a,b), w=Math.abs(b-a);
+    // block outline with the rabbet notched out of its inner front corner
+    const pts=k>0?[[a,yf+d],[a+OVER,yf+d],[a+OVER,yf],[b,yf],[b,0],[a,0]]:[[a,yf+d],[a-OVER,yf+d],[a-OVER,yf],[b,yf],[b,0],[a,0]];
+    s+=`<polygon class="post" points="${pts.map(p=>p.join(',')).join(' ')}"/>`;
+    s+=`<rect class="clt" x="${k>0?a:a-SW}" y="${yr-ST}" width="${SW}" height="${ST}"/>`;
+    const sx=k*(half-OVER+OVER+(SW-OVER)/2);
+    s+=`<line class="st" x1="${sx}" y1="${yr-ST}" x2="${sx}" y2="${yf+1.1}" style="stroke-width:.2"/>`;
+    const e=k<0?q.eL:q.eR, np=k<0?q.kL:q.kR, fw=b+k*e;
+    for(let i=0;i<np;i++){const px=fw+k*PT*i;s+=`<rect class="fl" x="${k<0?px-PT:px}" y="${yf/2-PS/2}" width="${PT}" height="${PS}"/>`}
+    s+=`<line class="st" x1="${b-k*1.4}" y1="${yf/2}" x2="${fw-k*HP}" y2="${yf/2}"/><rect class="wn" x="${k<0?b-TN:b}" y="${yf/2-.7}" width="${TN*2}" height="1.4"/><rect class="pad" x="${k<0?fw:fw-HP}" y="${yf/2-.9}" width="${HP}" height="1.8"/>`;
+  });
+  s+=`<rect x="${-half}" y="${yr}" width="${g.rw}" height="${t}" style="fill:var(--con);stroke:var(--ink);stroke-width:.12"/>`;
+  s+=`</g>`;
+  s+=`<text class="lbl" x="0" y="${yr-ST-2}" text-anchor="middle">dogs' side</text><text class="lbl" x="0" y="2.6" text-anchor="middle">your side</text>`;
+  s+=`<text class="sm" x="0" y="${yr+t/2+.4}" text-anchor="middle">rack</text>`;
+  s+=`<text class="sm" x="${-half+OVER-SW/2}" y="${yr-ST-.5}" text-anchor="middle">strip</text><text class="sm" x="${-(half-OVER+g.B/2)}" y="1.5" text-anchor="middle">block</text>${q.kL?`<text class="sm" x="${wl+PT/2}" y="${yf/2+PS/2+1.2}" text-anchor="middle">puck</text>`:''}`;
+  s+=`<text class="sm" x="${wl-1.5}" y="-5.5" text-anchor="middle">wall</text><text class="sm" x="${wr+1.5}" y="-5.5" text-anchor="middle">wall</text>`;
+  $('plan').setAttribute('viewBox',`${wl-3.2} -8 ${wr-wl+6.4} 13`);$('plan').innerHTML=s;
+}
+
+function render(){
+  const g=calc(), [p0,p1]=g.p, lol=g.lo[1]-g.lo[0], hil=g.hi[1]-g.hi[0];
+  $('keyfigs').innerHTML=[
+    ['hi',inch(g.rh)+' tall','gate height, the rack on end'],
+    ['',inch(g.wmin)+'–'+inch(g.cover),'hallway widths one build fits'],
+    ['','4 feet','each set on its own'],
+    ['','0 holes','in the walls or the rack']
+  ].map(([c,b,s])=>`<div class="${c}"><b>${b}</b><span>${s}</span></div>`).join('');
+  $('build').innerHTML=g.probs.map(t=>`<p><span class="bad">Check</span> ${t}</p>`).join('')+
+   `<p><span class="tag">Rip all four blocks to ${in16(g.B)}</span> That fits hallways from ${inch(g.wmin)} to ${inch(g.cover)} with up to ${MAXP} pucks a corner.</p>`;
+  const side=(n,k,e)=>`${n}: ${k?k+' puck'+(k>1?'s':''):'no puck'}, foot ${inch(e)}`, off=Math.abs(g.sh)<1/32?'centred':inch(Math.abs(g.sh))+' '+(g.sh>0?'right':'left')+' of centre';
+  $('fit').innerHTML=(g.fits?'':`<p><span class="bad">Out of range</span> This hallway is outside what these blocks fit, ${inch(g.wmin)} to ${inch(g.cover)}.</p>`)+
+   `<div class="feet">${[['Low feet',p0,g.zlo],['High feet',p1,g.zhi]].map(([n,q,z])=>`<div><span>${n}, ${inch(z)} up</span><b>${q.K} puck${q.K==1?'':'s'}</b><span>${side('Left',q.kL,q.eL)}. ${side('Right',q.kR,q.eR)}</span></div>`).join('')}</div>`+
+   `<p class="note">The foot figure is the gap from the foot's T-nut to whatever it presses on, the puck or the wall. Each foot works from ${inch(g.emin)} to ${inch(g.emax)}, and these settings leave at least ${inch(Math.max(0,g.marg))} either way. The gate sits ${off}, which doesn't matter.</p>`;
+  const stk=g.stock?g.stock[0]:'2×8';
+  const rows=[
+    ['Low block',2,`1½ × ${in16(g.B)} × ${inch(lol)}`,stk,'Stands on the floor beside the rack. Foot at '+inch(g.zlo)+' up'],
+    ['High block',2,`1½ × ${in16(g.B)} × ${inch(hil)}`,stk,'Flush with the rack\'s top. Foot '+inch(g.rh-g.zhi)+' below the top'],
+    ['Strip',4,`¾ × 2½ × block length`,'1×3','One per block, the same length as its block'],
+    ['Puck',4*MAXP,`1½ × 3½ × 3½″`,'2×4','Up to '+MAXP+' per corner, for wider hallways. 1¾″ recess, ¼″ deep, centred on one face; felt on the other'],
+  ];
+  $('cuts').tBodies[0].innerHTML=rows.map(r=>`<tr><td>${r[0]}</td><td class="n">${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td>${r[4]}</td></tr>`).join('')+
+    `<tr><td colspan="5" class="note">Each block gets a rabbet along its inner edge on the dogs' side face: 1½″ wide and ${in16(g.rab)} deep, ${in16(1/16)} less than the rack's edge thickness so the strip clamps tight. Cut the left and right blocks as mirror images. The blocks take ${inch(2*lol+2*hil)} of ${stk}, the pucks ${inch(4*MAXP*PS)} of 2×4 and the strips ${inch(2*lol+2*hil)} of 1×3, so offcuts will do. All lumber is nominal: ${stk} is 1½ × ${inch(g.stock?g.stock[1]:7.25)}, 1×3 is ¾ × 2½″.</td></tr>`;
+  const A=(t,h)=>`<a href="${h}" target="_blank" rel="noopener">${t}</a>`;
+  const HD='https://www.homedepot.ca/product/', RN='https://www.rona.ca/en/', AZ='https://www.amazon.ca/';
+  const hw=[
+    ['⅜″-16 swivel leveling foot, '+inch(g.sl)+' screw',4,'HUAYY swivel levelers, 4 sets: 40 mm base, ⅜″-16 × 2″ screw. The listing says T-nuts, lock nuts and felt pads are included',[['Amazon.ca',AZ+'HUAYY-Furniture-Adjustable-High-Density-Self-Adhesive/dp/B09DGS2B9R']]],
+    ['#8 × 1½″ wood screw',8,'Two per strip, into the block beside the rack',[['Home Depot (100)',HD+'paulin--8-x-1-1-2-inch-flat-head-square-drive-steel-wood-screws-zinc-plated-100pcs/1000141476'],['RONA (100)',RN+'product/reliable-fasteners-flat-head-wood-screws-8-x-1-1-2-in-zinc-plated-100-per-pack-square-drive-fkwz8112vp-1399128']]],
+    ['Felt pads, 1″',4+4*MAXP,'Under the rack\'s bottom end and the low blocks, and on each puck\'s wall face',[['Home Depot (16)',HD+'everbilt-1-in-beige-round-felt-heavy-duty-self-adhesive-furniture-pads-16-pack-/1000100107']]],
+  ];
+  $('hw').tBodies[0].innerHTML=hw.map(r=>`<tr><td>${r[0]}</td><td class="n">${r[1]}</td><td>${r[2]}</td><td>${r[3].map(([t,h])=>A(t,h)).join(' · ')}</td></tr>`).join('');
+  const C=[
+    ['Swivel leveling feet with T-nuts','1 set of 4',[20,35],'Estimate'],
+    ['#8 × 1½″ wood screws','1 box of 100',[6.35,6.35],'Listed'],
+    ['1″ felt pads','1 pack of 16',[5.88,5.88],'Listed'],
+  ];
+  const $$=x=>'$'+(Number.isInteger(x)?x:x.toFixed(2)), rg=([a,b])=>a==b?$$(a):$$(a)+'–'+$$(b);
+  const tot=C.reduce(([a,b],c)=>[a+c[2][0],b+c[2][1]],[0,0]);
+  $('cost').tBodies[0].innerHTML=C.map(c=>`<tr><td>${c[0]}</td><td>${c[1]}</td><td class="n">${rg(c[2])}</td><td>${c[3]}</td></tr>`).join('')+
+    `<tr><td><b>Total</b></td><td></td><td class="n"><b>about ${$$(Math.round(tot[0]))}–${$$(Math.round(tot[1]))}</b></td><td>About ${$$(Math.round(tot[0]*1.12))}–${$$(Math.round(tot[1]*1.12))} with 12% sales tax (GST and PST in BC)</td></tr>`;
+  const steps=[
+    ['Measure.','Measure the rack folded flat, its thickness at the edges, and check it\'s stiff crosswise at both ends (see "Measure before you cut"). Measure your narrowest hallway, and the widest you want the gate to fit, and enter everything above.'],
+    ['Cut the blocks.','Rip all four blocks to '+in16(g.B)+', then cut the low blocks '+inch(lol)+' long and the high blocks '+inch(hil)+' long. Label each one low or high, left or right, and mark its inner edge and its dogs\' side face.'],
+    ['Cut the rabbets.','On the table saw, cut a rabbet along each block\'s inner edge, on the dogs\' side face: 1½″ wide and '+in16(g.rab)+' deep. Two passes per block, one with the block flat and one on edge. Test the depth on an offcut against the rack first. The rack\'s edge should stand about '+in16(1/16)+' proud of the block\'s face.'],
+    ['Fit the T-nuts.','On each block\'s outer edge, at the foot height ('+inch(g.zlo-g.lo[0])+' up a low block, '+inch(g.zhi-g.hi[0])+' up a high block) and centred on the 1½″ thickness, drill a 7⁄16″ hole '+inch(HOLE)+' deep, straight and level. Open up the mouth of the hole to the size the T-nuts ask for, as deep as their barrel, and tap a T-nut in flush.'],
+    ['Cut the strips','from 1×3, the same lengths as the blocks. Drill two countersunk clearance holes in each, ½″ from the edge that goes over the block and 1¼″ from each end.'],
+    ['Fit the blocks.','Lay the rack flat on the floor. Set each block against its corner with the rack\'s edge in the rabbet: the low blocks flush with the rack\'s bottom end, the high blocks flush with its top. Lay a strip over each, covering the rack\'s edge and the block beside it, and drive two #8 × 1½″ screws through the strip into the block.'],
+    ['Make the pucks.','Cut '+(4*MAXP)+' squares 3½″ long from 2×4. Drill a 1¾″ recess ¼″ deep in the centre of one face with a Forstner bit, for the foot\'s pad, and stick a felt pad on the other face.'],
+    ['Fit the feet.','Run a lock nut down each foot\'s screw and tighten it against the base. Screw each foot into its T-nut until the base is about ½″ from the wood. Stick felt pads under the rack\'s bottom end and the low blocks.'],
+  ];
+  $('steps').innerHTML=steps.map(([a,b])=>`<li><b>${a}</b> ${b}</li>`).join('');
+  svgFront(g);svgPlan(g);
+}
+document.querySelectorAll('input').forEach(i=>{if(!['turn','tpuck','pw'].includes(i.id))i.addEventListener('input',render)});
+render();
+
+// close-up of one foot. n: half-turns from fully screwed in; the pad touches at TOUCH, and each half-turn past it squeezes 1/32".
+{
+const TOUCH=16, HT=1/32, RUB=0.19, BASE=0.5, LN=0.33, SCR=2;
+let dir=0;
+function close(){
+  const n=+$('turn').value, pk=$('tpuck').checked;
+  const gapW=HP+HEX+TN+(SCR-ENG)*0.5+0.06;     // wall (or puck face) from the block's outer edge
+  const wall=gapW+(pk?PT:0), face=gapW;          // what the pad meets
+  const sq=Math.max(0,n-TOUCH)*HT, off=Math.max(0,TOUCH-n)*HT;
+  const padF=face-off;                           // pad's wall face
+  const rub=Math.max(0.06,RUB-sq*0.9), base0=padF-rub-BASE, nut0=base0-LN;
+  const X0=-1.6;
+  let s='';
+  s+=`<rect class="post" x="${X0}" y="-0.75" width="${-X0}" height="1.5"/>`;
+  s+=`<text class="sm" x="${X0+.12}" y="-.48">block</text>`;
+  s+=`<rect class="wall" x="${wall}" y="-2.1" width="1.4" height="4.2"/><text class="sm" x="${wall+.6}" y=".1" text-anchor="middle">wall</text>`;
+  if(pk)s+=`<rect class="fl" x="${wall-PT}" y="-1.75" width="${PT}" height="3.5"/><rect class="rub" x="${wall-.08}" y="-1.6" width=".08" height="3.2" style="fill:#b9a27a"/><text class="sm" x="${wall-PT/2}" y="1.55" text-anchor="middle">puck</text>`;
+  // screw: from inside the block to the base
+  const tail=base0-SCR;
+  s+=`<line class="st" x1="${tail}" y1="0" x2="${base0}" y2="0"/>`;
+  s+=`<rect class="wn" x="0" y="-.55" width="${TN}" height="1.1"/><rect class="wn" x="-.4" y="-.24" width=".4" height=".48" style="opacity:.6"/>`;
+  s+=`<text class="sm" x="0" y=".85" text-anchor="middle">T-nut</text>`;
+  s+=`<rect class="wn" x="${nut0}" y="-.33" width="${LN}" height=".66"/>`;
+  s+=`<path class="post" d="M${base0} -.8 h${BASE} v1.6 h-${BASE} z" style="fill:var(--steel)"/>`;
+  s+=`<rect class="rub" x="${padF-rub}" y="-.8" width="${rub}" height="1.6"/>`;
+  s+=`<text class="sm" x="${padF}" y="-.95" text-anchor="end">swivel pad</text><text class="sm" x="${nut0+LN/2}" y="-.45" text-anchor="middle">lock nut</text>`;
+  // turning arrow around the lock nut
+  if(dir){const cx=nut0+LN/2,a=dir>0?1:-1;
+    s+=`<path class="arr" d="M${cx-.45} ${-.55*a} A.5 .8 0 1 ${a>0?1:0} ${cx+.45} ${-.55*a}"/><polygon class="arrh" points="${cx+.45},${-.55*a-.18*a} ${cx+.62},${-.55*a+.05*a} ${cx+.3},${-.55*a+.08*a}"/>`;}
+  // push arrows on the wall when squeezing
+  if(sq>0){[-1.25,1.25].forEach(y=>s+=`<line class="push" x1="${face-.3}" y1="${y}" x2="${face+.08}" y2="${y}"/><polygon class="pushh" points="${face+.2},${y} ${face+.05},${y-.09} ${face+.05},${y+.09}"/>`);s+=`<text class="sm" x="${face-.35}" y="1.55" text-anchor="end" style="fill:#e4002b">squeeze</text>`;}
+  // gap dimension
+  $('close').setAttribute('viewBox',`${X0-.1} -2 ${wall+1.3-X0} 4`);$('close').innerHTML=s;
+  const half=n-TOUCH;
+  $('tstate').textContent=n<TOUCH?'Loose: the pad is off the '+(pk?'puck':'wall'):n==TOUCH?'Touching':'Pressing: '+half+' half turn'+(half>1?'s':'')+' past touching';
+  $('tnote').textContent=n<TOUCH?'Tighten until the pad just touches, then go round the four feet half a turn at a time.':n==TOUCH?'Now go round the four feet half a turn at a time: low left, low right, high left, high right.':'Push the top of the gate firmly with one hand. If it moves, give each foot another half turn. To take the gate down, loosen each foot a turn or two, high ones first'+(pk?', and hold the puck as it comes free.':'.');
+  $('tbar').style.width=Math.min(100,Math.max(0,half)/8*100)+'%';
+}
+$('tt').addEventListener('click',()=>{dir=1;$('turn').value=Math.min(24,+$('turn').value+1);close()});
+$('tl').addEventListener('click',()=>{dir=-1;$('turn').value=Math.max(0,+$('turn').value-1);close()});
+$('turn').addEventListener('input',e=>{dir=0;close()});
+$('tpuck').addEventListener('input',close);
+close();
+}
+
+// the pucks, at a chosen hallway width
+{
+const XW=w=>12+(w-31)*5;
+function pucks(){
+  const g=calc(), w=+$('pw').value, half=g.rw/2, base=g.rw+2*(g.B-OVER), gap=(w-base)/2;
+  const su=setup([gap,gap],g.emin,g.emax), q=su.p[0], sh=su.sh, ok=su.marg>=-1e-9;
+  const wl=-w/2, wr=w/2, X0=-22, X1=22;
+  let s=`<rect class="wall" x="${X0}" y="-3" width="${wl-X0}" height="6"/><rect class="wall" x="${wr}" y="-3" width="${X1-wr}" height="6"/>`;
+  s+=`<g transform="translate(${sh} 0)"><rect x="${-half}" y="-.5" width="${g.rw}" height="1" style="fill:var(--con);stroke:var(--ink);stroke-width:.12"/><text class="sm" x="0" y="-1" text-anchor="middle">rack</text>`;
+  [-1,1].forEach(k=>{
+    const a=k*(half-OVER), b=k*(half-OVER+g.B), e=k<0?q.eL:q.eR, n=k<0?q.kL:q.kR, fw=b+k*e;
+    s+=`<rect class="post" x="${Math.min(a,b)}" y="-.75" width="${g.B}" height="1.5"/>`;
+    s+=`<line class="st" x1="${b-k*1.4}" y1="0" x2="${fw-k*HP}" y2="0"/><rect class="pad" x="${k<0?fw:fw-HP}" y="-.9" width="${HP}" height="1.8"/>`;
+    for(let i=0;i<n;i++){const px=fw+k*PT*i;s+=`<rect class="fl" x="${k<0?px-PT:px}" y="-1.75" width="${PT}" height="3.5"/>`}
+    s+=`<text class="sm" x="${(a+b)/2}" y="2.6" text-anchor="middle">${n?n+' puck'+(n>1?'s':''):'no puck'}</text>`;
+  });
+  s+=`</g>`;
+  s+=`<line class="dim" x1="${wl}" y1="4" x2="${wr}" y2="4"/><text class="lbl" x="0" y="5.9" text-anchor="middle">${inch(w)}</text>`;
+  $('pplan').setAttribute('viewBox',`${X0} -3.4 ${X1-X0} 9.8`);$('pplan').innerHTML=s;
+  // bands
+  let c='';const RH=2.6;
+  for(let K=0;K<=2*MAXP;K++){
+    const lo=base+PT*K+2*g.emin, hi=base+PT*K+2*g.emax, y=K*RH, on=ok&&q.K==K;
+    c+=`<text class="sm" x="0" y="${y+1.55}">${K} puck${K==1?'':'s'}</text>`;
+    c+=`<rect x="${XW(lo)}" y="${y+.35}" width="${(hi-lo)*5}" height="${RH-.7}" style="fill:${on?'var(--y)':'var(--bg)'};stroke:var(--ink);stroke-width:.1"/>`;
+  }
+  const yb=(2*MAXP+1)*RH;
+  for(let t=31;t<=41;t++)c+=`<line class="dim" x1="${XW(t)}" y1="${yb}" x2="${XW(t)}" y2="${yb+.5}"/><text class="sm" x="${XW(t)}" y="${yb+1.9}" text-anchor="middle">${t}″</text>`;
+  c+=`<line class="dim" x1="${XW(31)}" y1="${yb}" x2="${XW(41)}" y2="${yb}"/>`;
+  c+=`<line x1="${XW(w)}" y1="-.3" x2="${XW(w)}" y2="${yb}" style="stroke:#e4002b;stroke-width:.25"/>`;
+  $('pband').setAttribute('viewBox',`-.2 -.6 ${XW(41)+1.6} ${yb+2.6}`);$('pband').innerHTML=c;
+  $('pwv').textContent=inch(w);
+  const sideTxt=q.kL==q.kR?(q.kL?q.kL+' on each side':'none'):`${q.kL} on the left, ${q.kR} on the right`;
+  $('pst').innerHTML=ok?`<span class="tag">${q.K} puck${q.K==1?'':'s'}</span> ${q.K?sideTxt+'.':'The feet reach the walls on their own.'} Feet turned out ${q.eL==q.eR?inch(q.eL):inch(q.eL)+' left, '+inch(q.eR)+' right'}, of ${inch(g.emin)} to ${inch(g.emax)}.${q.kL!=q.kR?' With one puck the gate sits '+inch(Math.abs(sh))+' off centre, so both feet are turned out the same.':''}`
+    :`<span class="bad">Out of range</span> These blocks fit ${inch(g.wmin)} to ${inch(g.cover)}.`;
+}
+document.querySelectorAll('input').forEach(i=>{if(i.id!='turn'&&i.id!='tpuck')i.addEventListener('input',pucks)});
+pucks();
+}
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
